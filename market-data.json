@@ -2261,6 +2261,145 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-01T04:34:11.501840+09:00",
+    "window_start": "2026-11-30T04:30:00+09:00",
+    "window_end": "2026-12-01T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261130165301688",
+        "published_at": "2026-11-30T16:53:00+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury Bond Yields Mixed as Stock Surge Drives Curve Steepening",
+        "title_ko": "국고채 금리 혼조…주가 급등 속 커브 스티프닝",
+        "summary": "Korea Treasury bonds finished mixed on November 30 as medium- and short-term yields edged down while long-term yields rose, resulting in a steeper yield curve. The 3-year KTB yield fell 1.1 basis points to 3.674%, whereas the 10-year yield increased 0.9 basis points to 3.841%. Foreign investors net-purchased approximately 12,000 contracts of 3-year KTB futures, while 10-year KTB futures declined 18 ticks to 109.49. The domestic stock market rallied sharply amid expectations for a stock market stabilization fund, triggering a program buying sidecar on the Kospi at 12:16 PM. Softer domestic economic data, including a 4.2% month-on-month drop in October retail sales, were eclipsed by revived artificial intelligence investment sentiment. Bank of Japan Governor Kazuo Ueda signaled the possibility of additional policy rate hikes during a morning lecture in Nagoya, though the remarks had little impact on the domestic bond market. Asset managers noted that continuous foreign buying should prevent sharp yield spikes following the recent rate decision adjustment.",
+        "summary_ko": "30일 채권시장에서 국고채 금리는 중단기물이 소폭 하락하고 장기물이 상승하면서 수익률곡선이 가팔라지는 혼조세를 나타냈다. 국고채 3년물 최종호가 수익률은 전장대비 1.1bp 하락한 3.674%, 10년물은 0.9bp 오른 3.841%를 기록했다. 외국인은 3년 국채선물을 약 1만2천계약 순매수했으며, 10년 국채선물은 18틱 내려 109.49를 보였다. 증시안정펀드 기대감 등으로 주가가 급등하면서 코스피 시장에는 낮 12시 16분에 프로그램 매수호가 일시 효력 정지인 매수 사이드카가 발동됐다. 10월 소매판매액지수가 전월비 4.2% 감소하는 등 국내 경제지표가 부진했으나 인공지능 투자 분위기가 더 큰 영향을 미쳤다. 우에다 가즈오 일본은행 총재는 나고야 강연에서 추가 기준금리 인상 가능성을 시사했으나 국내 채권시장에는 별다른 영향이 없었다. 자산운용사의 한 채권 운용역은 외국인 매수세가 지속되는 점을 고려할 때 금통위 이후 조정받은 금리가 급등하지는 않을 것으로 진단했다.",
+        "sentences": [
+          "Korea Treasury bonds finished mixed on November 30 as medium- and short-term yields edged down while long-term yields rose, resulting in a steeper yield curve.",
+          "The 3-year KTB yield fell 1.1 basis points to 3.674%, whereas the 10-year yield increased 0.9 basis points to 3.841%.",
+          "Foreign investors net-purchased approximately 12,000 contracts of 3-year KTB futures, while 10-year KTB futures declined 18 ticks to 109.49.",
+          "The domestic stock market rallied sharply amid expectations for a stock market stabilization fund, triggering a program buying sidecar on the Kospi at 12:16 PM.",
+          "Softer domestic economic data, including a 4.2% month-on-month drop in October retail sales, were eclipsed by revived artificial intelligence investment sentiment.",
+          "Bank of Japan Governor Kazuo Ueda signaled the possibility of additional policy rate hikes during a morning lecture in Nagoya, though the remarks had little impact on the domestic bond market.",
+          "Asset managers noted that continuous foreign buying should prevent sharp yield spikes following the recent rate decision adjustment."
+        ],
+        "sentences_ko": [
+          "30일 채권시장에서 국고채 금리는 중단기물이 소폭 하락하고 장기물이 상승하면서 수익률곡선이 가팔라지는 혼조세를 나타냈다.",
+          "국고채 3년물 최종호가 수익률은 전장대비 1.1bp 하락한 3.674%, 10년물은 0.9bp 오른 3.841%를 기록했다.",
+          "외국인은 3년 국채선물을 약 1만2천계약 순매수했으며, 10년 국채선물은 18틱 내려 109.49를 보였다.",
+          "증시안정펀드 기대감 등으로 주가가 급등하면서 코스피 시장에는 낮 12시 16분에 프로그램 매수호가 일시 효력 정지인 매수 사이드카가 발동됐다.",
+          "10월 소매판매액지수가 전월비 4.2% 감소하는 등 국내 경제지표가 부진했으나 인공지능 투자 분위기가 더 큰 영향을 미쳤다.",
+          "우에다 가즈오 일본은행 총재는 나고야 강연에서 추가 기준금리 인상 가능성을 시사했으나 국내 채권시장에는 별다른 영향이 없었다.",
+          "자산운용사의 한 채권 운용역은 외국인 매수세가 지속되는 점을 고려할 때 금통위 이후 조정받은 금리가 급등하지는 않을 것으로 진단했다."
+        ]
+      },
+      {
+        "id": "20261130114553535",
+        "published_at": "2026-11-30T11:45:52+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury 2-Year Bond Auction Yields 3.690% With 0.200 Trillion Won Allocated",
+        "title_ko": "국고 2년물 입찰 3.690% 금리에 0.200조원 낙찰",
+        "summary": "The 2-year Korea Treasury bonds auction was conducted on November 30, 2026, between 10:40 and 11:00 AM with a scheduled issue date of September 10, 2026. The bidding targeted an auction amount of 200 billion won for the 2-year issue identified as Korea Treasury bonds 03625-2809. Total bidding participation reached 755 billion won, resulting in an auction bidding rate of 377.5%. Bidding yields submitted during the session ranged between a low of 3.670% and a high of 3.730%. The entire targeted amount of 200 billion won was successfully allocated at the auction. Both the lowest and highest accepted yields were identical at 3.690%, establishing the weighted average auction yield also at 3.690%. The partial acceptance rate for the competitive bidding session was recorded at 31.8%.",
+        "summary_ko": "국고 2년물 입찰은 2026년 11월 30일 10시 40분부터 11시까지 진행되었으며 발행일은 2026년 9월 10일이다. 이번 입찰은 2년물 종목인 국고 03625-2809를 대상으로 2,000억원 규모로 진행되었다. 총 응찰 금액은 7,550억원을 기록하여 응찰률 377.5%를 나타냈다. 입찰에서 접수된 응찰금리는 연 3.670%에서 3.730% 사이였다. 계획된 물량인 2,000억원이 전액 낙찰되었다. 최저낙찰금리와 최고낙찰금리는 모두 3.690%를 기록했으며 가중평균낙찰금리 역시 3.690%로 결정되었다. 부분낙찰률은 31.8%로 집계되었다.",
+        "sentences": [
+          "The 2-year Korea Treasury bonds auction was conducted on November 30, 2026, between 10:40 and 11:00 AM with a scheduled issue date of September 10, 2026.",
+          "The bidding targeted an auction amount of 200 billion won for the 2-year issue identified as Korea Treasury bonds 03625-2809.",
+          "Total bidding participation reached 755 billion won, resulting in an auction bidding rate of 377.5%.",
+          "Bidding yields submitted during the session ranged between a low of 3.670% and a high of 3.730%.",
+          "The entire targeted amount of 200 billion won was successfully allocated at the auction.",
+          "Both the lowest and highest accepted yields were identical at 3.690%, establishing the weighted average auction yield also at 3.690%.",
+          "The partial acceptance rate for the competitive bidding session was recorded at 31.8%."
+        ],
+        "sentences_ko": [
+          "국고 2년물 입찰은 2026년 11월 30일 10시 40분부터 11시까지 진행되었으며 발행일은 2026년 9월 10일이다.",
+          "이번 입찰은 2년물 종목인 국고 03625-2809를 대상으로 2,000억원 규모로 진행되었다.",
+          "총 응찰 금액은 7,550억원을 기록하여 응찰률 377.5%를 나타냈다.",
+          "입찰에서 접수된 응찰금리는 연 3.670%에서 3.730% 사이였다.",
+          "계획된 물량인 2,000억원이 전액 낙찰되었다.",
+          "최저낙찰금리와 최고낙찰금리는 모두 3.690%를 기록했으며 가중평균낙찰금리 역시 3.690%로 결정되었다.",
+          "부분낙찰률은 31.8%로 집계되었다."
+        ]
+      },
+      {
+        "id": "20261130114557353",
+        "published_at": "2026-11-30T11:45:56+09:00",
+        "source": "Infomax",
+        "title": "Monetary Stabilization Bonds 91-day maturity auctioned at 3.290 percent with 0.60 trillion won allotted",
+        "title_ko": "통안채 91일물 3.290%에 0.60조 낙찰…응찰 0.75조",
+        "summary": "Infomax reported the auction results for 91-day Monetary Stabilization Bonds. The planned issuance amount was set at 0.60 trillion won. Total bids reached 0.75 trillion won across 12 participating institutions. Bid rates ranged between 3.000 percent and 3.370 percent. The full 0.60 trillion won was allotted to 12 institutions with no partial allotments. The accepted discount rate was determined at 3.290 percent.",
+        "summary_ko": "연합인포맥스는 91일물 통화안정증권 입찰 결과를 보도했다. 발행예정액은 0.60조원으로 설정되었다. 12개사가 참여하여 총 0.75조원의 응찰액을 기록했다. 응찰금리는 3.000%에서 3.370% 사이에 분포했다. 부분 낙찰 없이 12개사에 걸쳐 0.60조원 전액이 낙찰되었다. 낙찰할인율은 3.290%로 결정되었다.",
+        "sentences": [
+          "Infomax reported the auction results for 91-day Monetary Stabilization Bonds.",
+          "The planned issuance amount was set at 0.60 trillion won.",
+          "Total bids reached 0.75 trillion won across 12 participating institutions.",
+          "Bid rates ranged between 3.000 percent and 3.370 percent.",
+          "The full 0.60 trillion won was allotted to 12 institutions with no partial allotments.",
+          "The accepted discount rate was determined at 3.290 percent."
+        ],
+        "sentences_ko": [
+          "연합인포맥스는 91일물 통화안정증권 입찰 결과를 보도했다.",
+          "발행예정액은 0.60조원으로 설정되었다.",
+          "12개사가 참여하여 총 0.75조원의 응찰액을 기록했다.",
+          "응찰금리는 3.000%에서 3.370% 사이에 분포했다.",
+          "부분 낙찰 없이 12개사에 걸쳐 0.60조원 전액이 낙찰되었다.",
+          "낙찰할인율은 3.290%로 결정되었다."
+        ]
+      },
+      {
+        "id": "20261130165328632",
+        "published_at": "2026-11-30T16:53:27+09:00",
+        "source": "Infomax",
+        "title": "Korean interest rate swaps closed mostly higher on November 30 with participants focusing on ultra-long tenors amid quiet market conditions",
+        "title_ko": "30일 서울 채권시장 IRS 금리는 대체로 소폭 상승 마감했으며, 시장 참가자들은 조용한 분위기 속 초장기 구간을 주시",
+        "summary": "Interest rate swap rates in the Seoul bond market mostly rose in quiet trading on November 30. As of 4:30 PM, the 1-year IRS rate increased by 1.75 bp from the previous session to 3.6775%. The 3-year IRS rate declined by 0.25 bp, while the 5-year rate edged up by 0.75 bp. The 10-year IRS rate rose by 2.25 bp in late afternoon activity. A market participant noted that trading was quiet during the day, with receiving offers increasing around 4:00 PM and quotes suggesting position unwinding in ultra-long tenors. Cross-currency swap rates mostly declined, with 1-year rising 0.50 bp and 3-year and 5-year falling 1.00 bp and 2.00 bp respectively. The swap basis reversal gap between CRS and IRS widened, increasing by 1.25 bp for 1-year and 2.75 bp for 5-year.",
+        "summary_ko": "30일 서울 채권시장의 금리스와프(IRS) 금리는 조용한 거래 속에서 대체로 소폭 상승 마감했다. 오후 4시 30분 기준 1년 IRS 금리는 전 거래일 대비 1.75bp 상승한 3.6775%를 기록했다. 3년 IRS 금리는 0.25bp 하락했고, 5년 금리는 0.75bp 올랐다. 10년 IRS 금리는 장 마감 무렵 2.25bp 상승했다. 한 시장 참가자는 장중 분위기가 조용했으나 오후 4시경부터 오퍼가 다소 늘고 초장기 구간에서는 기존 포지션을 정리하는 듯한 호가가 관측되었다고 전했다. 통화스왑(CRS) 금리는 대체로 하락하여 1년은 0.50bp 올랐으나 3년과 5년은 각각 1.00bp와 2.00bp 하락했다. CRS와 IRS의 차이를 나타내는 스와프 베이시스 역전 폭은 확대되어 1년 구간이 1.25bp, 5년 구간이 2.75bp 커졌다.",
+        "sentences": [
+          "Interest rate swap rates in the Seoul bond market mostly rose in quiet trading on November 30.",
+          "As of 4:30 PM, the 1-year IRS rate increased by 1.75 bp from the previous session to 3.6775%.",
+          "The 3-year IRS rate declined by 0.25 bp, while the 5-year rate edged up by 0.75 bp.",
+          "The 10-year IRS rate rose by 2.25 bp in late afternoon activity.",
+          "A market participant noted that trading was quiet during the day, with receiving offers increasing around 4:00 PM and quotes suggesting position unwinding in ultra-long tenors.",
+          "Cross-currency swap rates mostly declined, with 1-year rising 0.50 bp and 3-year and 5-year falling 1.00 bp and 2.00 bp respectively.",
+          "The swap basis reversal gap between CRS and IRS widened, increasing by 1.25 bp for 1-year and 2.75 bp for 5-year."
+        ],
+        "sentences_ko": [
+          "30일 서울 채권시장의 금리스와프(IRS) 금리는 조용한 거래 속에서 대체로 소폭 상승 마감했다.",
+          "오후 4시 30분 기준 1년 IRS 금리는 전 거래일 대비 1.75bp 상승한 3.6775%를 기록했다.",
+          "3년 IRS 금리는 0.25bp 하락했고, 5년 금리는 0.75bp 올랐다.",
+          "10년 IRS 금리는 장 마감 무렵 2.25bp 상승했다.",
+          "한 시장 참가자는 장중 분위기가 조용했으나 오후 4시경부터 오퍼가 다소 늘고 초장기 구간에서는 기존 포지션을 정리하는 듯한 호가가 관측되었다고 전했다.",
+          "통화스왑(CRS) 금리는 대체로 하락하여 1년은 0.50bp 올랐으나 3년과 5년은 각각 1.00bp와 2.00bp 하락했다.",
+          "CRS와 IRS의 차이를 나타내는 스와프 베이시스 역전 폭은 확대되어 1년 구간이 1.25bp, 5년 구간이 2.75bp 커졌다."
+        ]
+      },
+      {
+        "id": "20261130111717235",
+        "published_at": "2026-11-30T11:17:16+09:00",
+        "source": "Infomax",
+        "title": "Korea's October retail sales post steepest fall in six years despite $1 trillion exports",
+        "title_ko": "수출 1조달러 달성에도 소매판매 6년여만에 최대 감소",
+        "summary": "Korea's National Data Office reported on 30 November that October retail sales fell 4.2% month on month to an index level of 100.4 (seasonally adjusted, 2020=100), the largest drop since July 2020. All three goods categories declined: non-durables by 2.6%, durables by 5.9% and semi-durables by 6.6%, with communications equipment and computer sales plunging 18.0% after September's new iPhone release and chipflation-driven computer price increases. Services production fell 1.6% month on month, with wholesale and retail down 6.3% and accommodation and food services down 3.1%, the latter the biggest drop since February 2022. KB Securities researcher Ryu Jin said exports' spillover to domestic demand may be limited and the gap between export-driven growth and household sentiment could persist, noting first-half private consumption recovery owed much to financial services consumption and government disaster relief payments. Ministry of Finance and Economy (MOFE) economic analysis director Lim Hong-ki said short-term fluctuations should not be over-read and that services production and retail sales were recovering gradually versus last year, with January-October services output up 4.1% and retail sales up 1.2% year on year. Lim added that semiconductor dividends and large bonuses should feed into consumption with a lag, and that slower inflation, employment gains and higher household transfers next year should support consumption.",
+        "summary_ko": "국가데이터처는 30일 발표한 10월 산업활동동향에서 소매판매액지수(계절조정, 2020년=100)가 전월보다 4.2% 감소한 100.4를 기록했다고 밝혔으며, 이는 2020년 7월 이후 최대 감소 폭이다. 음식료품 등 비내구재(-2.6%), 통신기기·컴퓨터 등 내구재(-5.9%), 의복 등 준내구재(-6.6%) 판매가 모두 줄었고, 특히 통신기기·컴퓨터 판매는 9월 아이폰 신제품 출시 기저효과와 칩플레이션에 따른 컴퓨터 가격 인상 영향으로 18.0% 급감했다. 서비스업 생산은 전월보다 1.6% 줄었고 내수 밀접 업종인 도소매업(-6.3%)과 숙박·음식점업(-3.1%)이 크게 감소했으며, 숙박·음식점업은 2022년 2월 이후 최대 폭으로 줄었다. KB증권 류진 연구원은 수출 호조가 전체 성장률을 끌어올려도 내수 파급은 제한적일 수 있으며 수출 경기와 체감경기 간 괴리가 당분간 이어질 가능성이 높다고 분석하고, 올해 상반기 민간소비 회복도 금융 서비스 소비 증가와 정부 재난지원금 지급에 상당 부분 기인했다고 설명했다. 재정경제부 임홍기 경제분석과장은 월별 변동성이 확대된 만큼 단기 등락보다 추세와 전년 동월 대비 수준을 종합적으로 고려해 경기를 판단할 필요가 있다며, 서비스업 생산과 소매판매는 작년 대비 완만하게 회복하고 있다고 말했다. 임 과장은 1~10월 서비스업 생산이 전년 같은 기간보다 4.1%, 소매판매가 1.2% 증가했다고 밝히고, 반도체 기업의 배당과 대규모 성과급이 시차를 두고 소비로 이어질 것이며 내년 물가 상승세 둔화와 고용 개선, 가계 이전지출 확대도 소비 회복에 긍정적으로 작용할 것으로 전망했다.",
+        "sentences": [
+          "Korea's National Data Office reported on 30 November that October retail sales fell 4.2% month on month to an index level of 100.4 (seasonally adjusted, 2020=100), the largest drop since July 2020.",
+          "All three goods categories declined: non-durables by 2.6%, durables by 5.9% and semi-durables by 6.6%, with communications equipment and computer sales plunging 18.0% after September's new iPhone release and chipflation-driven computer price increases.",
+          "Services production fell 1.6% month on month, with wholesale and retail down 6.3% and accommodation and food services down 3.1%, the latter the biggest drop since February 2022.",
+          "KB Securities researcher Ryu Jin said exports' spillover to domestic demand may be limited and the gap between export-driven growth and household sentiment could persist, noting first-half private consumption recovery owed much to financial services consumption and government disaster relief payments.",
+          "Ministry of Finance and Economy (MOFE) economic analysis director Lim Hong-ki said short-term fluctuations should not be over-read and that services production and retail sales were recovering gradually versus last year, with January-October services output up 4.1% and retail sales up 1.2% year on year.",
+          "Lim added that semiconductor dividends and large bonuses should feed into consumption with a lag, and that slower inflation, employment gains and higher household transfers next year should support consumption."
+        ],
+        "sentences_ko": [
+          "국가데이터처는 30일 발표한 10월 산업활동동향에서 소매판매액지수(계절조정, 2020년=100)가 전월보다 4.2% 감소한 100.4를 기록했다고 밝혔으며, 이는 2020년 7월 이후 최대 감소 폭이다.",
+          "음식료품 등 비내구재(-2.6%), 통신기기·컴퓨터 등 내구재(-5.9%), 의복 등 준내구재(-6.6%) 판매가 모두 줄었고, 특히 통신기기·컴퓨터 판매는 9월 아이폰 신제품 출시 기저효과와 칩플레이션에 따른 컴퓨터 가격 인상 영향으로 18.0% 급감했다.",
+          "서비스업 생산은 전월보다 1.6% 줄었고 내수 밀접 업종인 도소매업(-6.3%)과 숙박·음식점업(-3.1%)이 크게 감소했으며, 숙박·음식점업은 2022년 2월 이후 최대 폭으로 줄었다.",
+          "KB증권 류진 연구원은 수출 호조가 전체 성장률을 끌어올려도 내수 파급은 제한적일 수 있으며 수출 경기와 체감경기 간 괴리가 당분간 이어질 가능성이 높다고 분석하고, 올해 상반기 민간소비 회복도 금융 서비스 소비 증가와 정부 재난지원금 지급에 상당 부분 기인했다고 설명했다.",
+          "재정경제부 임홍기 경제분석과장은 월별 변동성이 확대된 만큼 단기 등락보다 추세와 전년 동월 대비 수준을 종합적으로 고려해 경기를 판단할 필요가 있다며, 서비스업 생산과 소매판매는 작년 대비 완만하게 회복하고 있다고 말했다.",
+          "임 과장은 1~10월 서비스업 생산이 전년 같은 기간보다 4.1%, 소매판매가 1.2% 증가했다고 밝히고, 반도체 기업의 배당과 대규모 성과급이 시차를 두고 소비로 이어질 것이며 내년 물가 상승세 둔화와 고용 개선, 가계 이전지출 확대도 소비 회복에 긍정적으로 작용할 것으로 전망했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-11-30",
     "source": "KOFIA",
