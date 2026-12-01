@@ -2256,6 +2256,139 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-02T04:33:46.933342+09:00",
+    "window_start": "2026-12-01T04:30:00+09:00",
+    "window_end": "2026-12-02T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261201163903140",
+        "published_at": "2026-12-01T16:39:02+09:00",
+        "source": "Infomax",
+        "title": "Korean Treasury Bonds Rise as Growth Outlook and K-Bonus Concerns Spur Weakness",
+        "title_ko": "국고채 금리 상승… 성장 전망 및 K-보너스 우려 반영",
+        "summary": "Korea Treasury bonds closed higher in yield on December 1, driven by rising stock markets and concerns over potential cash-support plans. The 3-year KTB yield rose 1.9 bp to 3.693 percent, and the 10-year yield advanced 1.9 bp to 3.860 percent. President Lee Jae-myung stated in a Cabinet meeting that economic condition changes, such as sharply upgraded growth forecasts, make interest rate adjustments for price stability a reality, while emphasizing active measures to minimize high-rate impacts on domestic demand. Market participants also weighed discussions around a potential 'K-bonus' or cash distribution funded by excess tax revenues, raising possibilities of an early next-year supplementary budget. During the 30-year KTB auction, 600 billion won was allocated at yields ranging from 3.830 percent to 3.870 percent, resulting in a split due to strong demand from end-users.",
+        "summary_ko": "1일 국고채 금리는 증시 호조와 현금성 지원 가능성에 대한 우려가 겹치며 상승 마감했다. 국고채 3년물 최종호가 수익률은 전장 대비 1.9bp 오른 3.693%, 10년물은 1.9bp 오른 3.860%를 기록했다. 이재명 대통령은 국무회의에서 성장률 전망치 상향 등 경제여건 변화로 물가 안정을 위한 금리 조정이 불가피하다고 언급하는 한편 고금리가 내수에 미칠 파장을 최소화할 대책을 강구해야 한다고 밝혔다. 초과세수를 활용한 'K-보너스' 형태의 국민 배당 방안과 내년 초 추가경정예산 편성 가능성이 채권시장의 약세 압력으로 작용했다. 이날 실시된 30년물 국고채 입찰에서는 6,000억 원 규모가 3.830%~3.870% 수준에 낙찰되었으며, 최종수요자 중심의 강한 수요로 인해 스플릿이 발생했다.",
+        "sentences": [
+          "Korea Treasury bonds closed higher in yield on December 1, driven by rising stock markets and concerns over potential cash-support plans.",
+          "The 3-year KTB yield rose 1.9 bp to 3.693 percent, and the 10-year yield advanced 1.9 bp to 3.860 percent.",
+          "President Lee Jae-myung stated in a Cabinet meeting that economic condition changes, such as sharply upgraded growth forecasts, make interest rate adjustments for price stability a reality, while emphasizing active measures to minimize high-rate impacts on domestic demand.",
+          "Market participants also weighed discussions around a potential 'K-bonus' or cash distribution funded by excess tax revenues, raising possibilities of an early next-year supplementary budget.",
+          "During the 30-year KTB auction, 600 billion won was allocated at yields ranging from 3.830 percent to 3.870 percent, resulting in a split due to strong demand from end-users."
+        ],
+        "sentences_ko": [
+          "1일 국고채 금리는 증시 호조와 현금성 지원 가능성에 대한 우려가 겹치며 상승 마감했다.",
+          "국고채 3년물 최종호가 수익률은 전장 대비 1.9bp 오른 3.693%, 10년물은 1.9bp 오른 3.860%를 기록했다.",
+          "이재명 대통령은 국무회의에서 성장률 전망치 상향 등 경제여건 변화로 물가 안정을 위한 금리 조정이 불가피하다고 언급하는 한편 고금리가 내수에 미칠 파장을 최소화할 대책을 강구해야 한다고 밝혔다.",
+          "초과세수를 활용한 'K-보너스' 형태의 국민 배당 방안과 내년 초 추가경정예산 편성 가능성이 채권시장의 약세 압력으로 작용했다.",
+          "이날 실시된 30년물 국고채 입찰에서는 6,000억 원 규모가 3.830%~3.870% 수준에 낙찰되었으며, 최종수요자 중심의 강한 수요로 인해 스플릿이 발생했다."
+        ]
+      },
+      {
+        "id": "20261201115328572",
+        "published_at": "2026-12-01T11:53:27+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury Bonds 30-Year Auction Yields 3.868% on 0.6 Trillion Won Allocation",
+        "title_ko": "국고채 30년물 입찰에서 0.6조 원이 3.868% 금리로 낙찰됨",
+        "summary": "An auction for 30-year Korea Treasury bonds amounting to 600 billion won took place on December 1, 2026, from 10:40 to 11:00 AM. The auction featured the 30-year issue designated as KTB 04500-5609 with an issue date of September 10, 2026. Total bidding participation reached 1,602 billion won, resulting in a bidding rate of 267.0 percent. Participating bids submitted yields ranging between 3.830 percent and 3.905 percent. The entire announced auction allocation of 600 billion won was successfully distributed. Winning auction yields recorded a lowest rate of 3.830 percent, a highest rate of 3.870 percent, and a weighted average yield of 3.868 percent. The partial allocation rate for the 30-year Korea Treasury bond auction was recorded at 9.1 percent.",
+        "summary_ko": "2026년 12월 1일 오전 10시 40분부터 11시까지 30년물 국고채 6,000억 원 규모의 입찰이 진행되었다. 이번 입찰 대상은 발행일이 2026년 9월 10일인 30년물 국고 04500-5609 종목이다. 총 응찰 금액은 1조 6,020억 원을 기록하여 응찰률 267.0퍼센트를 나타냈다. 참가자들이 제시한 응찰 금리는 3.830퍼센트에서 3.905퍼센트 사이였다. 공고된 입찰 금액인 6,000억 원 전량이 낙찰되었다. 낙찰 금리는 최저 3.830퍼센트, 최고 3.870퍼센트, 가중평균 낙찰 금리 3.868퍼센트를 기록했다. 30년물 국고채 입찰의 부분낙찰률은 9.1퍼센트로 집계됐다.",
+        "sentences": [
+          "An auction for 30-year Korea Treasury bonds amounting to 600 billion won took place on December 1, 2026, from 10:40 to 11:00 AM.",
+          "The auction featured the 30-year issue designated as KTB 04500-5609 with an issue date of September 10, 2026.",
+          "Total bidding participation reached 1,602 billion won, resulting in a bidding rate of 267.0 percent.",
+          "Participating bids submitted yields ranging between 3.830 percent and 3.905 percent.",
+          "The entire announced auction allocation of 600 billion won was successfully distributed.",
+          "Winning auction yields recorded a lowest rate of 3.830 percent, a highest rate of 3.870 percent, and a weighted average yield of 3.868 percent.",
+          "The partial allocation rate for the 30-year Korea Treasury bond auction was recorded at 9.1 percent."
+        ],
+        "sentences_ko": [
+          "2026년 12월 1일 오전 10시 40분부터 11시까지 30년물 국고채 6,000억 원 규모의 입찰이 진행되었다.",
+          "이번 입찰 대상은 발행일이 2026년 9월 10일인 30년물 국고 04500-5609 종목이다.",
+          "총 응찰 금액은 1조 6,020억 원을 기록하여 응찰률 267.0퍼센트를 나타냈다.",
+          "참가자들이 제시한 응찰 금리는 3.830퍼센트에서 3.905퍼센트 사이였다.",
+          "공고된 입찰 금액인 6,000억 원 전량이 낙찰되었다.",
+          "낙찰 금리는 최저 3.830퍼센트, 최고 3.870퍼센트, 가중평균 낙찰 금리 3.868퍼센트를 기록했다.",
+          "30년물 국고채 입찰의 부분낙찰률은 9.1퍼센트로 집계됐다."
+        ]
+      },
+      {
+        "id": "20261201111753815",
+        "published_at": "2026-12-01T11:17:53+09:00",
+        "source": "Infomax",
+        "title": "Bank of Korea Accepts 0.700 Trillion Won in 2-Year Monetary Stabilization Bond Early Repurchase Out of 2.400 Trillion Won Bidding",
+        "title_ko": "한국은행, 2조 4,000억 원 응찰 속 통안채 2년물 중도환매 7,000억 원 낙찰",
+        "summary": "The Bank of Korea conducted an early repurchase of two-year Monetary Stabilization Bonds with a planned purchase amount of 700 billion won. Total bidding reached 2.400 trillion won, while the successful accepted amount was finalized at 700 billion won. For the two-year Monetary Stabilization Bond issue 02400-2707-02, bidding reached 250 billion won with an accepted amount of 130 billion won at successful yields ranging from 3.580% to 3.595% and partial acceptance rates of 0% to 50%. For the two-year Monetary Stabilization Bond issue 02500-2710-02, bidding totaled 2.150 trillion won with 570 billion won accepted at successful yields between 3.690% and 3.700% and partial acceptance rates from 25% to 50%. Security delivery and settlement for the early repurchase auction are scheduled for Thursday, December 3, 2026.",
+        "summary_ko": "한국은행은 매입 예정 금액을 7,000억 원으로 설정하여 2년물 통안증권 중도환매를 실시했다. 전체 응찰액은 2조 4,000억 원을 기록했으며 낙찰액은 7,000억 원으로 확정됐다. 2년물 통안증권 02400-2707-02 종목은 2,500억 원 응찰에 1,300억 원이 낙찰되었으며, 낙찰금리는 3.580%~3.595%, 부분낙찰률은 0~50%를 기록했다. 2년물 통안증권 02500-2710-02 종목은 2조 1,500억 원 응찰에 5,700억 원이 낙찰되었으며, 낙찰금리는 3.690%~3.700%, 부분낙찰률은 25~50%를 기록했다. 해당 중도환매의 증권 인도 및 대금 결제일은 2026년 12월 3일 목요일이다.",
+        "sentences": [
+          "The Bank of Korea conducted an early repurchase of two-year Monetary Stabilization Bonds with a planned purchase amount of 700 billion won.",
+          "Total bidding reached 2.400 trillion won, while the successful accepted amount was finalized at 700 billion won.",
+          "For the two-year Monetary Stabilization Bond issue 02400-2707-02, bidding reached 250 billion won with an accepted amount of 130 billion won at successful yields ranging from 3.580% to 3.595% and partial acceptance rates of 0% to 50%.",
+          "For the two-year Monetary Stabilization Bond issue 02500-2710-02, bidding totaled 2.150 trillion won with 570 billion won accepted at successful yields between 3.690% and 3.700% and partial acceptance rates from 25% to 50%.",
+          "Security delivery and settlement for the early repurchase auction are scheduled for Thursday, December 3, 2026."
+        ],
+        "sentences_ko": [
+          "한국은행은 매입 예정 금액을 7,000억 원으로 설정하여 2년물 통안증권 중도환매를 실시했다.",
+          "전체 응찰액은 2조 4,000억 원을 기록했으며 낙찰액은 7,000억 원으로 확정됐다.",
+          "2년물 통안증권 02400-2707-02 종목은 2,500억 원 응찰에 1,300억 원이 낙찰되었으며, 낙찰금리는 3.580%~3.595%, 부분낙찰률은 0~50%를 기록했다.",
+          "2년물 통안증권 02500-2710-02 종목은 2조 1,500억 원 응찰에 5,700억 원이 낙찰되었으며, 낙찰금리는 3.690%~3.700%, 부분낙찰률은 25~50%를 기록했다.",
+          "해당 중도환매의 증권 인도 및 대금 결제일은 2026년 12월 3일 목요일이다."
+        ]
+      },
+      {
+        "id": "20261201164248154",
+        "published_at": "2026-12-01T16:42:47+09:00",
+        "source": "Infomax",
+        "title": "Interest Rate Swaps Rise as Bear Flattening Dominates Quiet Seoul Bond Market",
+        "title_ko": "한산한 서울 채권시장 속 IRS 금리 상승 및 베어 플래트닝 전개",
+        "summary": "Interest rate swap rates rose across all tenors in the Seoul bond market, accompanied by a bear flattening trend where short-term yields increased more than long-term yields. As of 4:29 PM, the 1-year interest rate swap rate closed 1.50 bp higher at 3.6925 percent compared to the previous trading session. The 2-year tenor rose by 2.00 bp, the 3-year tenor climbed by 1.50 bp, and the 5-year tenor added 0.75 bp to 3.6550 percent. The 10-year interest rate swap rate finished the day up 0.25 bp at 3.6700 percent. A securities firm dealer noted that while trading was relatively active in tenors of 1 year or less, activity slowed significantly in the afternoon due to limited payer demand despite a dominance of receive flows beyond 2 years. Cross-currency swap rates based on SOFR also increased across all tenors, with the 1-year section rising 0.50 bp to 3.4450 percent and the 5-year section moving up 1.00 bp to 3.2050 percent. The 10-year cross-currency swap rate advanced 1.00 bp to 3.1050 percent, while swap basis reversal gaps showed mixed movements across individual tenors.",
+        "summary_ko": "서울 채권시장에서 이자율스왑(IRS) 금리가 전 구간에서 상승한 가운데 단기 금리가 장기보다 더 크게 오르는 베어 플래트닝 흐름이 나타났다. 오후 4시 29분 기준 1년 IRS 금리는 전 거래일 대비 1.50bp 오른 3.6925%를 기록했다. 2년물은 2.00bp, 3년물은 1.50bp 올랐으며, 5년물은 0.75bp 상승한 3.6550%를 나타냈다. 10년물 IRS 금리는 전일 대비 0.25bp 오른 3.6700%로 마감했다. 한 증권사 딜러는 1년 이하 구간에서 비교적 거래가 활발했던 반면 오후 들어 2년 이상 구간에서는 리시브가 우세했으나 페이 수요가 부족해 거래가 한산했다고 전했다. SOFR 기준 통화스왑(CRS) 금리도 전 구간에서 상승하여 1년 구간은 0.50bp 오른 3.4450%, 5년 구간은 1.00bp 오른 3.2050%를 기록했다. 10년물 CRS 금리는 1.00bp 상승한 3.1050%를 나타냈고, 스와프 베이시스 역전 폭은 구간별로 혼조세를 보였다.",
+        "sentences": [
+          "Interest rate swap rates rose across all tenors in the Seoul bond market, accompanied by a bear flattening trend where short-term yields increased more than long-term yields.",
+          "As of 4:29 PM, the 1-year interest rate swap rate closed 1.50 bp higher at 3.6925 percent compared to the previous trading session.",
+          "The 2-year tenor rose by 2.00 bp, the 3-year tenor climbed by 1.50 bp, and the 5-year tenor added 0.75 bp to 3.6550 percent.",
+          "The 10-year interest rate swap rate finished the day up 0.25 bp at 3.6700 percent.",
+          "A securities firm dealer noted that while trading was relatively active in tenors of 1 year or less, activity slowed significantly in the afternoon due to limited payer demand despite a dominance of receive flows beyond 2 years.",
+          "Cross-currency swap rates based on SOFR also increased across all tenors, with the 1-year section rising 0.50 bp to 3.4450 percent and the 5-year section moving up 1.00 bp to 3.2050 percent.",
+          "The 10-year cross-currency swap rate advanced 1.00 bp to 3.1050 percent, while swap basis reversal gaps showed mixed movements across individual tenors."
+        ],
+        "sentences_ko": [
+          "서울 채권시장에서 이자율스왑(IRS) 금리가 전 구간에서 상승한 가운데 단기 금리가 장기보다 더 크게 오르는 베어 플래트닝 흐름이 나타났다.",
+          "오후 4시 29분 기준 1년 IRS 금리는 전 거래일 대비 1.50bp 오른 3.6925%를 기록했다.",
+          "2년물은 2.00bp, 3년물은 1.50bp 올랐으며, 5년물은 0.75bp 상승한 3.6550%를 나타냈다.",
+          "10년물 IRS 금리는 전일 대비 0.25bp 오른 3.6700%로 마감했다.",
+          "한 증권사 딜러는 1년 이하 구간에서 비교적 거래가 활발했던 반면 오후 들어 2년 이상 구간에서는 리시브가 우세했으나 페이 수요가 부족해 거래가 한산했다고 전했다.",
+          "SOFR 기준 통화스왑(CRS) 금리도 전 구간에서 상승하여 1년 구간은 0.50bp 오른 3.4450%, 5년 구간은 1.00bp 오른 3.2050%를 기록했다.",
+          "10년물 CRS 금리는 1.00bp 상승한 3.1050%를 나타냈고, 스와프 베이시스 역전 폭은 구간별로 혼조세를 보였다."
+        ]
+      },
+      {
+        "id": "20261201100004629",
+        "published_at": "2026-12-01T10:00:03+09:00",
+        "source": "Infomax",
+        "title": "Ministry of Finance and Economy and Infomax to Host 13th KTB International Conference on Dec 8",
+        "title_ko": "재경부·연합인포맥스, 8일 제13회 KTB 국제 컨퍼런스 개최",
+        "summary": "The Ministry of Finance and Economy (MOFE) and Infomax will jointly host the 13th KTB International Conference on December 8 at the Four Seasons Hotel Seoul. The event focuses on the theme of Korea Treasury bonds' new leap forward following their inclusion in the World Government Bond Index. Deputy Prime Minister and MOFE Minister Lee Hyung-il and Infomax President Hwang Jung-wook will deliver opening remarks, followed by a congratulatory speech from FTSE CEO Fiona Bassett. Session discussions will cover changes in the Korean government bond market after WGBI inclusion, 2027 global economic and debt market outlooks, and structural changes in the KTB market. MOFE Treasury Bureau Director Hwang Soon-kwan will conclude the conference by presenting the 2027 KTB issuance plan and policy direction. Around 50 high-ranking domestic and foreign guests and 300 market participants are expected to attend, with live streaming via Infomax's YouTube channel.",
+        "summary_ko": "재정경제부와 연합인포맥스는 오는 8일 서울 포시즌스 호텔에서 제13회 KTB 국제 컨퍼런스를 공동 개최한다. 이번 행사는 세계국채지수 편입 이후 국고채의 새로운 도약을 주제로 진행된다. 이형일 부총리 겸 재경부 장관과 황정욱 연합인포맥스 대표이사가 개회사와 인사말을 하고 피오나 바셋 FTSE 최고경영자가 축사를 맡는다. 세션 토론에서는 WGBI 편입 이후 한국 국채시장 변화, 2027년 글로벌 경제 및 국채시장 전망, 국고채시장 구조변화 등이 다뤄진다. 황순관 재경부 국고실장은 2027년 국고채 발행계획 및 정책방향 발표로 행사를 마무리한다. 기관장급 내외빈 약 50명과 시장 관계자 약 300명이 참석하며 연합인포맥스 유튜브로 생중계된다.",
+        "sentences": [
+          "The Ministry of Finance and Economy (MOFE) and Infomax will jointly host the 13th KTB International Conference on December 8 at the Four Seasons Hotel Seoul.",
+          "The event focuses on the theme of Korea Treasury bonds' new leap forward following their inclusion in the World Government Bond Index.",
+          "Deputy Prime Minister and MOFE Minister Lee Hyung-il and Infomax President Hwang Jung-wook will deliver opening remarks, followed by a congratulatory speech from FTSE CEO Fiona Bassett.",
+          "Session discussions will cover changes in the Korean government bond market after WGBI inclusion, 2027 global economic and debt market outlooks, and structural changes in the KTB market.",
+          "MOFE Treasury Bureau Director Hwang Soon-kwan will conclude the conference by presenting the 2027 KTB issuance plan and policy direction.",
+          "Around 50 high-ranking domestic and foreign guests and 300 market participants are expected to attend, with live streaming via Infomax's YouTube channel."
+        ],
+        "sentences_ko": [
+          "재정경제부와 연합인포맥스는 오는 8일 서울 포시즌스 호텔에서 제13회 KTB 국제 컨퍼런스를 공동 개최한다.",
+          "이번 행사는 세계국채지수 편입 이후 국고채의 새로운 도약을 주제로 진행된다.",
+          "이형일 부총리 겸 재경부 장관과 황정욱 연합인포맥스 대표이사가 개회사와 인사말을 하고 피오나 바셋 FTSE 최고경영자가 축사를 맡는다.",
+          "세션 토론에서는 WGBI 편입 이후 한국 국채시장 변화, 2027년 글로벌 경제 및 국채시장 전망, 국고채시장 구조변화 등이 다뤄진다.",
+          "황순관 재경부 국고실장은 2027년 국고채 발행계획 및 정책방향 발표로 행사를 마무리한다.",
+          "기관장급 내외빈 약 50명과 시장 관계자 약 300명이 참석하며 연합인포맥스 유튜브로 생중계된다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-01",
     "source": "KOFIA",
