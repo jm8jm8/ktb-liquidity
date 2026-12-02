@@ -2256,6 +2256,120 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-03T04:33:55.849945+09:00",
+    "window_start": "2026-12-02T04:30:00+09:00",
+    "window_end": "2026-12-03T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261202110813915",
+        "published_at": "2026-12-02T11:08:12+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury Bond Yields Rise Sharply Amid Risk-On Sentiment and Foreign Futures Selling",
+        "title_ko": "국고채 금리 일제히 상승…외국인 선물 매도와 위험선호 심리 영향",
+        "summary": "Korea Treasury bond yields rose sharply across all tenors during the morning session on December 2, driven by overnight US Treasury yield gains and a strong KOSPI rally. Foreign investors shifted to substantial net sellers of KTB futures, exacerbating the weakness in the domestic bond market. At 11:04 AM, the benchmark 3-year KTB yield increased 7.5bp from the previous session's base price to 3.763%, and the 10-year yield rose 8.7bp to 3.942%. The 3-year and 10-year KTB futures declined 24 ticks and 78 ticks, trading at 103.43 and 108.67, respectively, while foreign investors net-sold 6,692 contracts of 3-year futures and 2,806 contracts of 10-year futures. Ruling and opposition parties agreed to increase next year's budget by 4.1 trillion won compared to the government proposal, funded through the Future Response Fund without issuing additional government bonds. The ruling and opposition parties also plan to reduce the net issuance scale of KTBs for next year by 5 trillion won to a total of 17.5 trillion won, utilizing the Future Response Fund, and establish legal grounds to repay government bonds using surplus fund resources. Statistics Korea reported that November consumer price inflation rose 2.7% year-on-year, coming in slightly below Infomax's market forecast of 2.82%.",
+        "summary_ko": "12일 오전 장에서 국고채 금리는 간밤 미국 국채 금리 상승과 코스피 강세에 따른 위험선호 심리로 인해 전 테너에 걸쳐 일제히 큰 폭으로 상승했다. 외국인 투자자들이 상당한 규모의 국채선물 순매도로 돌아서면서 국내 채권시장의 약세를 부추겼다. 오전 11시 4분 현재 국고채 3년 지표물 금리는 전거래일 민평 대비 7.5bp 오른 3.763%, 10년물은 8.7bp 높아진 3.942%를 기록했다. 3년 및 10년 국채선물은 각각 24틱 내린 103.43과 78틱 하락한 108.67에 거래되었고, 외국인 투자자는 3년 국채선물 6,692계약과 10년 국채선물 2,806계약을 순매도했다. 여야는 내년도 예산안을 정부안 대비 4조 1천억 원 순증하기로 합의했으며, 순증 재원은 추가 국채 발행 없이 미래대응기금 재원으로 충당하기로 했다. 또한 여야는 미래대응기금을 활용해 내년도 국고채 순증 발행 규모를 정부안 12조 5천억 원에 5조 원을 추가 축소하여 총 17조 5천억 원으로 줄이고, 여유자금을 활용한 국채 상환 근거를 신설할 방침이다. 국가데이터처에 따르면 11월 소비자물가 상승률은 2.7%를 기록해 연합인포맥스가 집계한 시장 예상치인 2.82%를 소폭 밑돌았다.",
+        "sentences": [
+          "Korea Treasury bond yields rose sharply across all tenors during the morning session on December 2, driven by overnight US Treasury yield gains and a strong KOSPI rally.",
+          "Foreign investors shifted to substantial net sellers of KTB futures, exacerbating the weakness in the domestic bond market.",
+          "At 11:04 AM, the benchmark 3-year KTB yield increased 7.5bp from the previous session's base price to 3.763%, and the 10-year yield rose 8.7bp to 3.942%.",
+          "The 3-year and 10-year KTB futures declined 24 ticks and 78 ticks, trading at 103.43 and 108.67, respectively, while foreign investors net-sold 6,692 contracts of 3-year futures and 2,806 contracts of 10-year futures.",
+          "Ruling and opposition parties agreed to increase next year's budget by 4.1 trillion won compared to the government proposal, funded through the Future Response Fund without issuing additional government bonds.",
+          "The ruling and opposition parties also plan to reduce the net issuance scale of KTBs for next year by 5 trillion won to a total of 17.5 trillion won, utilizing the Future Response Fund, and establish legal grounds to repay government bonds using surplus fund resources.",
+          "Statistics Korea reported that November consumer price inflation rose 2.7% year-on-year, coming in slightly below Infomax's market forecast of 2.82%."
+        ],
+        "sentences_ko": [
+          "12일 오전 장에서 국고채 금리는 간밤 미국 국채 금리 상승과 코스피 강세에 따른 위험선호 심리로 인해 전 테너에 걸쳐 일제히 큰 폭으로 상승했다.",
+          "외국인 투자자들이 상당한 규모의 국채선물 순매도로 돌아서면서 국내 채권시장의 약세를 부추겼다.",
+          "오전 11시 4분 현재 국고채 3년 지표물 금리는 전거래일 민평 대비 7.5bp 오른 3.763%, 10년물은 8.7bp 높아진 3.942%를 기록했다.",
+          "3년 및 10년 국채선물은 각각 24틱 내린 103.43과 78틱 하락한 108.67에 거래되었고, 외국인 투자자는 3년 국채선물 6,692계약과 10년 국채선물 2,806계약을 순매도했다.",
+          "여야는 내년도 예산안을 정부안 대비 4조 1천억 원 순증하기로 합의했으며, 순증 재원은 추가 국채 발행 없이 미래대응기금 재원으로 충당하기로 했다.",
+          "또한 여야는 미래대응기금을 활용해 내년도 국고채 순증 발행 규모를 정부안 12조 5천억 원에 5조 원을 추가 축소하여 총 17조 5천억 원으로 줄이고, 여유자금을 활용한 국채 상환 근거를 신설할 방침이다.",
+          "국가데이터처에 따르면 11월 소비자물가 상승률은 2.7%를 기록해 연합인포맥스가 집계한 시장 예상치인 2.82%를 소폭 밑돌았다."
+        ]
+      },
+      {
+        "id": "20261202093358287",
+        "published_at": "2026-12-02T09:33:57+09:00",
+        "source": "Infomax",
+        "title": "Ruling and opposition parties: 2027 net KTB issuance cut by 17.5 trillion won",
+        "title_ko": "여야 \"2027년도 국고채 순증 발행, 총 17.5조원 축소\"",
+        "summary": "According to an Infomax headline dated December 2, 2026, the ruling and opposition parties called for the net issuance of Korea Treasury bonds in 2027 to be reduced by a total of 17.5 trillion won. The headline states that the reduction applies to net new issuance of KTBs for fiscal year 2027. The figure of 17.5 trillion won and the 2027 fiscal year are taken directly from the source headline. The underlying article body was not available, so no further details on the issuance schedule or breakdown could be confirmed from this source. The report was carried by Infomax under bond, financial and economic categories on December 2, 2026.",
+        "summary_ko": "2026년 12월 2일자 연합인포맥스 제목에 따르면 여야는 2027년도 국고채 순증 발행을 총 17조 5천억원 축소할 것을 주장했다. 제목에 따르면 이번 축소는 2027 회계연도 국고채 순증 발행에 적용된다. 17조 5천억원이라는 수치와 2027 회계연도는 출처 제목에서 직접 인용된 것이다. 원문 본문은 제공되지 않아 발행 일정이나 세부 내역은 이 출처로부터 확인할 수 없었다. 이 보도는 2026년 12월 2일 연합인포맥스가 채권·금융·경제 분류로 전했다.",
+        "sentences": [
+          "According to an Infomax headline dated December 2, 2026, the ruling and opposition parties called for the net issuance of Korea Treasury bonds in 2027 to be reduced by a total of 17.5 trillion won.",
+          "The headline states that the reduction applies to net new issuance of KTBs for fiscal year 2027.",
+          "The figure of 17.5 trillion won and the 2027 fiscal year are taken directly from the source headline.",
+          "The underlying article body was not available, so no further details on the issuance schedule or breakdown could be confirmed from this source.",
+          "The report was carried by Infomax under bond, financial and economic categories on December 2, 2026."
+        ],
+        "sentences_ko": [
+          "2026년 12월 2일자 연합인포맥스 제목에 따르면 여야는 2027년도 국고채 순증 발행을 총 17조 5천억원 축소할 것을 주장했다.",
+          "제목에 따르면 이번 축소는 2027 회계연도 국고채 순증 발행에 적용된다.",
+          "17조 5천억원이라는 수치와 2027 회계연도는 출처 제목에서 직접 인용된 것이다.",
+          "원문 본문은 제공되지 않아 발행 일정이나 세부 내역은 이 출처로부터 확인할 수 없었다.",
+          "이 보도는 2026년 12월 2일 연합인포맥스가 채권·금융·경제 분류로 전했다."
+        ]
+      },
+      {
+        "id": "20261202095446644",
+        "published_at": "2026-12-02T09:54:45+09:00",
+        "source": "Infomax",
+        "title": "Korea Securities Depository Launches Omnibus Account Information Platform with Simulators",
+        "title_ko": "한국예탁결제원, 거래 및 결제 시뮬레이터를 탑재한 국채통합계좌 통합정보 플랫폼 개설",
+        "summary": "The Korea Securities Depository announced the launch of a dedicated website called the Omnibus Account Information Platform on November 30. The newly established platform acts as a comprehensive information channel regarding omnibus accounts for foreign investors and domestic financial institutions. It provides introductions to the omnibus account system, transaction procedures, operational status, market statistics, relevant regulations, and operational guides in both Korean and English. The platform features a process simulator that guides users through step-by-step business procedures based on user and transaction types, while outlining entity roles and precautions. A settlement instruction input simulator displays SWIFT settlement message examples when users input core settlement details by transaction type. The Korea Securities Depository expects the platform to help domestic and international investors easily understand omnibus account procedures and efficiently utilize trading and settlement information. The omnibus account system, launched in June 2024, supports bond custody and settlement for foreign investors' onshore and offshore Korea Treasury bonds investments through accounts opened by international Central Securities Depositories at the Korea Securities Depository.",
+        "summary_ko": "한국예탁결제원은 지난달 30일 국채통합계좌 통합정보 플랫폼이라는 전용 웹사이트를 오픈했다고 밝혔다. 이번에 구축된 플랫폼은 외국인 투자자와 국내 금융기관에 국채통합계좌에 관한 종합적인 정보를 전달하는 창구 역할을 한다. 플랫폼은 국채통합계좌 소개, 거래유형별 이용절차, 운영현황 및 시장 통계, 관련 법령 및 규정, 업무 안내자료 등을 국문과 영문으로 동시에 제공한다. 프로세스 시뮬레이터는 이용자 및 거래 유형에 따라 업무 절차를 단계별로 안내하고 주체별 역할과 유의사항을 확인할 수 있도록 구성되어 있다. 결제지시 입력 시뮬레이터는 이용자가 거래 유형별 결제 정보를 입력하면 SWIFT 결제지시 메시지 예시를 보여준다. 한국예탁결제원은 이번 플랫폼 구축으로 국내외 투자자가 국채통합계좌 이용절차를 쉽게 이해하고 거래 및 결제 정보를 효율적으로 활용할 수 있을 것으로 기대했다. 2024년 6월에 개시된 국채통합계좌는 국제예탁결제기구가 한국예탁결제원에 개설한 보관계좌를 통해 외국인의 역내외 국채 투자에 따른 채권 보관과 결제를 지원하는 시스템이다.",
+        "sentences": [
+          "The Korea Securities Depository announced the launch of a dedicated website called the Omnibus Account Information Platform on November 30.",
+          "The newly established platform acts as a comprehensive information channel regarding omnibus accounts for foreign investors and domestic financial institutions.",
+          "It provides introductions to the omnibus account system, transaction procedures, operational status, market statistics, relevant regulations, and operational guides in both Korean and English.",
+          "The platform features a process simulator that guides users through step-by-step business procedures based on user and transaction types, while outlining entity roles and precautions.",
+          "A settlement instruction input simulator displays SWIFT settlement message examples when users input core settlement details by transaction type.",
+          "The Korea Securities Depository expects the platform to help domestic and international investors easily understand omnibus account procedures and efficiently utilize trading and settlement information.",
+          "The omnibus account system, launched in June 2024, supports bond custody and settlement for foreign investors' onshore and offshore Korea Treasury bonds investments through accounts opened by international Central Securities Depositories at the Korea Securities Depository."
+        ],
+        "sentences_ko": [
+          "한국예탁결제원은 지난달 30일 국채통합계좌 통합정보 플랫폼이라는 전용 웹사이트를 오픈했다고 밝혔다.",
+          "이번에 구축된 플랫폼은 외국인 투자자와 국내 금융기관에 국채통합계좌에 관한 종합적인 정보를 전달하는 창구 역할을 한다.",
+          "플랫폼은 국채통합계좌 소개, 거래유형별 이용절차, 운영현황 및 시장 통계, 관련 법령 및 규정, 업무 안내자료 등을 국문과 영문으로 동시에 제공한다.",
+          "프로세스 시뮬레이터는 이용자 및 거래 유형에 따라 업무 절차를 단계별로 안내하고 주체별 역할과 유의사항을 확인할 수 있도록 구성되어 있다.",
+          "결제지시 입력 시뮬레이터는 이용자가 거래 유형별 결제 정보를 입력하면 SWIFT 결제지시 메시지 예시를 보여준다.",
+          "한국예탁결제원은 이번 플랫폼 구축으로 국내외 투자자가 국채통합계좌 이용절차를 쉽게 이해하고 거래 및 결제 정보를 효율적으로 활용할 수 있을 것으로 기대했다.",
+          "2024년 6월에 개시된 국채통합계좌는 국제예탁결제기구가 한국예탁결제원에 개설한 보관계좌를 통해 외국인의 역내외 국채 투자에 따른 채권 보관과 결제를 지원하는 시스템이다."
+        ]
+      },
+      {
+        "id": "20261202091312875",
+        "published_at": "2026-12-02T09:13:12+09:00",
+        "source": "Infomax",
+        "title": "Bank of Korea expects core inflation to stay around 3% in December as demand pressures build",
+        "title_ko": "한국은행, 12월 근원물가 3% 내외 전망…수요측 압력 확대",
+        "summary": "The Bank of Korea held an inflation review meeting at its headquarters at 8:30 a.m. on December 2, chaired by Research Department Director Lee Dong-ryul. National Data Agency figures showed November consumer price inflation eased slightly to 2.7% from 2.8% the previous month. The core inflation rate rose 0.1 percentage point from the prior month to 2.9%, while living-cost inflation dropped 0.3 percentage point to 2.3%. Director Lee stated that headline inflation dipped as non-core items like petroleum and agricultural, livestock and fishery products slowed, despite broad core-item increases. Core inflation continued its strong rise due to cost-pressure pass-through and higher semiconductor prices affecting travel, dining out and electronics. The central bank projects headline consumer price inflation to hover in the mid-to-upper 2% range in December, driven mainly by petroleum prices. Core inflation is expected to maintain a high rate of around 3% next month. Lee emphasized that consumer prices will likely sustain high increases for some time as cost pressures pass through and demand-side pressures gradually expand, requiring vigilant monitoring.",
+        "summary_ko": "한국은행은 2일 오전 8시 30분 본관에서 이동렬 조사국장 주재로 물가상황 점검회의를 개최했다. 국가데이터처에 따르면 11월 소비자물가 상승률은 전월 2.8%에서 소폭 하락한 2.7%를 기록했다. 근원물가 상승률은 전월 대비 0.1%포인트 상승한 2.9%, 생활물가 상승률은 0.3%포인트 하락한 2.3%로 집계됐다. 이동렬 국장은 석유류와 농축수산물 등 비근원 품목 상승세가 둔화되면서 헤드라인 물가 상승률이 전월보다 낮아졌다고 진단했다. 여행 및 외식 서비스와 전자제품 등은 비용압력 전이와 반도체 가격 상승의 영향으로 높은 오름세를 지속했다. 한국은행은 12월 소비자물가 상승률이 석유류 가격을 중심으로 2%대 중후반 수준을 지속할 것으로 예상했다. 반면 12월 근원물가는 3% 내외의 높은 오름세를 이어갈 것으로 전망됐다. 이 국장은 비용압력 전이와 수요측 압력 확대 속에 물가가 상당 기간 높은 오름세를 지속할 것으로 예상되는 만큼 경계심을 갖고 점검하겠다고 강조했다.",
+        "sentences": [
+          "The Bank of Korea held an inflation review meeting at its headquarters at 8:30 a.m. on December 2, chaired by Research Department Director Lee Dong-ryul.",
+          "National Data Agency figures showed November consumer price inflation eased slightly to 2.7% from 2.8% the previous month.",
+          "The core inflation rate rose 0.1 percentage point from the prior month to 2.9%, while living-cost inflation dropped 0.3 percentage point to 2.3%.",
+          "Director Lee stated that headline inflation dipped as non-core items like petroleum and agricultural, livestock and fishery products slowed, despite broad core-item increases.",
+          "Core inflation continued its strong rise due to cost-pressure pass-through and higher semiconductor prices affecting travel, dining out and electronics.",
+          "The central bank projects headline consumer price inflation to hover in the mid-to-upper 2% range in December, driven mainly by petroleum prices.",
+          "Core inflation is expected to maintain a high rate of around 3% next month.",
+          "Lee emphasized that consumer prices will likely sustain high increases for some time as cost pressures pass through and demand-side pressures gradually expand, requiring vigilant monitoring."
+        ],
+        "sentences_ko": [
+          "한국은행은 2일 오전 8시 30분 본관에서 이동렬 조사국장 주재로 물가상황 점검회의를 개최했다.",
+          "국가데이터처에 따르면 11월 소비자물가 상승률은 전월 2.8%에서 소폭 하락한 2.7%를 기록했다.",
+          "근원물가 상승률은 전월 대비 0.1%포인트 상승한 2.9%, 생활물가 상승률은 0.3%포인트 하락한 2.3%로 집계됐다.",
+          "이동렬 국장은 석유류와 농축수산물 등 비근원 품목 상승세가 둔화되면서 헤드라인 물가 상승률이 전월보다 낮아졌다고 진단했다.",
+          "여행 및 외식 서비스와 전자제품 등은 비용압력 전이와 반도체 가격 상승의 영향으로 높은 오름세를 지속했다.",
+          "한국은행은 12월 소비자물가 상승률이 석유류 가격을 중심으로 2%대 중후반 수준을 지속할 것으로 예상했다.",
+          "반면 12월 근원물가는 3% 내외의 높은 오름세를 이어갈 것으로 전망됐다.",
+          "이 국장은 비용압력 전이와 수요측 압력 확대 속에 물가가 상당 기간 높은 오름세를 지속할 것으로 예상되는 만큼 경계심을 갖고 점검하겠다고 강조했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-02",
     "source": "KOFIA",
