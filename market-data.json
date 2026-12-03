@@ -2256,6 +2256,118 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-04T04:34:27.817707+09:00",
+    "window_start": "2026-12-03T04:30:00+09:00",
+    "window_end": "2026-12-04T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261203164045268",
+        "published_at": "2026-12-03T16:40:44+09:00",
+        "source": "Infomax",
+        "title": "Korean Treasury Bond Yields Rise Amid Foreign Futures Selling and Strong Equities",
+        "title_ko": "외국인 선물 매도 및 주가 강세 속 국고채 금리 상승",
+        "summary": "South Korean government bond yields rose across most tenors on December 3, driven by heavy foreign selling of three-year KTB futures and strong equity markets. The three-year KTB yield climbed 2.7 bp to 3.766 percent, while the 10-year yield increased 2.6 bp to 3.956 percent. Foreign investors net sold 20,245 contracts of three-year KTB futures, marking their largest net selling figure since September 11. Both short-term and long-term instruments initially opened mixed during intraday trading before turning weaker as stock gains widened. The National Assembly passed the 2027 budget bill, setting next year's KTB issuance at 219.8 trillion won, down 3 trillion won from the government's proposal.",
+        "summary_ko": "12월 3일 국고채 금리는 외국인의 3년 국채선물 대량 매도와 주식시장 강세의 영향으로 대부분의 만기 구간에서 상승했다. 국고채 3년물 최종호가 수익률은 2.7bp 오른 3.766%, 10년물은 2.6bp 높아진 3.956%를 기록했다. 외국인 투자자는 3년 국채선물을 2만245계약 순매도하여 지난 9월 11일 이후 최대 순매도를 나타냈다. 단기물과 장기물은 장 초반 혼조세를 보였으나 주가 상승폭이 확대되면서 일제히 약세로 돌아섰다. 국회는 본회의에서 내년 국고채 발행 규모를 정부안보다 3조 원 감액된 219조8천억 원으로 확정한 2027년 예산안을 통과시켰다.",
+        "sentences": [
+          "South Korean government bond yields rose across most tenors on December 3, driven by heavy foreign selling of three-year KTB futures and strong equity markets.",
+          "The three-year KTB yield climbed 2.7 bp to 3.766 percent, while the 10-year yield increased 2.6 bp to 3.956 percent.",
+          "Foreign investors net sold 20,245 contracts of three-year KTB futures, marking their largest net selling figure since September 11.",
+          "Both short-term and long-term instruments initially opened mixed during intraday trading before turning weaker as stock gains widened.",
+          "The National Assembly passed the 2027 budget bill, setting next year's KTB issuance at 219.8 trillion won, down 3 trillion won from the government's proposal."
+        ],
+        "sentences_ko": [
+          "12월 3일 국고채 금리는 외국인의 3년 국채선물 대량 매도와 주식시장 강세의 영향으로 대부분의 만기 구간에서 상승했다.",
+          "국고채 3년물 최종호가 수익률은 2.7bp 오른 3.766%, 10년물은 2.6bp 높아진 3.956%를 기록했다.",
+          "외국인 투자자는 3년 국채선물을 2만245계약 순매도하여 지난 9월 11일 이후 최대 순매도를 나타냈다.",
+          "단기물과 장기물은 장 초반 혼조세를 보였으나 주가 상승폭이 확대되면서 일제히 약세로 돌아섰다.",
+          "국회는 본회의에서 내년 국고채 발행 규모를 정부안보다 3조 원 감액된 219조8천억 원으로 확정한 2027년 예산안을 통과시켰다."
+        ]
+      },
+      {
+        "id": "20261203095106541",
+        "published_at": "2026-12-03T09:51:05+09:00",
+        "source": "Infomax",
+        "title": "Korea's Total KTB Issuance for Next Year Set at KRW 219.8 Trillion, Reduced by KRW 3 Trillion from Government Proposal",
+        "title_ko": "내년 국고채 총발행 219.8조원…정부안 대비 3조원 감액",
+        "summary": "Total Korea Treasury bonds (KTBs) issuance for next year has been finalized at KRW 219.8 trillion, following a KRW 3 trillion reduction during the National Assembly budget deliberations. According to reports on December 3, the 2027 budget bill passed the National Assembly plenary session on the previous day, lowering the issuance volume from the original government proposal of KRW 222.8 trillion. The net increase in KTBs is set at KRW 91.3 trillion, representing a KRW 5 trillion decrease compared to the government's initial proposal of KRW 96.3 trillion. Meanwhile, the refinancing issuance volume is designated at KRW 128.5 trillion, marking an increase of approximately KRW 1.9 trillion from the government plan of KRW 126.6 trillion. New KTB issuance was reduced by a total of KRW 17.5 trillion, including a KRW 12.5 trillion cut using future response fund resources and an additional KRW 5 trillion reduction. As a result of these adjustments, the national debt-to-GDP ratio improved to 48.0%, which is 0.3 percentage points lower than the government's proposed 48.3%.",
+        "summary_ko": "국회 예산안 심의 과정을 거쳐 내년도 국고채 총발행 규모가 219조 8천억 원으로 최종 확정되며 정부안 대비 3조 원 감액되었다. 3일 정부 등에 따르면 전일 국회 본회의를 통과한 2027년 예산안에서 내년 국고채 발행 규모는 당초 정부안이었던 222조 8천억 원보다 줄어들었다. 내년 국고채 순증 규모는 91조 3천억 원으로, 정부안이었던 96조 3천억 원 대비 5조 원 감소한 것으로 나타났다. 이와 달리 차환 발행 규모는 128조 5천억 원으로 집계되어, 정부안의 126조 6천억 원 대비 약 1조 9천억 원가량 늘어났다. 국고채 신규 발행 규모는 미래대응기금 재원을 활용한 12조 5천억 원 축소에 이어 5조 원이 추가로 줄어들면서 총 17조 5천억 원이 감축되었다. 이러한 조정에 따라 GDP 대비 국가채무 비율은 정부안인 48.3%보다 0.3퍼센트포인트 낮아진 48.0%로 개선되었다.",
+        "sentences": [
+          "Total Korea Treasury bonds (KTBs) issuance for next year has been finalized at KRW 219.8 trillion, following a KRW 3 trillion reduction during the National Assembly budget deliberations.",
+          "According to reports on December 3, the 2027 budget bill passed the National Assembly plenary session on the previous day, lowering the issuance volume from the original government proposal of KRW 222.8 trillion.",
+          "The net increase in KTBs is set at KRW 91.3 trillion, representing a KRW 5 trillion decrease compared to the government's initial proposal of KRW 96.3 trillion.",
+          "Meanwhile, the refinancing issuance volume is designated at KRW 128.5 trillion, marking an increase of approximately KRW 1.9 trillion from the government plan of KRW 126.6 trillion.",
+          "New KTB issuance was reduced by a total of KRW 17.5 trillion, including a KRW 12.5 trillion cut using future response fund resources and an additional KRW 5 trillion reduction.",
+          "As a result of these adjustments, the national debt-to-GDP ratio improved to 48.0%, which is 0.3 percentage points lower than the government's proposed 48.3%."
+        ],
+        "sentences_ko": [
+          "국회 예산안 심의 과정을 거쳐 내년도 국고채 총발행 규모가 219조 8천억 원으로 최종 확정되며 정부안 대비 3조 원 감액되었다.",
+          "3일 정부 등에 따르면 전일 국회 본회의를 통과한 2027년 예산안에서 내년 국고채 발행 규모는 당초 정부안이었던 222조 8천억 원보다 줄어들었다.",
+          "내년 국고채 순증 규모는 91조 3천억 원으로, 정부안이었던 96조 3천억 원 대비 5조 원 감소한 것으로 나타났다.",
+          "이와 달리 차환 발행 규모는 128조 5천억 원으로 집계되어, 정부안의 126조 6천억 원 대비 약 1조 9천억 원가량 늘어났다.",
+          "국고채 신규 발행 규모는 미래대응기금 재원을 활용한 12조 5천억 원 축소에 이어 5조 원이 추가로 줄어들면서 총 17조 5천억 원이 감축되었다.",
+          "이러한 조정에 따라 GDP 대비 국가채무 비율은 정부안인 48.3%보다 0.3퍼센트포인트 낮아진 48.0%로 개선되었다."
+        ]
+      },
+      {
+        "id": "20261203100008391",
+        "published_at": "2026-12-03T10:00:07+09:00",
+        "source": "Infomax",
+        "title": "Ministry of Finance and Economy and Infomax to Host 13th KTB International Conference on December 8",
+        "title_ko": "재경부·연합인포맥스, 8일 제13회 KTB 국제 컨퍼런스 개최",
+        "summary": "The 13th Korea Treasury Bonds International Conference, co-hosted by the Ministry of Finance and Economy and Infomax, is scheduled for December 8 at the Four Seasons Hotel in Seoul. The event focuses on the theme of new leaps for KTBs following South Korea's inclusion in the World Government Bond Index. Deputy Prime Minister and Minister of Finance and Economy Lee Hyung-il will deliver the opening address, followed by welcoming remarks from Infomax President Hwang Jung-wook and a congratulatory speech by FTSE CEO Fiona Bassett. The first session will examine changes in the South Korean government bond market following WGBI inclusion, featuring presentations from FTSE Russell, the Korea Institute of Finance, State Street Investment Management, and Euroclear. The second session will address 2027 global economic conditions and government bond market outlooks, with presentations by the OECD and Citi. The third session will discuss structural changes and response strategies in the KTB market, led by presentations from the Korea Development Institute and the Korea Capital Market Institute. Ministry of Finance and Economy Treasury Bureau Director General Hwang Soon-gwan will conclude the formal sessions by presenting the 2027 KTB issuance plan and policy direction. Approximately 50 institutional VIPs and 300 pre-registered market participants are expected to attend the hybrid event, which will also be broadcast live via Infomax's YouTube channel.",
+        "summary_ko": "재정경제부와 연합인포맥스가 공동 주최하는 제13회 KTB 국제 컨퍼런스가 오는 8일 서울 포시즌스 호텔에서 개최된다. 이번 컨퍼런스는 세계국채지수 편입 이후 한국 국채의 새로운 도약을 주제로 진행된다. 이형일 부총리 겸 재경부 장관의 개회사와 황정욱 연합인포맥스 대표이사의 인사말에 이어 피오나 바셋 FTSE 최고경영자의 축사가 진행된다. 첫 번째 세션에서는 FTSE러셀, 금융연구원, 스테이트스트리트 인베스트먼트 매니지먼트, 유로클리어가 참여하여 WGBI 편입 이후 한국 국채시장의 변화를 다룬다. 두 번째 세션에서는 OECD와 씨티가 발표를 맡아 2027년 글로벌 경제 여건 및 국채시장 전망을 논의한다. 세 번째 세션에서는 한국개발연구원과 자본시장연구원의 발표를 바탕으로 국고채시장 구조변화와 대응 전략을 논의한다. 마지막으로 황순관 재경부 국고실장이 2027년 국고채 발행계획 및 정책방향을 발표하며 행사가 마무리된다. 이번 온오프라인 병행 행사에는 기관장급 내외빈 약 50명과 사전 접수한 시장 관계자 약 300명이 참석하며 연합인포맥스 유튜브로 생중계된다.",
+        "sentences": [
+          "The 13th Korea Treasury Bonds International Conference, co-hosted by the Ministry of Finance and Economy and Infomax, is scheduled for December 8 at the Four Seasons Hotel in Seoul.",
+          "The event focuses on the theme of new leaps for KTBs following South Korea's inclusion in the World Government Bond Index.",
+          "Deputy Prime Minister and Minister of Finance and Economy Lee Hyung-il will deliver the opening address, followed by welcoming remarks from Infomax President Hwang Jung-wook and a congratulatory speech by FTSE CEO Fiona Bassett.",
+          "The first session will examine changes in the South Korean government bond market following WGBI inclusion, featuring presentations from FTSE Russell, the Korea Institute of Finance, State Street Investment Management, and Euroclear.",
+          "The second session will address 2027 global economic conditions and government bond market outlooks, with presentations by the OECD and Citi.",
+          "The third session will discuss structural changes and response strategies in the KTB market, led by presentations from the Korea Development Institute and the Korea Capital Market Institute.",
+          "Ministry of Finance and Economy Treasury Bureau Director General Hwang Soon-gwan will conclude the formal sessions by presenting the 2027 KTB issuance plan and policy direction.",
+          "Approximately 50 institutional VIPs and 300 pre-registered market participants are expected to attend the hybrid event, which will also be broadcast live via Infomax's YouTube channel."
+        ],
+        "sentences_ko": [
+          "재정경제부와 연합인포맥스가 공동 주최하는 제13회 KTB 국제 컨퍼런스가 오는 8일 서울 포시즌스 호텔에서 개최된다.",
+          "이번 컨퍼런스는 세계국채지수 편입 이후 한국 국채의 새로운 도약을 주제로 진행된다.",
+          "이형일 부총리 겸 재경부 장관의 개회사와 황정욱 연합인포맥스 대표이사의 인사말에 이어 피오나 바셋 FTSE 최고경영자의 축사가 진행된다.",
+          "첫 번째 세션에서는 FTSE러셀, 금융연구원, 스테이트스트리트 인베스트먼트 매니지먼트, 유로클리어가 참여하여 WGBI 편입 이후 한국 국채시장의 변화를 다룬다.",
+          "두 번째 세션에서는 OECD와 씨티가 발표를 맡아 2027년 글로벌 경제 여건 및 국채시장 전망을 논의한다.",
+          "세 번째 세션에서는 한국개발연구원과 자본시장연구원의 발표를 바탕으로 국고채시장 구조변화와 대응 전략을 논의한다.",
+          "마지막으로 황순관 재경부 국고실장이 2027년 국고채 발행계획 및 정책방향을 발표하며 행사가 마무리된다.",
+          "이번 온오프라인 병행 행사에는 기관장급 내외빈 약 50명과 사전 접수한 시장 관계자 약 300명이 참석하며 연합인포맥스 유튜브로 생중계된다."
+        ]
+      },
+      {
+        "id": "20261203164413780",
+        "published_at": "2026-12-03T16:44:13+09:00",
+        "source": "Infomax",
+        "title": "IRS rates rise across all tenors in Seoul bond market with offer dominance in short-end",
+        "title_ko": "서울 채권시장 IRS 금리 전 구간 상승 및 1년 이하 오퍼 우위",
+        "summary": "Interest rate swap rates increased across all maturity tenors during the session in the Seoul bond market, according to Infomax on December 3, 2026. The one-year IRS rate rose 0.75 bp from the previous business day to 3.7100% as of 4:27 p.m. Longer tenors also climbed, with the two-year up 2.75 bp, the three-year up 4.00 bp, the five-year up 3.75 bp to 3.7600%, and the 10-year up 3.00 bp to 3.7700%. A bond dealer at a securities firm noted that the short-end under one year saw favorable conditions across both cash and swap markets amid heavy offering from securities companies and foreign institutions. The dealer attributed the activity to the one-year tenor largely reflecting a terminal rate expectation of around 3.75%. Cross-currency swap rates showed mixed movements, remaining flat on the one-year at 3.4700%, rising 1.50 bp to 3.2850% on the five-year, and falling 1.00 bp to 3.1350% on the 10-year. Swap basis reversal gaps widened across all tenors, with the one-year gap expanding 0.75 bp to -24.00 bp and the five-year gap widening 2.25 bp to -47.50 bp.",
+        "summary_ko": "연합인포맥스에 따르면 2026년 12월 3일 서울 채권시장에서 금리스와프(IRS) 금리는 모든 만기 구간에서 상승세를 기록했다. 오후 4시 27분 기준 1년 IRS 금리는 전 거래일 대비 0.75bp 오른 3.7100%를 나타냈다. 중장기물도 상승하여 2년물은 2.75bp, 3년물은 4.00bp, 5년물은 3.75bp 오른 3.7600%, 10년물은 3.00bp 상승한 3.7700%를 기록했다. 증권사의 한 채권딜러는 현물과 스와프 구분 없이 1년 이하 구간이 양호했으며 증권사와 외국계의 오퍼가 많았다고 전했다. 해당 딜러는 이러한 오퍼 우위가 1년물이 최종금리 3.75%를 거의 반영하고 있는 데 따른 것으로 보인다고 설명했다. 통화스왑(CRS) 금리는 혼조세를 보여 1년 구간은 전일과 같은 3.4700%를 유지했고, 5년 구간은 1.50bp 오른 3.2850%, 10년 구간은 1.00bp 내린 3.1350%를 기록했다. 스와프 베이시스 역전 폭은 전 구간에서 확대되어 1년 역전 폭은 0.75bp 확대된 -24.00bp, 5년 역전 폭은 2.25bp 확대된 -47.50bp를 나타냈다.",
+        "sentences": [
+          "Interest rate swap rates increased across all maturity tenors during the session in the Seoul bond market, according to Infomax on December 3, 2026.",
+          "The one-year IRS rate rose 0.75 bp from the previous business day to 3.7100% as of 4:27 p.m.",
+          "Longer tenors also climbed, with the two-year up 2.75 bp, the three-year up 4.00 bp, the five-year up 3.75 bp to 3.7600%, and the 10-year up 3.00 bp to 3.7700%.",
+          "A bond dealer at a securities firm noted that the short-end under one year saw favorable conditions across both cash and swap markets amid heavy offering from securities companies and foreign institutions.",
+          "The dealer attributed the activity to the one-year tenor largely reflecting a terminal rate expectation of around 3.75%.",
+          "Cross-currency swap rates showed mixed movements, remaining flat on the one-year at 3.4700%, rising 1.50 bp to 3.2850% on the five-year, and falling 1.00 bp to 3.1350% on the 10-year.",
+          "Swap basis reversal gaps widened across all tenors, with the one-year gap expanding 0.75 bp to -24.00 bp and the five-year gap widening 2.25 bp to -47.50 bp."
+        ],
+        "sentences_ko": [
+          "연합인포맥스에 따르면 2026년 12월 3일 서울 채권시장에서 금리스와프(IRS) 금리는 모든 만기 구간에서 상승세를 기록했다.",
+          "오후 4시 27분 기준 1년 IRS 금리는 전 거래일 대비 0.75bp 오른 3.7100%를 나타냈다.",
+          "중장기물도 상승하여 2년물은 2.75bp, 3년물은 4.00bp, 5년물은 3.75bp 오른 3.7600%, 10년물은 3.00bp 상승한 3.7700%를 기록했다.",
+          "증권사의 한 채권딜러는 현물과 스와프 구분 없이 1년 이하 구간이 양호했으며 증권사와 외국계의 오퍼가 많았다고 전했다.",
+          "해당 딜러는 이러한 오퍼 우위가 1년물이 최종금리 3.75%를 거의 반영하고 있는 데 따른 것으로 보인다고 설명했다.",
+          "통화스왑(CRS) 금리는 혼조세를 보여 1년 구간은 전일과 같은 3.4700%를 유지했고, 5년 구간은 1.50bp 오른 3.2850%, 10년 구간은 1.00bp 내린 3.1350%를 기록했다.",
+          "스와프 베이시스 역전 폭은 전 구간에서 확대되어 1년 역전 폭은 0.75bp 확대된 -24.00bp, 5년 역전 폭은 2.25bp 확대된 -47.50bp를 나타냈다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-03",
     "source": "KOFIA",
