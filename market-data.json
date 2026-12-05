@@ -2256,6 +2256,141 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-05T16:58:29.211728+09:00",
+    "window_start": "2026-12-04T04:30:00+09:00",
+    "window_end": "2026-12-05T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261204170241956",
+        "published_at": "2026-12-04T17:02:41+09:00",
+        "source": "Infomax",
+        "title": "Seoul IRS and CRS Rates Decline as Swaps Track Stock Market Plunge",
+        "title_ko": "주가 급락에 연동하며 서울 IRS 및 CRS 금리 대체로 하락",
+        "summary": "On December 4, interest rate swap yields in the Seoul market generally declined as of 4:30 PM compared with the previous trading day. The 1-year interest rate swap yield fell by 2.25 basis points, while the 3-year and 5-year yields dropped by 3.25 basis points and 3.50 basis points, respectively. A bond dealer at a securities firm stated that interest rate swaps moved in tandem with Korea Treasury bond futures due to a sharp drop in the equity market. Cross-currency swap rates also mostly fell, with the 1-year rate declining by 0.50 basis point and the 3-year, 5-year, and 10-year rates dropping by 3.50, 4.00, and 5.00 basis points, respectively. The swap basis inversion between SOFR-based cross-currency swaps and interest rate swaps showed mixed movements across tenors, narrowing by 1.75 basis points at the 1-year tenor while widening by 0.50 basis point at the 5-year tenor.",
+        "summary_ko": "12월 4일 서울 채권시장에서 금리스와프(IRS) 금리는 전 거래일 대비 오후 4시 30분 기준 대체로 하락했습니다. 1년 IRS 금리는 2.25bp 내렸으며, 3년과 5년 IRS 금리는 각각 3.25bp와 3.50bp 하락했습니다. 증권사의 한 채권 딜러는 주식시장 급락에 연동해 IRS가 국채선물과 함께 움직였으며 특별히 눈에 띄는 흐름은 없었다고 전했습니다. 통화스와프(CRS) 금리도 대체로 내렸으며, 1년물은 0.50bp 하락했고 3년, 5년, 10년물은 각각 3.50bp, 4.00bp, 5.00bp 떨어졌습니다. SOFR 기준 CRS와 IRS 간 스와프 베이시스 역전 폭은 구간별로 엇갈려 1년물은 1.75bp 축소된 반면 5년물은 0.50bp 확대되었습니다.",
+        "sentences": [
+          "On December 4, interest rate swap yields in the Seoul market generally declined as of 4:30 PM compared with the previous trading day.",
+          "The 1-year interest rate swap yield fell by 2.25 basis points, while the 3-year and 5-year yields dropped by 3.25 basis points and 3.50 basis points, respectively.",
+          "A bond dealer at a securities firm stated that interest rate swaps moved in tandem with Korea Treasury bond futures due to a sharp drop in the equity market.",
+          "Cross-currency swap rates also mostly fell, with the 1-year rate declining by 0.50 basis point and the 3-year, 5-year, and 10-year rates dropping by 3.50, 4.00, and 5.00 basis points, respectively.",
+          "The swap basis inversion between SOFR-based cross-currency swaps and interest rate swaps showed mixed movements across tenors, narrowing by 1.75 basis points at the 1-year tenor while widening by 0.50 basis point at the 5-year tenor."
+        ],
+        "sentences_ko": [
+          "12월 4일 서울 채권시장에서 금리스와프(IRS) 금리는 전 거래일 대비 오후 4시 30분 기준 대체로 하락했습니다.",
+          "1년 IRS 금리는 2.25bp 내렸으며, 3년과 5년 IRS 금리는 각각 3.25bp와 3.50bp 하락했습니다.",
+          "증권사의 한 채권 딜러는 주식시장 급락에 연동해 IRS가 국채선물과 함께 움직였으며 특별히 눈에 띄는 흐름은 없었다고 전했습니다.",
+          "통화스와프(CRS) 금리도 대체로 내렸으며, 1년물은 0.50bp 하락했고 3년, 5년, 10년물은 각각 3.50bp, 4.00bp, 5.00bp 떨어졌습니다.",
+          "SOFR 기준 CRS와 IRS 간 스와프 베이시스 역전 폭은 구간별로 엇갈려 1년물은 1.75bp 축소된 반면 5년물은 0.50bp 확대되었습니다."
+        ]
+      },
+      {
+        "id": "20261204100010163",
+        "published_at": "2026-12-04T10:00:09+09:00",
+        "source": "Infomax",
+        "title": "Infomax and MOFE to Host the 13th KTB International Conference on December 8",
+        "title_ko": "연합인포맥스·재경부, 8일 제13회 KTB 국제 컨퍼런스 개최",
+        "summary": "Infomax and the Ministry of Finance and Economy (MOFE) will jointly host the 13th KTB International Conference on December 8 at the Four Seasons Hotel Seoul. The conference will be held under the theme of KTB's new leap forward following its inclusion in the World Government Bond Index. The opening remarks will be delivered by Deputy Prime Minister and Minister of Finance and Economy Lee Hyung-il and Infomax CEO Hwang Jung-wook, followed by a congratulatory speech from FTSE CEO Fiona Bassett. Session one will focus on changes in the Korean treasury bond market after WGBI inclusion, featuring presentations by FTSE Russell, the Korea Institute of Finance, State Street Investment Management, and Euroclear. Session two will cover the 2027 global economic conditions and government bond market outlook, with presentations from the OECD and Citi. Session three will discuss structural changes in the KTB market and response strategies, featuring speakers from the Korea Institute of Finance, Meritz Securities, and other financial institutions. MOFE Treasury Bureau Director General Hwang Soon-gwan will conclude the event with a policy presentation on the 2027 KTB issuance plan and policy direction. Approximately 50 high-level guests and 300 market participants are expected to attend, with the event also being livestreamed on Infomax's YouTube channel.",
+        "summary_ko": "연합인포맥스와 재정경제부(MOFE)는 오는 8일 서울 포시즌스 호텔에서 제13회 KTB 국제 컨퍼런스를 공동 개최한다. 이번 컨퍼런스는 세계국채지수(WGBI) 편입 이후 KTB의 새로운 도약을 주제로 열린다. 개회사에는 이형일 부총리 겸 재경부 장관과 황정욱 연합인포맥스 대표이사가 나서며, 피오나 바셋 FTSE 최고경영자(CEO)가 축사를 맡는다. 첫 번째 세션은 WGBI 편입 이후 한국 국채시장의 변화를 다루며 FTSE러셀, 금융연구원, 스테이트스트리트 인베스트먼트 매니지먼트, 유로클리어 등이 발표한다. 두 번째 세션에서는 2027년 글로벌 경제 여건 및 국채시장 전망을 주제로 OECD와 씨티 등이 발표에 나선다. 세 번째 세션은 국고채시장 구조변화와 대응 전략을 논의하며 자본시장연구원, 메리츠증권 및 기타 금융기관 인사들이 참여한다. 마지막으로 황순관 재경부 국고실장이 2027년 국고채 발행계획 및 정책방향을 주제로 정책 발표를 진행하며 행사가 마무리된다. 이번 행사에는 기관장급 내외빈 약 50명과 시장 관계자 약 300명이 참석할 예정이며 연합인포맥스 유튜브로 생중계된다.",
+        "sentences": [
+          "Infomax and the Ministry of Finance and Economy (MOFE) will jointly host the 13th KTB International Conference on December 8 at the Four Seasons Hotel Seoul.",
+          "The conference will be held under the theme of KTB's new leap forward following its inclusion in the World Government Bond Index.",
+          "The opening remarks will be delivered by Deputy Prime Minister and Minister of Finance and Economy Lee Hyung-il and Infomax CEO Hwang Jung-wook, followed by a congratulatory speech from FTSE CEO Fiona Bassett.",
+          "Session one will focus on changes in the Korean treasury bond market after WGBI inclusion, featuring presentations by FTSE Russell, the Korea Institute of Finance, State Street Investment Management, and Euroclear.",
+          "Session two will cover the 2027 global economic conditions and government bond market outlook, with presentations from the OECD and Citi.",
+          "Session three will discuss structural changes in the KTB market and response strategies, featuring speakers from the Korea Institute of Finance, Meritz Securities, and other financial institutions.",
+          "MOFE Treasury Bureau Director General Hwang Soon-gwan will conclude the event with a policy presentation on the 2027 KTB issuance plan and policy direction.",
+          "Approximately 50 high-level guests and 300 market participants are expected to attend, with the event also being livestreamed on Infomax's YouTube channel."
+        ],
+        "sentences_ko": [
+          "연합인포맥스와 재정경제부(MOFE)는 오는 8일 서울 포시즌스 호텔에서 제13회 KTB 국제 컨퍼런스를 공동 개최한다.",
+          "이번 컨퍼런스는 세계국채지수(WGBI) 편입 이후 KTB의 새로운 도약을 주제로 열린다.",
+          "개회사에는 이형일 부총리 겸 재경부 장관과 황정욱 연합인포맥스 대표이사가 나서며, 피오나 바셋 FTSE 최고경영자(CEO)가 축사를 맡는다.",
+          "첫 번째 세션은 WGBI 편입 이후 한국 국채시장의 변화를 다루며 FTSE러셀, 금융연구원, 스테이트스트리트 인베스트먼트 매니지먼트, 유로클리어 등이 발표한다.",
+          "두 번째 세션에서는 2027년 글로벌 경제 여건 및 국채시장 전망을 주제로 OECD와 씨티 등이 발표에 나선다.",
+          "세 번째 세션은 국고채시장 구조변화와 대응 전략을 논의하며 자본시장연구원, 메리츠증권 및 기타 금융기관 인사들이 참여한다.",
+          "마지막으로 황순관 재경부 국고실장이 2027년 국고채 발행계획 및 정책방향을 주제로 정책 발표를 진행하며 행사가 마무리된다.",
+          "이번 행사에는 기관장급 내외빈 약 50명과 시장 관계자 약 300명이 참석할 예정이며 연합인포맥스 유튜브로 생중계된다."
+        ]
+      },
+      {
+        "id": "20261204083910705",
+        "published_at": "2026-12-04T08:39:09+09:00",
+        "source": "Infomax",
+        "title": "South Korea Market Awaits Next Year's KTB Issuance Proportions Following Budget Approval",
+        "title_ko": "예산안 통과 후 내년 국고채 연물별 발행 비중 공개에 시장 관심 집중",
+        "summary": "Following the National Assembly's passage of the budget proposal on December 2, South Korea's total Korea Treasury Bond (KTB) issuance for next year was set at 219.8 trillion won, comprising 91.3 trillion won in net issuance and 128.5 trillion won in refinancing. The total issuance amount for next year represents a 3.0 trillion won reduction from the government's initial proposal, but an increase of 6.2 trillion won compared with this year's 213.6 trillion won. The Ministry of Finance and Economy (MOFE) is expected to announce the detailed issuance proportions by maturity for next year at the KTB International Conference on December 8. Market participants expect MOFE to lower the midpoint of the issuance share for ultra-long KTBs with maturities of 20 to 50 years from 35 percent this year to 30 percent next year. Applying a 30 percent share to next year's total issuance would result in 65.94 trillion won of ultra-long KTBs, remaining close to this year's 65.28 trillion won level. South Korea's average remaining maturity of KTBs lengthened from 4.2 years in 2005 to 13.7 years last year, marking a steep pace of maturity extension among major economies.",
+        "summary_ko": "12월 2일 국회에서 예산안이 통과됨에 따라 내년 국고채 총발행 규모는 순증 91조3천억원과 차환 128조5천억원을 합해 219조8천억원으로 확정되었다. 내년 총발행 규모는 정부안보다 3조원 줄어들었으나 올해 발행 규모인 213조6천억원보다는 6조2천억원 늘어난 수치이다. 재정경제부(MOFE)는 오는 12월 8일 열리는 KTB 국제 콘퍼런스에서 내년도 연물별 국고채 발행 비중을 공개할 것으로 예상된다. 시장에서는 재정경제부가 20~50년 만기 초장기물 발행 비중의 중간값을 올해 35%에서 내년 30%로 낮출 것으로 보고 있다. 내년 총발행 규모에 초장기물 비중 30%를 적용하면 발행액은 65조9천400억원으로 올해의 65조2천800억원과 비슷한 수준을 유지한다. 한국의 국고채 평균 잔존만기는 2005년 4.2년에서 지난해 13.7년으로 늘어나 주요 선진국 가운데 가파른 만기 장기화 속도를 보였다.",
+        "sentences": [
+          "Following the National Assembly's passage of the budget proposal on December 2, South Korea's total Korea Treasury Bond (KTB) issuance for next year was set at 219.8 trillion won, comprising 91.3 trillion won in net issuance and 128.5 trillion won in refinancing.",
+          "The total issuance amount for next year represents a 3.0 trillion won reduction from the government's initial proposal, but an increase of 6.2 trillion won compared with this year's 213.6 trillion won.",
+          "The Ministry of Finance and Economy (MOFE) is expected to announce the detailed issuance proportions by maturity for next year at the KTB International Conference on December 8.",
+          "Market participants expect MOFE to lower the midpoint of the issuance share for ultra-long KTBs with maturities of 20 to 50 years from 35 percent this year to 30 percent next year.",
+          "Applying a 30 percent share to next year's total issuance would result in 65.94 trillion won of ultra-long KTBs, remaining close to this year's 65.28 trillion won level.",
+          "South Korea's average remaining maturity of KTBs lengthened from 4.2 years in 2005 to 13.7 years last year, marking a steep pace of maturity extension among major economies."
+        ],
+        "sentences_ko": [
+          "12월 2일 국회에서 예산안이 통과됨에 따라 내년 국고채 총발행 규모는 순증 91조3천억원과 차환 128조5천억원을 합해 219조8천억원으로 확정되었다.",
+          "내년 총발행 규모는 정부안보다 3조원 줄어들었으나 올해 발행 규모인 213조6천억원보다는 6조2천억원 늘어난 수치이다.",
+          "재정경제부(MOFE)는 오는 12월 8일 열리는 KTB 국제 콘퍼런스에서 내년도 연물별 국고채 발행 비중을 공개할 것으로 예상된다.",
+          "시장에서는 재정경제부가 20~50년 만기 초장기물 발행 비중의 중간값을 올해 35%에서 내년 30%로 낮출 것으로 보고 있다.",
+          "내년 총발행 규모에 초장기물 비중 30%를 적용하면 발행액은 65조9천400억원으로 올해의 65조2천800억원과 비슷한 수준을 유지한다.",
+          "한국의 국고채 평균 잔존만기는 2005년 4.2년에서 지난해 13.7년으로 늘어나 주요 선진국 가운데 가파른 만기 장기화 속도를 보였다."
+        ]
+      },
+      {
+        "id": "20261204071002964",
+        "published_at": "2026-12-04T07:10:02+09:00",
+        "source": "Infomax",
+        "title": "Foreign Investors Net Sell KRW 270.6 Billion of KTBs on December 3",
+        "title_ko": "외국인, 12월 3일 장외시장에서 국고채 2,706억 원 순매도",
+        "summary": "Foreign investors net sold 270.6 billion won of Korea Treasury bonds in the over-the-counter market on December 3, according to Infomax data. By investor category, investment trusts recorded net purchases of 1.9062 trillion won on the same day, while foreign investors were net sellers. Among individual issues, foreign investors net bought 39.9 billion won of KTB 03500-5603 (26-2) maturing in March 2056. Foreign investors also net bought 36.4 billion won of KTB 04500-5609 (26-8) maturing in September 2056 and 28.7 billion won of KTB 02625-5509 (25-7) maturing in September 2055. Conversely, the largest net sell-off by foreign investors was in KTB 02875-2712 (24-12) maturing in December 2027, amounting to 100 billion won. Foreign investors further net sold 64.7 billion won of KTB 03500-2809 (23-6) maturing in September 2028 and 53 billion won of KTB 04250-3212 (22-14) maturing in December 2032.",
+        "summary_ko": "연합인포맥스 데이터에 따르면 외국인 투자자는 12월 3일 장외유통시장에서 원화 국고채 2천706억 원을 순매도했다. 투자 주체별로는 당일 투신이 1조9천62억 원을 순매수한 반면 외국인은 순매도를 기록했다. 개별 종목별로는 외국인이 2056년 3월 만기인 국고03500-5603(26-2)를 399억 원 순매수했다. 외국인은 2056년 9월 만기인 국고04500-5609(26-8)를 364억 원, 2055년 9월 만기인 국고02625-5509(25-7)를 287억 원 각각 순매수했다. 반면 외국인의 가장 큰 순매도 종목은 2027년 12월 만기인 국고02875-2712(24-12)로 1천억 원 규모였다. 외국인은 2028년 9월 만기인 국고03500-2809(23-6)를 647억 원, 2032년 12월 만기인 국고04250-3212(22-14)를 530억 원 추가 순매도했다.",
+        "sentences": [
+          "Foreign investors net sold 270.6 billion won of Korea Treasury bonds in the over-the-counter market on December 3, according to Infomax data.",
+          "By investor category, investment trusts recorded net purchases of 1.9062 trillion won on the same day, while foreign investors were net sellers.",
+          "Among individual issues, foreign investors net bought 39.9 billion won of KTB 03500-5603 (26-2) maturing in March 2056.",
+          "Foreign investors also net bought 36.4 billion won of KTB 04500-5609 (26-8) maturing in September 2056 and 28.7 billion won of KTB 02625-5509 (25-7) maturing in September 2055.",
+          "Conversely, the largest net sell-off by foreign investors was in KTB 02875-2712 (24-12) maturing in December 2027, amounting to 100 billion won.",
+          "Foreign investors further net sold 64.7 billion won of KTB 03500-2809 (23-6) maturing in September 2028 and 53 billion won of KTB 04250-3212 (22-14) maturing in December 2032."
+        ],
+        "sentences_ko": [
+          "연합인포맥스 데이터에 따르면 외국인 투자자는 12월 3일 장외유통시장에서 원화 국고채 2천706억 원을 순매도했다.",
+          "투자 주체별로는 당일 투신이 1조9천62억 원을 순매수한 반면 외국인은 순매도를 기록했다.",
+          "개별 종목별로는 외국인이 2056년 3월 만기인 국고03500-5603(26-2)를 399억 원 순매수했다.",
+          "외국인은 2056년 9월 만기인 국고04500-5609(26-8)를 364억 원, 2055년 9월 만기인 국고02625-5509(25-7)를 287억 원 각각 순매수했다.",
+          "반면 외국인의 가장 큰 순매도 종목은 2027년 12월 만기인 국고02875-2712(24-12)로 1천억 원 규모였다.",
+          "외국인은 2028년 9월 만기인 국고03500-2809(23-6)를 647억 원, 2032년 12월 만기인 국고04250-3212(22-14)를 530억 원 추가 순매도했다."
+        ]
+      },
+      {
+        "id": "20261204190003955",
+        "published_at": "2026-12-04T19:00:03+09:00",
+        "source": "Infomax",
+        "title": "OECD Raises South Korea's Growth Outlook to 3.1% Next Year and Anticipates BOK Base Rate Hike",
+        "title_ko": "OECD, 내년 한국 성장률 전망 3.1%로 상향…한은 기준금리 인상 전제",
+        "summary": "The OECD raised its economic growth forecast for South Korea to 3.8% for this year and 3.1% for next year in its latest economic outlook released on Dec. 4, up by 0.1 percentage point and 0.5 percentage points respectively from September. South Korea's potential growth rate was projected to rebound to 2.1% this year, 2.2% next year, and 2.3% in 2028, supported by ongoing strength in exports and investments alongside a recovery in domestic demand. The OECD lowered its consumer price inflation projections for South Korea to 2.7% for this year and 2.3% for next year, while projecting private consumption growth to rise from 1.9% this year to 2.3% next year. Expecting South Korea's output gap to turn positive around mid-next year, the OECD recommended gradually reducing fiscal support to prevent additional inflationary pressures and monetary tightening. The OECD stated that its projection assumes the Bank of Korea (BOK) will raise the base rate from 3.25% to 3.50% by the end of next year to prepare for economic expansion. An official from the Ministry of Finance and Economy (MOFE) noted that while the OECD assessed next year's budget as neutral, expanding fiscal spending further could add pressure on inflation.",
+        "summary_ko": "OECD는 12월 4일 발표한 경제전망에서 한국의 올해와 내년 경제성장률 전망치를 지난 9월 대비 각각 0.1%포인트와 0.5%포인트 높은 3.8%와 3.1%로 상향 조정했다. OECD는 수출 및 투자 증가세 지속과 내수 회복에 힘입어 한국의 잠재성장률이 올해 2.1%, 내년 2.2%, 2028년 2.3%로 반등할 것으로 전망했다. 한국의 소비자물가 상승률 전망치는 올해 2.7%, 내년 2.3%로 하향 조정되었으며, 민간소비 증가율은 올해 1.9%에서 내년 2.3%로 확대될 것으로 예상되었다. OECD는 내년 중반부터 아웃풋갭이 플러스로 전환될 것으로 예상됨에 따라 물가 상승과 추가 긴축을 막기 위해 재정 지원을 점진적으로 축소할 것을 권고했다. 또한 OECD는 이번 전망이 경기 호황에 대응해 한국은행(BOK)이 내년 말까지 기준금리를 3.25%에서 3.50%로 인상하는 것을 전제로 했다고 밝혔다. 재정경제부(MOFE) 관계자는 OECD가 내년 예산안을 중립적으로 평가했으나 재정을 추가로 늘릴 경우 물가에 부담을 줄 수 있다고 설명했다.",
+        "sentences": [
+          "The OECD raised its economic growth forecast for South Korea to 3.8% for this year and 3.1% for next year in its latest economic outlook released on Dec. 4, up by 0.1 percentage point and 0.5 percentage points respectively from September.",
+          "South Korea's potential growth rate was projected to rebound to 2.1% this year, 2.2% next year, and 2.3% in 2028, supported by ongoing strength in exports and investments alongside a recovery in domestic demand.",
+          "The OECD lowered its consumer price inflation projections for South Korea to 2.7% for this year and 2.3% for next year, while projecting private consumption growth to rise from 1.9% this year to 2.3% next year.",
+          "Expecting South Korea's output gap to turn positive around mid-next year, the OECD recommended gradually reducing fiscal support to prevent additional inflationary pressures and monetary tightening.",
+          "The OECD stated that its projection assumes the Bank of Korea (BOK) will raise the base rate from 3.25% to 3.50% by the end of next year to prepare for economic expansion.",
+          "An official from the Ministry of Finance and Economy (MOFE) noted that while the OECD assessed next year's budget as neutral, expanding fiscal spending further could add pressure on inflation."
+        ],
+        "sentences_ko": [
+          "OECD는 12월 4일 발표한 경제전망에서 한국의 올해와 내년 경제성장률 전망치를 지난 9월 대비 각각 0.1%포인트와 0.5%포인트 높은 3.8%와 3.1%로 상향 조정했다.",
+          "OECD는 수출 및 투자 증가세 지속과 내수 회복에 힘입어 한국의 잠재성장률이 올해 2.1%, 내년 2.2%, 2028년 2.3%로 반등할 것으로 전망했다.",
+          "한국의 소비자물가 상승률 전망치는 올해 2.7%, 내년 2.3%로 하향 조정되었으며, 민간소비 증가율은 올해 1.9%에서 내년 2.3%로 확대될 것으로 예상되었다.",
+          "OECD는 내년 중반부터 아웃풋갭이 플러스로 전환될 것으로 예상됨에 따라 물가 상승과 추가 긴축을 막기 위해 재정 지원을 점진적으로 축소할 것을 권고했다.",
+          "또한 OECD는 이번 전망이 경기 호황에 대응해 한국은행(BOK)이 내년 말까지 기준금리를 3.25%에서 3.50%로 인상하는 것을 전제로 했다고 밝혔다.",
+          "재정경제부(MOFE) 관계자는 OECD가 내년 예산안을 중립적으로 평가했으나 재정을 추가로 늘릴 경우 물가에 부담을 줄 수 있다고 설명했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-04",
     "source": "KOFIA",
