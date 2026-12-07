@@ -2256,6 +2256,89 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-08T04:34:53.116157+09:00",
+    "window_start": "2026-12-07T04:30:00+09:00",
+    "window_end": "2026-12-08T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261207150003392",
+        "published_at": "2026-12-07T15:00:02+09:00",
+        "source": "Infomax",
+        "title": "BOK Board Member Kim Jin-ill Advocates Forward Guidance and Continuous Improvement of Dot Plots",
+        "title_ko": "김진일 금통위원, 포워드 가이던스 긍정 평가…점도표 개선 노력 강조",
+        "summary": "Bank of Korea Monetary Policy Board member Kim Jin-ill voiced support for central banks actively providing information through forward guidance, including dot plots, during a press conference on December 7. Addressing the Hall of Mirrors issue where market price discovery weakens as central banks and markets signal each other, Kim stated that providing information remains better than leaving the market confused. Kim noted that average yield volatility for 91-day Monetary Stabilization Bonds on policy meeting days declined from 4 bp prior to October 2022 to 3 bp after the BOK introduced its three-month interest rate forecast guidance. He characterized forward guidance as a double-edged sword that can stabilize market expectations while posing risks to central bank credibility, emphasizing its conditional nature. Regarding whether to publish individual board members' economic forecasts alongside dot plots, Kim placed weight on sharing details through meeting minutes rather than attempting to separate policy preferences from forecasts. Kim added that the Bank of Korea will continue searching for ways to improve its dot plot framework while taking into account both its advantages and disadvantages.",
+        "summary_ko": "김진일 한국은행 금융통화위원은 12월 7일 기자간담회에서 점도표를 포함한 선제적 정책 안내(포워드 가이던스)를 통해 중앙은행이 적극적으로 정보를 제공하는 것을 지지한다고 밝혔다. 중앙은행과 시장이 서로의 신호를 참고하며 시장의 가격 발견 기능이 약화되는 거울의 방 우려에 대해, 김 위원은 시장을 혼란스럽게 하는 것보다는 정보를 제공하는 것이 낫다고 언급했다. 김 위원은 한국은행이 2022년 10월 3개월 내 금리전망을 도입한 이후 금통위 당일 통안채 91일물 금리의 평균 변동성이 도입 전 4bp에서 도입 후 3bp로 줄어들었다고 지적했다. 그는 포워드 가이던스가 시장 기대를 안정시킬 수 있지만 중앙은행의 신뢰성을 저해할 위험도 있는 양날의 검이라고 평가하며 조건부 성격을 강조했다. 점도표와 함께 개별 금통위원의 경제 전망을 공개하는 문제에 대해 김 위원은 경제 전망과 정책 선호를 명확히 분리하기 어려운 만큼 의사록을 통해 정보를 제공하는 데 무게를 두었다. 김 위원은 장단점을 충분히 고려하면서 점도표를 어떻게 더 개선할지 고민하고 노력할 것이라고 덧붙였다.",
+        "sentences": [
+          "Bank of Korea Monetary Policy Board member Kim Jin-ill voiced support for central banks actively providing information through forward guidance, including dot plots, during a press conference on December 7.",
+          "Addressing the Hall of Mirrors issue where market price discovery weakens as central banks and markets signal each other, Kim stated that providing information remains better than leaving the market confused.",
+          "Kim noted that average yield volatility for 91-day Monetary Stabilization Bonds on policy meeting days declined from 4 bp prior to October 2022 to 3 bp after the BOK introduced its three-month interest rate forecast guidance.",
+          "He characterized forward guidance as a double-edged sword that can stabilize market expectations while posing risks to central bank credibility, emphasizing its conditional nature.",
+          "Regarding whether to publish individual board members' economic forecasts alongside dot plots, Kim placed weight on sharing details through meeting minutes rather than attempting to separate policy preferences from forecasts.",
+          "Kim added that the Bank of Korea will continue searching for ways to improve its dot plot framework while taking into account both its advantages and disadvantages."
+        ],
+        "sentences_ko": [
+          "김진일 한국은행 금융통화위원은 12월 7일 기자간담회에서 점도표를 포함한 선제적 정책 안내(포워드 가이던스)를 통해 중앙은행이 적극적으로 정보를 제공하는 것을 지지한다고 밝혔다.",
+          "중앙은행과 시장이 서로의 신호를 참고하며 시장의 가격 발견 기능이 약화되는 거울의 방 우려에 대해, 김 위원은 시장을 혼란스럽게 하는 것보다는 정보를 제공하는 것이 낫다고 언급했다.",
+          "김 위원은 한국은행이 2022년 10월 3개월 내 금리전망을 도입한 이후 금통위 당일 통안채 91일물 금리의 평균 변동성이 도입 전 4bp에서 도입 후 3bp로 줄어들었다고 지적했다.",
+          "그는 포워드 가이던스가 시장 기대를 안정시킬 수 있지만 중앙은행의 신뢰성을 저해할 위험도 있는 양날의 검이라고 평가하며 조건부 성격을 강조했다.",
+          "점도표와 함께 개별 금통위원의 경제 전망을 공개하는 문제에 대해 김 위원은 경제 전망과 정책 선호를 명확히 분리하기 어려운 만큼 의사록을 통해 정보를 제공하는 데 무게를 두었다.",
+          "김 위원은 장단점을 충분히 고려하면서 점도표를 어떻게 더 개선할지 고민하고 노력할 것이라고 덧붙였다."
+        ]
+      },
+      {
+        "id": "20261207100016101",
+        "published_at": "2026-12-07T10:00:15+09:00",
+        "source": "Infomax",
+        "title": "KTB Conference to Discuss WGBI Inclusion and 2027 Bond Market",
+        "title_ko": "WGBI 편입 후 KTB의 도약…재경부·연합인포맥스, 8일 국채 컨퍼런스",
+        "summary": "The 13th Korea Treasury Bonds (KTB) International Conference is scheduled for December 8 at 3 p.m. at the Four Seasons Hotel in Seoul, co-hosted by the Ministry of Finance and Economy (MOFE) and Infomax. Under the theme “A New Leap for KTBs After WGBI Inclusion,” the conference will review changes following Korea’s inclusion in the World Government Bond Index and discuss global conditions, the government bond outlook, and structural changes in the KTB market. Deputy Prime Minister and MOFE Minister Lee Hyoung-il is scheduled to give opening remarks, followed by remarks from Infomax CEO Hwang Jung-wook and congratulatory remarks from FTSE CEO Fiona Bassett. The first session will examine changes in Korea’s government bond market after WGBI inclusion, including the meaning and results of inclusion, capital flows, investor diversification, investor perspectives, and the role of financial market infrastructure in improving access and internationalizing the won. A second session will address 2027 global economic conditions and government bond market prospects, with presentations on the global market outlook and structural changes, and on prospects for Asian and Korean bond markets. The final market session will discuss changing conditions in the KTB market and ways to broaden demand; MOFE’s KTB Bureau Director Hwang Soon-kwan is scheduled to present the 2027 KTB issuance plan and policy direction. About 300 market participants and roughly 50 senior guests are expected to attend after registering in advance, and the event is also scheduled to be livestreamed on Infomax’s YouTube channel.",
+        "summary_ko": "재정경제부(MOFE)와 연합인포맥스가 공동 주최하는 제13회 KTB 국제 컨퍼런스가 12월 8일 오후 3시 서울 포시즌스 호텔에서 열릴 예정이다. ‘WGBI 편입 이후 KTB의 새로운 도약’을 주제로 열리는 이번 컨퍼런스에서는 세계국채지수 편입 이후 한국 국채시장의 변화를 점검하고 글로벌 여건, 국채시장 전망, KTB 시장의 구조변화를 논의할 예정이다. 이형일 부총리 겸 재경부 장관이 개회사를 하고, 황정욱 연합인포맥스 대표이사가 인사말을, 피오나 바셋 FTSE 최고경영자가 축사를 할 예정이다. 첫 번째 세션에서는 WGBI 편입의 의미와 성과, 자금 흐름, 투자자 기반 다변화, 투자자 관점의 영향, 시장 접근성 개선과 원화 국제화를 위한 금융시장 인프라의 역할 등을 다룰 예정이다. 두 번째 세션은 2027년 글로벌 경제 여건과 국채시장 전망을 주제로 하며, 글로벌 시장 전망과 구조변화, 아시아 및 한국 채권시장 전망에 대한 발표가 예정돼 있다. 마지막 시장 세션에서는 국고채 시장여건 변화와 수요 확충 방안을 논의하며, 재경부 국고실장 황순관이 2027년 국고채 발행계획과 정책방향을 발표할 예정이다. 사전 등록한 시장 관계자 등 약 300명과 기관장급 내외빈 약 50명이 참석할 예정이며, 행사는 연합인포맥스 유튜브를 통해 온라인 생중계도 진행될 예정이다.",
+        "sentences": [
+          "The 13th Korea Treasury Bonds (KTB) International Conference is scheduled for December 8 at 3 p.m. at the Four Seasons Hotel in Seoul, co-hosted by the Ministry of Finance and Economy (MOFE) and Infomax.",
+          "Under the theme “A New Leap for KTBs After WGBI Inclusion,” the conference will review changes following Korea’s inclusion in the World Government Bond Index and discuss global conditions, the government bond outlook, and structural changes in the KTB market.",
+          "Deputy Prime Minister and MOFE Minister Lee Hyoung-il is scheduled to give opening remarks, followed by remarks from Infomax CEO Hwang Jung-wook and congratulatory remarks from FTSE CEO Fiona Bassett.",
+          "The first session will examine changes in Korea’s government bond market after WGBI inclusion, including the meaning and results of inclusion, capital flows, investor diversification, investor perspectives, and the role of financial market infrastructure in improving access and internationalizing the won.",
+          "A second session will address 2027 global economic conditions and government bond market prospects, with presentations on the global market outlook and structural changes, and on prospects for Asian and Korean bond markets.",
+          "The final market session will discuss changing conditions in the KTB market and ways to broaden demand; MOFE’s KTB Bureau Director Hwang Soon-kwan is scheduled to present the 2027 KTB issuance plan and policy direction.",
+          "About 300 market participants and roughly 50 senior guests are expected to attend after registering in advance, and the event is also scheduled to be livestreamed on Infomax’s YouTube channel."
+        ],
+        "sentences_ko": [
+          "재정경제부(MOFE)와 연합인포맥스가 공동 주최하는 제13회 KTB 국제 컨퍼런스가 12월 8일 오후 3시 서울 포시즌스 호텔에서 열릴 예정이다.",
+          "‘WGBI 편입 이후 KTB의 새로운 도약’을 주제로 열리는 이번 컨퍼런스에서는 세계국채지수 편입 이후 한국 국채시장의 변화를 점검하고 글로벌 여건, 국채시장 전망, KTB 시장의 구조변화를 논의할 예정이다.",
+          "이형일 부총리 겸 재경부 장관이 개회사를 하고, 황정욱 연합인포맥스 대표이사가 인사말을, 피오나 바셋 FTSE 최고경영자가 축사를 할 예정이다.",
+          "첫 번째 세션에서는 WGBI 편입의 의미와 성과, 자금 흐름, 투자자 기반 다변화, 투자자 관점의 영향, 시장 접근성 개선과 원화 국제화를 위한 금융시장 인프라의 역할 등을 다룰 예정이다.",
+          "두 번째 세션은 2027년 글로벌 경제 여건과 국채시장 전망을 주제로 하며, 글로벌 시장 전망과 구조변화, 아시아 및 한국 채권시장 전망에 대한 발표가 예정돼 있다.",
+          "마지막 시장 세션에서는 국고채 시장여건 변화와 수요 확충 방안을 논의하며, 재경부 국고실장 황순관이 2027년 국고채 발행계획과 정책방향을 발표할 예정이다.",
+          "사전 등록한 시장 관계자 등 약 300명과 기관장급 내외빈 약 50명이 참석할 예정이며, 행사는 연합인포맥스 유튜브를 통해 온라인 생중계도 진행될 예정이다."
+        ]
+      },
+      {
+        "id": "20261207132305370",
+        "published_at": "2026-12-07T13:23:04+09:00",
+        "source": "Infomax",
+        "title": "South Korea Awards 500 Billion Won in 3-Year KTBs at 3.700% Yield",
+        "title_ko": "국고채 3년물 5,000억 원 3.700%에 낙찰…응찰률 349.0%",
+        "summary": "On December 7, 2026, an auction was conducted between 10:40 and 11:00 AM for 3-year Korea Treasury Bonds under the ticker KTB 03625-2912, with an issue date set for December 10, 2026. The auction targeted an issue amount of 500 billion won, and the final awarded amount matched the target at 500 billion won. Total bids received during the submission window reached 1.745 trillion won, bringing the overall bid-to-cover ratio to 349.0%. Bids were submitted across a yield spectrum from 3.670% to 3.735%, and the lowest, highest, and weighted average winning yields were all determined at 3.700%. The partial allotment rate for successful bids at the cut-off yield was reported at 21.7%.",
+        "summary_ko": "2026년 12월 7일 오전 10시 40분부터 11시까지 발행일이 2026년 12월 10일인 3년물 국고채(국고03625-2912) 입찰이 진행되었다. 이번 3년물 국고채 입찰 목표 금액은 5,000억 원이었으며, 최종 낙찰 금액 또한 5,000억 원으로 집계되었다. 입찰 응찰 금액은 총 1조 7,450억 원을 기록하여 응찰률은 349.0%에 달했다. 응찰 금리는 3.670%에서 3.735% 범위를 나타냈고, 최저, 최고 및 가중평균 낙찰 금리는 모두 3.700%로 결정되었다. 낙찰 결과 응찰물량에 대한 부분 낙찰률은 21.7%를 기록했다.",
+        "sentences": [
+          "On December 7, 2026, an auction was conducted between 10:40 and 11:00 AM for 3-year Korea Treasury Bonds under the ticker KTB 03625-2912, with an issue date set for December 10, 2026.",
+          "The auction targeted an issue amount of 500 billion won, and the final awarded amount matched the target at 500 billion won.",
+          "Total bids received during the submission window reached 1.745 trillion won, bringing the overall bid-to-cover ratio to 349.0%.",
+          "Bids were submitted across a yield spectrum from 3.670% to 3.735%, and the lowest, highest, and weighted average winning yields were all determined at 3.700%.",
+          "The partial allotment rate for successful bids at the cut-off yield was reported at 21.7%."
+        ],
+        "sentences_ko": [
+          "2026년 12월 7일 오전 10시 40분부터 11시까지 발행일이 2026년 12월 10일인 3년물 국고채(국고03625-2912) 입찰이 진행되었다.",
+          "이번 3년물 국고채 입찰 목표 금액은 5,000억 원이었으며, 최종 낙찰 금액 또한 5,000억 원으로 집계되었다.",
+          "입찰 응찰 금액은 총 1조 7,450억 원을 기록하여 응찰률은 349.0%에 달했다.",
+          "응찰 금리는 3.670%에서 3.735% 범위를 나타냈고, 최저, 최고 및 가중평균 낙찰 금리는 모두 3.700%로 결정되었다.",
+          "낙찰 결과 응찰물량에 대한 부분 낙찰률은 21.7%를 기록했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-07",
     "source": "KOFIA",
