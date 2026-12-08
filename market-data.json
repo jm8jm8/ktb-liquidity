@@ -2256,6 +2256,118 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-09T04:39:37.711564+09:00",
+    "window_start": "2026-12-08T04:30:00+09:00",
+    "window_end": "2026-12-09T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261208165251908",
+        "published_at": "2026-12-08T16:52:51+09:00",
+        "source": "Infomax",
+        "title": "Korean bond yields fall as Australian rates and stock moves shape trading",
+        "title_ko": "호주 금리와 주가 흐름에 한국 국채 강세…코스피 반등에 상승폭 축소",
+        "summary": "Korea Treasury bond yields fell on Dec. 8 as trading tracked global rates and stock moves, while a late KOSPI rebound trimmed the gains. The final quoted three-year KTB yield fell 2.2 basis points to 3.682%, and the 10-year yield fell 3.5 basis points to 3.843%. Three-year KTB futures rose 8 ticks to 103.65; foreign investors net bought 6,334 contracts, their first net purchase in five trading days. Ten-year KTB futures rose 23 ticks to 109.53; foreign investors net sold 1,738 contracts, while banks net bought 2,458 contracts. Overnight, U.S. two-year Treasury yields fell 0.80 basis point to 4.7920% and 10-year yields fell 1.90 basis points to 4.9940%; U.S. stocks also declined, including a 3.96% drop in the Philadelphia Semiconductor Index. Australian government bond yields fell ahead of the Reserve Bank of Australia’s decision, influencing Korean bonds; the RBA later held its policy rate at 4.85% unanimously, its first hold since August. RBA Governor Michele Bullock said the bank had time to assess the effects of recent rate increases but did not rule out further hikes; the KOSPI rose 2% to close at 5,328.41, and U.S. Treasury yields moved around unchanged in the Asian session before rising somewhat near the Korean close. After the Korean market closed, the Bank of Korea announced a KRW 1.5 trillion outright purchase of KTBs ahead of some bonds’ Dec. 10 maturity; investors were also watching next year’s maturity-specific issuance shares and the December FOMC decision due early Dec. 10.",
+        "summary_ko": "12월 8일 한국 국채금리는 글로벌 금리와 주가 흐름을 따라 하락했으며, 장 막판 코스피 반등으로 강세폭이 줄었다. 국고채 3년물 최종호가수익률은 2.2bp 하락한 3.682%, 10년물 수익률은 3.5bp 하락한 3.843%였다. 3년 국채선물은 8틱 오른 103.65를 기록했고, 외국인은 6,334계약 순매수해 5거래일 만에 순매수했다. 10년 국채선물은 23틱 오른 109.53을 기록했으며, 외국인은 1,738계약 순매도하고 은행은 2,458계약 순매수했다. 간밤 미국 국채 2년물 금리는 0.80bp 하락한 4.7920%, 10년물 금리는 1.90bp 하락한 4.9940%였고, 미국 주식도 하락해 필라델피아 반도체지수는 3.96% 떨어졌다. 호주중앙은행 결정에 앞서 호주 국채금리가 하락해 한국 국채에도 영향을 줬으며, 호주중앙은행은 위원 9명의 만장일치로 기준금리를 4.85%에 동결했다. 이는 8월 이후 첫 동결이었다. 미셸 블록 호주중앙은행 총재는 최근 금리 인상 효과를 지켜볼 시간이 있다고 말하면서도 추가 인상 가능성을 배제하지 않았다. 코스피는 2% 오른 5,328.41에 마감했고, 아시아장에서 미국 국채금리는 보합권에서 등락하다 한국 장 마감 무렵 상승폭을 다소 키웠다. 한국 시장 마감 후 한국은행은 일부 국고채의 12월 10일 만기를 앞두고 국고채 1조5천억원 규모의 단순매입을 발표했다. 시장은 내년 만기별 국고채 발행 비중과 12월 10일 새벽 발표될 12월 FOMC 결정을 주시했다.",
+        "sentences": [
+          "Korea Treasury bond yields fell on Dec. 8 as trading tracked global rates and stock moves, while a late KOSPI rebound trimmed the gains.",
+          "The final quoted three-year KTB yield fell 2.2 basis points to 3.682%, and the 10-year yield fell 3.5 basis points to 3.843%.",
+          "Three-year KTB futures rose 8 ticks to 103.65; foreign investors net bought 6,334 contracts, their first net purchase in five trading days.",
+          "Ten-year KTB futures rose 23 ticks to 109.53; foreign investors net sold 1,738 contracts, while banks net bought 2,458 contracts.",
+          "Overnight, U.S. two-year Treasury yields fell 0.80 basis point to 4.7920% and 10-year yields fell 1.90 basis points to 4.9940%; U.S. stocks also declined, including a 3.96% drop in the Philadelphia Semiconductor Index.",
+          "Australian government bond yields fell ahead of the Reserve Bank of Australia’s decision, influencing Korean bonds; the RBA later held its policy rate at 4.85% unanimously, its first hold since August.",
+          "RBA Governor Michele Bullock said the bank had time to assess the effects of recent rate increases but did not rule out further hikes; the KOSPI rose 2% to close at 5,328.41, and U.S. Treasury yields moved around unchanged in the Asian session before rising somewhat near the Korean close.",
+          "After the Korean market closed, the Bank of Korea announced a KRW 1.5 trillion outright purchase of KTBs ahead of some bonds’ Dec. 10 maturity; investors were also watching next year’s maturity-specific issuance shares and the December FOMC decision due early Dec. 10."
+        ],
+        "sentences_ko": [
+          "12월 8일 한국 국채금리는 글로벌 금리와 주가 흐름을 따라 하락했으며, 장 막판 코스피 반등으로 강세폭이 줄었다.",
+          "국고채 3년물 최종호가수익률은 2.2bp 하락한 3.682%, 10년물 수익률은 3.5bp 하락한 3.843%였다.",
+          "3년 국채선물은 8틱 오른 103.65를 기록했고, 외국인은 6,334계약 순매수해 5거래일 만에 순매수했다.",
+          "10년 국채선물은 23틱 오른 109.53을 기록했으며, 외국인은 1,738계약 순매도하고 은행은 2,458계약 순매수했다.",
+          "간밤 미국 국채 2년물 금리는 0.80bp 하락한 4.7920%, 10년물 금리는 1.90bp 하락한 4.9940%였고, 미국 주식도 하락해 필라델피아 반도체지수는 3.96% 떨어졌다.",
+          "호주중앙은행 결정에 앞서 호주 국채금리가 하락해 한국 국채에도 영향을 줬으며, 호주중앙은행은 위원 9명의 만장일치로 기준금리를 4.85%에 동결했다. 이는 8월 이후 첫 동결이었다.",
+          "미셸 블록 호주중앙은행 총재는 최근 금리 인상 효과를 지켜볼 시간이 있다고 말하면서도 추가 인상 가능성을 배제하지 않았다. 코스피는 2% 오른 5,328.41에 마감했고, 아시아장에서 미국 국채금리는 보합권에서 등락하다 한국 장 마감 무렵 상승폭을 다소 키웠다.",
+          "한국 시장 마감 후 한국은행은 일부 국고채의 12월 10일 만기를 앞두고 국고채 1조5천억원 규모의 단순매입을 발표했다. 시장은 내년 만기별 국고채 발행 비중과 12월 10일 새벽 발표될 12월 FOMC 결정을 주시했다."
+        ]
+      },
+      {
+        "id": "20261208164540794",
+        "published_at": "2026-12-08T16:45:40+09:00",
+        "source": "Infomax",
+        "title": "BOK to Buy Up to 1.5 Trillion Won of KTBs on December 9",
+        "title_ko": "한은, 국고채 최대 1조5천억원 단순매입…9일 입찰",
+        "summary": "The Bank of Korea (BOK) announced on December 8 that it will conduct a simple purchase of Korea Treasury bonds (KTBs). The planned purchase amount is capped at KRW 1.5 trillion. Bids will be accepted on December 9 between 11:00 a.m. and 11:10 a.m. Eligible institutions are those eligible for competitive bidding and subscription of monetary stabilization securities and for simple securities transactions. The BOK said the purchase is intended to re-purchase the maturing portion of its KTB holdings.",
+        "summary_ko": "한국은행은 8일 국고채 단순매입을 실시한다고 밝혔다. 매입 예정 금액은 1조5천억원 이내다. 입찰은 오는 9일 오전 11시부터 11시 10분까지 진행된다. 입찰 대상기관은 통화안정증권 경쟁입찰·모집 및 증권단순매매 대상기관이다. 한은은 이 매입이 보유 국고채의 만기도래분 재매입을 위한 것이라고 설명했다.",
+        "sentences": [
+          "The Bank of Korea (BOK) announced on December 8 that it will conduct a simple purchase of Korea Treasury bonds (KTBs).",
+          "The planned purchase amount is capped at KRW 1.5 trillion.",
+          "Bids will be accepted on December 9 between 11:00 a.m. and 11:10 a.m.",
+          "Eligible institutions are those eligible for competitive bidding and subscription of monetary stabilization securities and for simple securities transactions.",
+          "The BOK said the purchase is intended to re-purchase the maturing portion of its KTB holdings."
+        ],
+        "sentences_ko": [
+          "한국은행은 8일 국고채 단순매입을 실시한다고 밝혔다.",
+          "매입 예정 금액은 1조5천억원 이내다.",
+          "입찰은 오는 9일 오전 11시부터 11시 10분까지 진행된다.",
+          "입찰 대상기관은 통화안정증권 경쟁입찰·모집 및 증권단순매매 대상기관이다.",
+          "한은은 이 매입이 보유 국고채의 만기도래분 재매입을 위한 것이라고 설명했다."
+        ]
+      },
+      {
+        "id": "20261208183615598",
+        "published_at": "2026-12-08T18:36:14+09:00",
+        "source": "Infomax",
+        "title": "MOFE to Adjust KTB Issuance Guidance Twice a Year and Revise Dealer Assessments",
+        "title_ko": "재정경제부, 국고채 발행 가이던스 반기별 조정 및 PD 평가제도 개선",
+        "summary": "Hwang Sun-kwan, head of the government bond bureau at the Ministry of Finance and Economy (MOFE), said on Dec. 8 that issuance guidance would be adjusted twice a year from 2027. Previously adjusted once at year-end, the guidance will also be revised at the end of June to reflect first-half supply and demand and reset annual issuance shares. Hwang said regular adjustment points were expected to help the government respond more flexibly to market conditions without substantially reducing issuance predictability. MOFE plans to ease primary dealer (PD) underwriting obligations, increase the bonus for actual underwriting, and strengthen evaluation of valid market-making quotes, including by raising minimum qualifying times. It plans to broaden individual investors’ access to retail government bonds beyond retirement pension accounts, improve subscriptions, and diversify available products. MOFE plans to pursue Korea’s reclassification as a developed market in the Bloomberg-Barclays Global Treasury Index (BBGA) and hold regular investor relations events for foreign investors. The ministry plans to develop information-sharing guidelines with market participants, experts and competition authorities, and strengthen the role of the consultative body of public-sector bond issuers; detailed 2027 policy plans are due in the government’s issuance plan on Dec. 29.",
+        "summary_ko": "황순관 재정경제부 국고실장은 12월 8일 국고채 발행 가이던스를 2027년부터 연 2회 조정할 계획이라고 밝혔다. 기존에는 연말에 한 차례 조정했지만, 앞으로는 상반기 수급 상황을 반영해 6월 말 연간 발행 비중을 재조정한다. 황 실장은 정례적인 조정 시점이 발행 예측 가능성을 크게 낮추지 않으면서 시장 여건 변화에 더 탄력적으로 대응하는 데 도움이 될 것으로 기대한다고 말했다. 재정경제부는 국고채전문딜러(PD) 인수의무를 완화하고 실인수 가점을 확대하며, 최소 인정시간 상향 등을 통해 시장조성 호가의 유효성 평가를 강화할 계획이다. 개인투자용 국채의 투자 경로를 퇴직연금 계좌 외로 넓히고 청약 편의를 개선하며 투자 가능한 상품 종류도 다양화할 방침이다. 한국의 블룸버그-바클레이스 글로벌 국채지수(BBGA) 내 선진국 재분류를 추진하고 외국인 투자자 대상 설명회를 정례화할 계획이다. 시장참가자와 전문가, 경쟁당국의 의견을 수렴해 정보 공유 가이드라인을 마련하고 공적채권 발행기관 협의체의 역할을 강화할 방침이며, 2027년 세부 정책은 12월 29일 공개되는 국채발행계획에 담길 예정이다.",
+        "sentences": [
+          "Hwang Sun-kwan, head of the government bond bureau at the Ministry of Finance and Economy (MOFE), said on Dec. 8 that issuance guidance would be adjusted twice a year from 2027.",
+          "Previously adjusted once at year-end, the guidance will also be revised at the end of June to reflect first-half supply and demand and reset annual issuance shares.",
+          "Hwang said regular adjustment points were expected to help the government respond more flexibly to market conditions without substantially reducing issuance predictability.",
+          "MOFE plans to ease primary dealer (PD) underwriting obligations, increase the bonus for actual underwriting, and strengthen evaluation of valid market-making quotes, including by raising minimum qualifying times.",
+          "It plans to broaden individual investors’ access to retail government bonds beyond retirement pension accounts, improve subscriptions, and diversify available products.",
+          "MOFE plans to pursue Korea’s reclassification as a developed market in the Bloomberg-Barclays Global Treasury Index (BBGA) and hold regular investor relations events for foreign investors.",
+          "The ministry plans to develop information-sharing guidelines with market participants, experts and competition authorities, and strengthen the role of the consultative body of public-sector bond issuers; detailed 2027 policy plans are due in the government’s issuance plan on Dec. 29."
+        ],
+        "sentences_ko": [
+          "황순관 재정경제부 국고실장은 12월 8일 국고채 발행 가이던스를 2027년부터 연 2회 조정할 계획이라고 밝혔다.",
+          "기존에는 연말에 한 차례 조정했지만, 앞으로는 상반기 수급 상황을 반영해 6월 말 연간 발행 비중을 재조정한다.",
+          "황 실장은 정례적인 조정 시점이 발행 예측 가능성을 크게 낮추지 않으면서 시장 여건 변화에 더 탄력적으로 대응하는 데 도움이 될 것으로 기대한다고 말했다.",
+          "재정경제부는 국고채전문딜러(PD) 인수의무를 완화하고 실인수 가점을 확대하며, 최소 인정시간 상향 등을 통해 시장조성 호가의 유효성 평가를 강화할 계획이다.",
+          "개인투자용 국채의 투자 경로를 퇴직연금 계좌 외로 넓히고 청약 편의를 개선하며 투자 가능한 상품 종류도 다양화할 방침이다.",
+          "한국의 블룸버그-바클레이스 글로벌 국채지수(BBGA) 내 선진국 재분류를 추진하고 외국인 투자자 대상 설명회를 정례화할 계획이다.",
+          "시장참가자와 전문가, 경쟁당국의 의견을 수렴해 정보 공유 가이드라인을 마련하고 공적채권 발행기관 협의체의 역할을 강화할 방침이며, 2027년 세부 정책은 12월 29일 공개되는 국채발행계획에 담길 예정이다."
+        ]
+      },
+      {
+        "id": "20261208085249378",
+        "published_at": "2026-12-08T08:52:48+09:00",
+        "source": "Infomax",
+        "title": "Bond market monitors securities lending as foreign holdings of Korea Treasury bonds expand",
+        "title_ko": "외국인 국고채 보유 확대 속 대차시장 주시하는 채권시장",
+        "summary": "Foreign holdings of Korea Treasury bonds (KTBs) have expanded to 328.6996 trillion won as of the previous day, accounting for over 29% of the total KTB balance of 1,133.3812 trillion won according to Infomax data. The foreign holding proportion has climbed from around 24% in 2023 and 2024 to about 27% last year and near 30% this year, driven by World Government Bond Index (WGBI) inclusion and passive fund inflows exceeding 60 trillion won in net purchases. Despite the rising KTB issuance and foreign ownership, the KTB lending balance excluding inflation-linked KTBs and STRIPS stood at 164.1002 trillion won, which remains similar to the end-of-last-year level of 168.2338 trillion won. Market participants note that the securities lending market experienced tightness in September due to strong spot borrowing demand for selling spot and buying futures, leading to tightness in long-term tenors such as the 20-year and 30-year KTB issues. By October, buying arbitrage became dominant as foreign net purchases of KTB futures strengthened and futures became relatively expensive compared to spot, reducing spot borrowing demand and easing complaints about lending shortages. Observers suggest that because long-term oriented global institutional investors like central banks and international organizations hold the foreign portion, potential shifts back to selling arbitrage could cause the lending market to tighten again amid rising foreign dominance.",
+        "summary_ko": "연합인포맥스 데이터에 따르면 전일 기준 외국인의 국고채(KTB) 보유 규모는 328조6천996억원으로 전체 국고채 잔고 1천133조3천812억원의 29%를 상회했다. 세계국채지수(WGBI) 편입과 60조원이 넘는 순매수 유입 등에 힘입어 외국인 보유 비중은 2023~2024년 24% 수준에서 작년 27% 수준, 올해 30% 임박 수준으로 가파르게 확대됐다. 국고채 발행과 외국인 보유 확대에도 불구하고 물가채와 스트립 채권을 제외한 국고채 대차잔고는 전일 기준 164조1천2억원으로 작년 말 168조2천338억원과 유사한 수준을 기록했다. 시장에서는 지난 9월 현물을 빌려 팔고 국채선물을 사는 매도차익거래 수요가 몰리면서 20년물과 30년물 등 일부 장기물 종목을 중심으로 대차 물량이 부족해지는 현상이 나타났다고 평가했다. 10월 들어서는 외국인의 국채선물 순매수세로 선물이 현물보다 비싸지면서 매수차익거래가 우위를 보여 현물 차입 수요가 줄고 대차 물량 부족 호소는 잦아들었다. 중앙은행과 국제기구 등 장기 보유 성향의 글로벌 기관이 외국인 물량을 쥐고 있는 가운데, 향후 가격관계 변화로 매도차익거래가 재개될 경우 대차시장이 다시 빡빡해질 수 있다는 관측이 제기된다.",
+        "sentences": [
+          "Foreign holdings of Korea Treasury bonds (KTBs) have expanded to 328.6996 trillion won as of the previous day, accounting for over 29% of the total KTB balance of 1,133.3812 trillion won according to Infomax data.",
+          "The foreign holding proportion has climbed from around 24% in 2023 and 2024 to about 27% last year and near 30% this year, driven by World Government Bond Index (WGBI) inclusion and passive fund inflows exceeding 60 trillion won in net purchases.",
+          "Despite the rising KTB issuance and foreign ownership, the KTB lending balance excluding inflation-linked KTBs and STRIPS stood at 164.1002 trillion won, which remains similar to the end-of-last-year level of 168.2338 trillion won.",
+          "Market participants note that the securities lending market experienced tightness in September due to strong spot borrowing demand for selling spot and buying futures, leading to tightness in long-term tenors such as the 20-year and 30-year KTB issues.",
+          "By October, buying arbitrage became dominant as foreign net purchases of KTB futures strengthened and futures became relatively expensive compared to spot, reducing spot borrowing demand and easing complaints about lending shortages.",
+          "Observers suggest that because long-term oriented global institutional investors like central banks and international organizations hold the foreign portion, potential shifts back to selling arbitrage could cause the lending market to tighten again amid rising foreign dominance."
+        ],
+        "sentences_ko": [
+          "연합인포맥스 데이터에 따르면 전일 기준 외국인의 국고채(KTB) 보유 규모는 328조6천996억원으로 전체 국고채 잔고 1천133조3천812억원의 29%를 상회했다.",
+          "세계국채지수(WGBI) 편입과 60조원이 넘는 순매수 유입 등에 힘입어 외국인 보유 비중은 2023~2024년 24% 수준에서 작년 27% 수준, 올해 30% 임박 수준으로 가파르게 확대됐다.",
+          "국고채 발행과 외국인 보유 확대에도 불구하고 물가채와 스트립 채권을 제외한 국고채 대차잔고는 전일 기준 164조1천2억원으로 작년 말 168조2천338억원과 유사한 수준을 기록했다.",
+          "시장에서는 지난 9월 현물을 빌려 팔고 국채선물을 사는 매도차익거래 수요가 몰리면서 20년물과 30년물 등 일부 장기물 종목을 중심으로 대차 물량이 부족해지는 현상이 나타났다고 평가했다.",
+          "10월 들어서는 외국인의 국채선물 순매수세로 선물이 현물보다 비싸지면서 매수차익거래가 우위를 보여 현물 차입 수요가 줄고 대차 물량 부족 호소는 잦아들었다.",
+          "중앙은행과 국제기구 등 장기 보유 성향의 글로벌 기관이 외국인 물량을 쥐고 있는 가운데, 향후 가격관계 변화로 매도차익거래가 재개될 경우 대차시장이 다시 빡빡해질 수 있다는 관측이 제기된다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-08",
     "source": "KOFIA",
