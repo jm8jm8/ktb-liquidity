@@ -2218,6 +2218,145 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-10T04:35:17.065281+09:00",
+    "window_start": "2026-12-09T04:30:00+09:00",
+    "window_end": "2026-12-10T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261209165508694",
+        "published_at": "2026-12-09T16:55:07+09:00",
+        "source": "Infomax",
+        "title": "Korean Treasury Yields Fall as Equities Weaken and Trading Thins",
+        "title_ko": "주가 약세와 거래 위축 속 국고채 금리 하락",
+        "summary": "Korea Treasury bond yields fell on December 9, with the 3-year yield down 4.2 basis points to 3.640%, the 10-year down 6.7 basis points to 3.776%, and the 30-year down 7.9 basis points to 3.891%. The larger declines at longer maturities flattened the yield curve, while trading volumes contracted ahead of year-end and volatility increased. Weak domestic equities sustained risk aversion through the session; the KOSPI fell 1.27%. Asian trading partly reversed overnight increases in US Treasury yields: US 2-year and 10-year yields had risen 4.00 and 3.10 basis points, then fell about 2.1 and 2.7 basis points in Asia. The market also absorbed next year’s KTB issuance mix, which MOFE’s Hwang Sun-kwan said would allocate 35% each to short- and medium-term bonds and a midpoint of 30% to long-term bonds, reducing the long-term share by 5 percentage points and increasing the medium-term share by 5 points from this year. Hwang said issuance guidance, previously adjusted once at year-end, would be revised twice a year. BOK Governor Shin Hyun-song said he would maintain a restrictive monetary policy stance until there was confidence inflation was returning to the 2% target; traders also watched for the FOMC decision due the following day.",
+        "summary_ko": "12월 9일 국고채 금리는 하락해 3년물은 4.2bp 내린 3.640%, 10년물은 6.7bp 하락한 3.776%, 30년물은 7.9bp 내린 3.891%를 기록했다. 장기물 금리가 더 크게 하락하면서 수익률곡선은 평탄해졌고, 연말을 앞두고 거래량이 줄어든 가운데 변동성은 커졌다. 국내 증시 약세가 장중 위험 회피 심리를 이어가게 했으며 코스피는 1.27% 하락했다. 아시아 거래에서는 간밤 상승한 미국 국채 금리가 일부 되돌려졌다. 미국 2년물과 10년물 금리는 간밤 각각 4.00bp와 3.10bp 상승한 뒤 아시아 시간대에 약 2.1bp와 2.7bp 하락했다. 시장에서는 내년 국고채 발행 비중도 소화했다. 재정경제부 황순관 국고실장은 단기와 중기물을 각각 35%, 장기물은 중간값 기준 30% 발행한다고 밝혔으며, 이는 올해보다 장기물 비중을 5%포인트 낮추고 중기물 비중을 5%포인트 높이는 것이다. 황 실장은 기존에 연말 한 차례 조정하던 발행 가이던스를 앞으로 연 2회 조정하겠다고 말했다. 신현송 한국은행 총재는 물가상승률이 2% 목표로 돌아간다는 확신이 설 때까지 긴축적 통화정책 기조를 유지하겠다고 밝혔으며, 시장 참가자들은 다음 날 발표될 FOMC 결정도 주시했다.",
+        "sentences": [
+          "Korea Treasury bond yields fell on December 9, with the 3-year yield down 4.2 basis points to 3.640%, the 10-year down 6.7 basis points to 3.776%, and the 30-year down 7.9 basis points to 3.891%.",
+          "The larger declines at longer maturities flattened the yield curve, while trading volumes contracted ahead of year-end and volatility increased.",
+          "Weak domestic equities sustained risk aversion through the session; the KOSPI fell 1.27%.",
+          "Asian trading partly reversed overnight increases in US Treasury yields: US 2-year and 10-year yields had risen 4.00 and 3.10 basis points, then fell about 2.1 and 2.7 basis points in Asia.",
+          "The market also absorbed next year’s KTB issuance mix, which MOFE’s Hwang Sun-kwan said would allocate 35% each to short- and medium-term bonds and a midpoint of 30% to long-term bonds, reducing the long-term share by 5 percentage points and increasing the medium-term share by 5 points from this year.",
+          "Hwang said issuance guidance, previously adjusted once at year-end, would be revised twice a year.",
+          "BOK Governor Shin Hyun-song said he would maintain a restrictive monetary policy stance until there was confidence inflation was returning to the 2% target; traders also watched for the FOMC decision due the following day."
+        ],
+        "sentences_ko": [
+          "12월 9일 국고채 금리는 하락해 3년물은 4.2bp 내린 3.640%, 10년물은 6.7bp 하락한 3.776%, 30년물은 7.9bp 내린 3.891%를 기록했다.",
+          "장기물 금리가 더 크게 하락하면서 수익률곡선은 평탄해졌고, 연말을 앞두고 거래량이 줄어든 가운데 변동성은 커졌다.",
+          "국내 증시 약세가 장중 위험 회피 심리를 이어가게 했으며 코스피는 1.27% 하락했다.",
+          "아시아 거래에서는 간밤 상승한 미국 국채 금리가 일부 되돌려졌다. 미국 2년물과 10년물 금리는 간밤 각각 4.00bp와 3.10bp 상승한 뒤 아시아 시간대에 약 2.1bp와 2.7bp 하락했다.",
+          "시장에서는 내년 국고채 발행 비중도 소화했다. 재정경제부 황순관 국고실장은 단기와 중기물을 각각 35%, 장기물은 중간값 기준 30% 발행한다고 밝혔으며, 이는 올해보다 장기물 비중을 5%포인트 낮추고 중기물 비중을 5%포인트 높이는 것이다.",
+          "황 실장은 기존에 연말 한 차례 조정하던 발행 가이던스를 앞으로 연 2회 조정하겠다고 말했다.",
+          "신현송 한국은행 총재는 물가상승률이 2% 목표로 돌아간다는 확신이 설 때까지 긴축적 통화정책 기조를 유지하겠다고 밝혔으며, 시장 참가자들은 다음 날 발표될 FOMC 결정도 주시했다."
+        ]
+      },
+      {
+        "id": "20261209082801243",
+        "published_at": "2026-12-09T08:28:00+09:00",
+        "source": "Infomax",
+        "title": "Seoul Bond Market Expects Curve Steepening Following Ministry of Finance and Economy Guidance",
+        "title_ko": "서울채권시장, 재정경제부 가이던스에 당분간 커브 스팁 전망",
+        "summary": "Seoul bond market participants expect the Korea Treasury bonds 3-year and 10-year yield curve to steepen for the time being based on next year's issuance proportions. Hwang Soon-gwan, head of the Treasury Bureau at the Ministry of Finance and Economy (MOFE), presented the 2027 issuance guidance by maturity at the 13th KTB International Conference on December 8. The median share for the long-term sector, including 20-year, 30-year, and 50-year Korea Treasury bonds, was set at 30 percent, down 5 percentage points from this year. The median share for the medium-term sector, covering 5-year and 10-year Korea Treasury bonds, increased by 5 percentage points from this year to 35 percent. The median share for the short-term sector, including 2-year and 3-year Korea Treasury bonds, remained unchanged from this year at 35 percent. Bond dealers noted that the expansion in the medium-term sector rather than the short-term sector was unexpected, as market consensus had anticipated a shift toward short-term issuance. The Ministry of Finance and Economy also announced that it will regularize semiannual issuance guidance starting next year to readjust annual issuance proportions at the end of June.",
+        "summary_ko": "서울채권시장 참여자들은 내년도 국고채 발행 비중에 바탕을 두고 당분간 국고채 3년물과 10년물 수익률곡선이 스티프닝 흐름을 보일 것으로 전망했다. 황순관 재정경제부 국고실장은 8일 열린 제13회 KTB 국제 컨퍼런스에서 내년도 연물별 발행 가이던스를 제시했다. 20년물, 30년물, 50년물이 포함된 장기 구간의 중간값은 30%로 올해보다 5%포인트 축소됐다. 5년물과 10년물 등의 중기 구간 중간값은 올해보다 5%포인트 확대된 35%로 제시됐다. 2년물과 3년물 등의 단기 구간 중간값은 올해와 동일하게 35%로 유지됐다. 채권 딜러들은 당초 단기 구간 비중이 늘어날 것으로 예상했던 것과 달리 중기 구간 비중이 확대된 점이 의외라고 평가했다. 재정경제부는 내년부터 반기별 발행 가이던스를 정례화해 6월 말에 연간 발행 비중을 재조정하겠다고 밝혔다.",
+        "sentences": [
+          "Seoul bond market participants expect the Korea Treasury bonds 3-year and 10-year yield curve to steepen for the time being based on next year's issuance proportions.",
+          "Hwang Soon-gwan, head of the Treasury Bureau at the Ministry of Finance and Economy (MOFE), presented the 2027 issuance guidance by maturity at the 13th KTB International Conference on December 8.",
+          "The median share for the long-term sector, including 20-year, 30-year, and 50-year Korea Treasury bonds, was set at 30 percent, down 5 percentage points from this year.",
+          "The median share for the medium-term sector, covering 5-year and 10-year Korea Treasury bonds, increased by 5 percentage points from this year to 35 percent.",
+          "The median share for the short-term sector, including 2-year and 3-year Korea Treasury bonds, remained unchanged from this year at 35 percent.",
+          "Bond dealers noted that the expansion in the medium-term sector rather than the short-term sector was unexpected, as market consensus had anticipated a shift toward short-term issuance.",
+          "The Ministry of Finance and Economy also announced that it will regularize semiannual issuance guidance starting next year to readjust annual issuance proportions at the end of June."
+        ],
+        "sentences_ko": [
+          "서울채권시장 참여자들은 내년도 국고채 발행 비중에 바탕을 두고 당분간 국고채 3년물과 10년물 수익률곡선이 스티프닝 흐름을 보일 것으로 전망했다.",
+          "황순관 재정경제부 국고실장은 8일 열린 제13회 KTB 국제 컨퍼런스에서 내년도 연물별 발행 가이던스를 제시했다.",
+          "20년물, 30년물, 50년물이 포함된 장기 구간의 중간값은 30%로 올해보다 5%포인트 축소됐다.",
+          "5년물과 10년물 등의 중기 구간 중간값은 올해보다 5%포인트 확대된 35%로 제시됐다.",
+          "2년물과 3년물 등의 단기 구간 중간값은 올해와 동일하게 35%로 유지됐다.",
+          "채권 딜러들은 당초 단기 구간 비중이 늘어날 것으로 예상했던 것과 달리 중기 구간 비중이 확대된 점이 의외라고 평가했다.",
+          "재정경제부는 내년부터 반기별 발행 가이던스를 정례화해 6월 말에 연간 발행 비중을 재조정하겠다고 밝혔다."
+        ]
+      },
+      {
+        "id": "20261209120100939",
+        "published_at": "2026-12-09T12:01:00+09:00",
+        "source": "Infomax",
+        "title": "Bank of Korea Clears 1.5 Trillion Won Out of 1.6 Trillion Won Bids in Outright Bond Purchase",
+        "title_ko": "한국은행, 국고채 단순매입서 1.6조원 응찰 중 1.5조원 전액 낙찰",
+        "summary": "The Bank of Korea conducted a competitive auction for the outright purchase of Korea Treasury bonds on Wednesday, December 9, 2026. The central bank planned to buy 1.5 trillion won, while total bids reached 1.6 trillion won and the accepted amount totaled 1.5 trillion won. For the 10-year Korea Treasury bond 24-13, bids stood at 160 billion won with 150 billion won accepted at yields ranging from 3.800% to 3.815%. For the 10-year Korea Treasury bond 25-5, bids totaled 470 billion won and 420 billion won was accepted at yields between 3.800% and 3.825%. For the 20-year Korea Treasury bond 15-6, the Bank of Korea received 400 billion won in bids and accepted 380 billion won at 3.850% to 3.875%. Bids for the 20-year Korea Treasury bond 16-6 reached 310 billion won, with 290 billion won accepted at yields from 3.840% to 3.870%. The 20-year Korea Treasury bond 17-5 drew 260 billion won in bids, which were fully accepted at yields between 3.850% and 3.885% with no partial allocations reported. Securities settlement and cash payment for the auction are scheduled for Friday, December 11, 2026.",
+        "summary_ko": "한국은행은 2026년 12월 9일 수요일 국고채권 단순매입 경쟁입찰을 실시했다. 중앙은행의 매입 예정금액은 1조 5,000억 원이었으며, 응찰액은 1조 6,000억 원, 낙찰액은 1조 5,000억 원을 기록했다. 10년물 국고채 24-13 종목은 1,600억 원 응찰에 1,500억 원이 3.800%~3.815% 금리로 낙찰되었다. 10년물 국고채 25-5 종목은 4,700억 원 응찰에 4,200억 원이 3.800%~3.825% 금리로 낙찰되었다. 20년물 국고채 15-6 종목은 4,000억 원 응찰에 3,800억 원이 3.850%~3.875% 금리로 낙찰되었다. 20년물 국고채 16-6 종목은 3,100억 원 응찰에 2,900억 원이 3.840%~3.870% 금리로 낙찰되었다. 20년물 국고채 17-5 종목은 2,600억 원 응찰 전액이 3.850%~3.885% 금리로 낙찰되었으며 부분낙찰은 없었다. 해당 입찰의 증권 인수 및 대금 결제일은 2026년 12월 11일 금요일이다.",
+        "sentences": [
+          "The Bank of Korea conducted a competitive auction for the outright purchase of Korea Treasury bonds on Wednesday, December 9, 2026.",
+          "The central bank planned to buy 1.5 trillion won, while total bids reached 1.6 trillion won and the accepted amount totaled 1.5 trillion won.",
+          "For the 10-year Korea Treasury bond 24-13, bids stood at 160 billion won with 150 billion won accepted at yields ranging from 3.800% to 3.815%.",
+          "For the 10-year Korea Treasury bond 25-5, bids totaled 470 billion won and 420 billion won was accepted at yields between 3.800% and 3.825%.",
+          "For the 20-year Korea Treasury bond 15-6, the Bank of Korea received 400 billion won in bids and accepted 380 billion won at 3.850% to 3.875%.",
+          "Bids for the 20-year Korea Treasury bond 16-6 reached 310 billion won, with 290 billion won accepted at yields from 3.840% to 3.870%.",
+          "The 20-year Korea Treasury bond 17-5 drew 260 billion won in bids, which were fully accepted at yields between 3.850% and 3.885% with no partial allocations reported.",
+          "Securities settlement and cash payment for the auction are scheduled for Friday, December 11, 2026."
+        ],
+        "sentences_ko": [
+          "한국은행은 2026년 12월 9일 수요일 국고채권 단순매입 경쟁입찰을 실시했다.",
+          "중앙은행의 매입 예정금액은 1조 5,000억 원이었으며, 응찰액은 1조 6,000억 원, 낙찰액은 1조 5,000억 원을 기록했다.",
+          "10년물 국고채 24-13 종목은 1,600억 원 응찰에 1,500억 원이 3.800%~3.815% 금리로 낙찰되었다.",
+          "10년물 국고채 25-5 종목은 4,700억 원 응찰에 4,200억 원이 3.800%~3.825% 금리로 낙찰되었다.",
+          "20년물 국고채 15-6 종목은 4,000억 원 응찰에 3,800억 원이 3.850%~3.875% 금리로 낙찰되었다.",
+          "20년물 국고채 16-6 종목은 3,100억 원 응찰에 2,900억 원이 3.840%~3.870% 금리로 낙찰되었다.",
+          "20년물 국고채 17-5 종목은 2,600억 원 응찰 전액이 3.850%~3.885% 금리로 낙찰되었으며 부분낙찰은 없었다.",
+          "해당 입찰의 증권 인수 및 대금 결제일은 2026년 12월 11일 금요일이다."
+        ]
+      },
+      {
+        "id": "20261209104203101",
+        "published_at": "2026-12-09T10:42:02+09:00",
+        "source": "Infomax",
+        "title": "2-Year Monetary Stabilization Bond Auction Awarded at 3.760% Cut-Off Yield",
+        "title_ko": "2년물 통안채 입찰, 3.760%에 2조 원 낙찰",
+        "summary": "An auction was conducted on December 9, 2026, for 2-year Monetary Stabilization Bonds with item code 03860-2810-0206 and a target issuance amount of 2.00 trillion won. A total of 20 participating institutions submitted bids amounting to 2.32 trillion won against the planned offering. Bidding interest yielded a rate spectrum ranging between a minimum of 3.250% and a maximum of 3.780%. The full target amount of 2.00 trillion won was allocated to 20 winning institutions. The successful allotment rate for the auction was established at 3.760%, while the partial allocation ratio ranged between 0% and 20%.",
+        "summary_ko": "2026년 12월 9일 발행예정액 2조 원 규모의 2년물 통안채(종목코드 03860-2810-0206) 입찰이 실시되었다. 이번 입찰에는 20개 기관이 참여하여 총 2조 3,200억 원의 응찰액을 기록했다. 입찰 참여 기관들이 제출한 응찰 금리 범위는 최저 3.250%에서 최고 3.780% 사이였다. 최종적으로 예정된 2조 원 전액이 20개 낙찰 기관에 분배되었다. 입찰 결과 낙찰 수익률은 3.760%로 결정되었으며, 부분 낙찰률은 0%에서 20%를 기록했다.",
+        "sentences": [
+          "An auction was conducted on December 9, 2026, for 2-year Monetary Stabilization Bonds with item code 03860-2810-0206 and a target issuance amount of 2.00 trillion won.",
+          "A total of 20 participating institutions submitted bids amounting to 2.32 trillion won against the planned offering.",
+          "Bidding interest yielded a rate spectrum ranging between a minimum of 3.250% and a maximum of 3.780%.",
+          "The full target amount of 2.00 trillion won was allocated to 20 winning institutions.",
+          "The successful allotment rate for the auction was established at 3.760%, while the partial allocation ratio ranged between 0% and 20%."
+        ],
+        "sentences_ko": [
+          "2026년 12월 9일 발행예정액 2조 원 규모의 2년물 통안채(종목코드 03860-2810-0206) 입찰이 실시되었다.",
+          "이번 입찰에는 20개 기관이 참여하여 총 2조 3,200억 원의 응찰액을 기록했다.",
+          "입찰 참여 기관들이 제출한 응찰 금리 범위는 최저 3.250%에서 최고 3.780% 사이였다.",
+          "최종적으로 예정된 2조 원 전액이 20개 낙찰 기관에 분배되었다.",
+          "입찰 결과 낙찰 수익률은 3.760%로 결정되었으며, 부분 낙찰률은 0%에서 20%를 기록했다."
+        ]
+      },
+      {
+        "id": "20261209094629137",
+        "published_at": "2026-12-09T09:46:28+09:00",
+        "source": "Infomax",
+        "title": "South Korean Bank Bond Market Conditions Remain Favorable Amid Falling Yields and Declining Issuance Limits",
+        "title_ko": "금리 하락과 발행 한도 소진 속 양호한 흐름 이어가는 은행채 수급",
+        "summary": "South Korean financial authorities previously expressed concerns in October regarding concentrated year-end bank bond issuances, but market conditions for bank bonds have remained favorable. The mark-to-market yield for two-year AAA-rated bank bonds declined from 4.273% on October 1 to 3.933% on November 25. Kookmin Bank registered a 6 trillion won bank bond issuance plan for the fourth quarter with the Financial Supervisory Service and issued approximately 3.1 trillion won in October, 2.5 trillion won in November, and 210 billion won on December 8, leaving a remaining limit of 100 billion won. Woori Bank has issued approximately 11.8 trillion won out of its 12 trillion won annual plan for this year, leaving a remaining limit of 150 billion won with no new bank bond issuances in December. While Shinhan Bank and Hana Bank continue to issue bank bonds smoothly, liquidity conditions for banks are expected to ease further from mid-December due to loan repayments and retirement pension fund inflows. Immediate cash procurement demands related to the stock market stabilization fund remain limited, as commitments only require a 10% outflow reflection under liquidity coverage ratio rules unless actual capital calls are executed.",
+        "summary_ko": "금융당국이 지난 10월 연말 은행채 발행 쏠림에 따른 차환 리스크를 우려했던 것과 달리 은행채 시장의 수급 환경은 양호하게 유지되고 있다. AAA 등급 2년물 은행채 민평 금리는 10월 1일 4.273%에서 11월 25일 3.933%로 하락했다. 4분기 중 6조 원의 은행채 발행 계획을 금융감독원에 신고한 국민은행은 10월 약 3조1천억 원, 11월 약 2조5천억 원, 12월 8일 2천100억 원을 발행해 남은 한도가 1천억 원에 불과하다. 우리은행은 올해 12조 원의 발행 계획 중 약 11조8천억 원을 이미 발행하여 1,500억 원의 한도만 남겨두고 있으며 이달 들어 추가 발행은 하지 않았다. 신한은행과 하나은행이 이달에도 은행채를 원활히 발행하는 가운데 대출 상환과 퇴직연금 유입 등의 영향으로 이달 중순 이후 은행 유동성 여건이 개선될 것으로 예상된다. 증권시장안정펀드 출자 약정액은 유동성커버리지비율(LCR)상 10%만 유출로 반영되어 실제 캐피탈콜이 발생하지 않는 한 당장 현금을 조달할 니즈는 크지 않은 상황이다.",
+        "sentences": [
+          "South Korean financial authorities previously expressed concerns in October regarding concentrated year-end bank bond issuances, but market conditions for bank bonds have remained favorable.",
+          "The mark-to-market yield for two-year AAA-rated bank bonds declined from 4.273% on October 1 to 3.933% on November 25.",
+          "Kookmin Bank registered a 6 trillion won bank bond issuance plan for the fourth quarter with the Financial Supervisory Service and issued approximately 3.1 trillion won in October, 2.5 trillion won in November, and 210 billion won on December 8, leaving a remaining limit of 100 billion won.",
+          "Woori Bank has issued approximately 11.8 trillion won out of its 12 trillion won annual plan for this year, leaving a remaining limit of 150 billion won with no new bank bond issuances in December.",
+          "While Shinhan Bank and Hana Bank continue to issue bank bonds smoothly, liquidity conditions for banks are expected to ease further from mid-December due to loan repayments and retirement pension fund inflows.",
+          "Immediate cash procurement demands related to the stock market stabilization fund remain limited, as commitments only require a 10% outflow reflection under liquidity coverage ratio rules unless actual capital calls are executed."
+        ],
+        "sentences_ko": [
+          "금융당국이 지난 10월 연말 은행채 발행 쏠림에 따른 차환 리스크를 우려했던 것과 달리 은행채 시장의 수급 환경은 양호하게 유지되고 있다.",
+          "AAA 등급 2년물 은행채 민평 금리는 10월 1일 4.273%에서 11월 25일 3.933%로 하락했다.",
+          "4분기 중 6조 원의 은행채 발행 계획을 금융감독원에 신고한 국민은행은 10월 약 3조1천억 원, 11월 약 2조5천억 원, 12월 8일 2천100억 원을 발행해 남은 한도가 1천억 원에 불과하다.",
+          "우리은행은 올해 12조 원의 발행 계획 중 약 11조8천억 원을 이미 발행하여 1,500억 원의 한도만 남겨두고 있으며 이달 들어 추가 발행은 하지 않았다.",
+          "신한은행과 하나은행이 이달에도 은행채를 원활히 발행하는 가운데 대출 상환과 퇴직연금 유입 등의 영향으로 이달 중순 이후 은행 유동성 여건이 개선될 것으로 예상된다.",
+          "증권시장안정펀드 출자 약정액은 유동성커버리지비율(LCR)상 10%만 유출로 반영되어 실제 캐피탈콜이 발생하지 않는 한 당장 현금을 조달할 니즈는 크지 않은 상황이다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-09",
     "source": "KOFIA",
