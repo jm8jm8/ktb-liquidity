@@ -2256,6 +2256,126 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-11T04:38:26.535644+09:00",
+    "window_start": "2026-12-10T04:30:00+09:00",
+    "window_end": "2026-12-11T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261210165839668",
+        "published_at": "2026-12-10T16:58:38+09:00",
+        "source": "Infomax",
+        "title": "Short-Term Interest Rate Swaps Surge in Seoul as Foreign Receive Flows Dry Up",
+        "title_ko": "외국인 리시브 물량 감소 속 서울 채권시장 IRS 금리 단기물 중심으로 급등",
+        "summary": "Interest rate swap (IRS) rates rose sharply across all tenors in the Seoul bond market on December 10, with medium-term tenors seeing the most pronounced increases. At 4:29 p.m., the 1-year IRS rate rose 2.25 bps from the previous session to 3.6400%, while the 2-year rate jumped 5.50 bps. The 3-year and 5-year IRS rates both climbed 5.00 bps, with the 5-year closing at 3.6150%. The 10-year IRS rate increased by 3.75 bps to 3.6275%, indicating stronger upward pressure on shorter-term tenors compared to long-term debt. A securities firm bond dealer stated that hedge-related pay demand outpaced foreign receive flows, which had previously absorbed the pressure, thinning out offer quotes and driving swap rates up faster than cash bonds. Cross-currency swap (CRS) rates based on SOFR mostly rose except for the 1-year tenor, which fell 0.50 bp to 3.3850%. The 5-year and 10-year CRS rates both increased by 3.00 bps, finishing at 3.1500% and 2.8450%, respectively. Swap basis reversal gaps widened across all tenors, with the 1-year and 5-year gaps expanding by 2.75 bps to -25.50 bps and by 2.00 bps to -46.50 bps, respectively.",
+        "summary_ko": "10일 서울 채권시장에서 이자율스왑(IRS) 금리가 전 구간에서 일제히 상승한 가운데 중단기 구간을 중심으로 오름폭이 두드러졌다. 오후 4시 29분 기준 1년 IRS 금리는 전 거래일 대비 2.25bp 오른 3.6400%, 2년물은 5.50bp 상승했다. 3년물과 5년물 IRS 금리는 각각 5.00bp씩 올랐으며, 5년물은 3.6150%를 기록했다. 10년 IRS 금리는 전일 대비 3.75bp 상승한 3.6275%를 나타내며 장기물보다 단기물의 상승 압력이 더 강했다. 증권사 채권딜러는 헤지성 페이 수요를 받아주던 외국인 리시브 물량이 줄어 오퍼 호가가 얇아졌고 스와프 금리가 현물 대비 상승폭을 키웠다고 전했다. 통화스왑(CRS, SOFR) 금리는 1년 구간을 제외한 나머지 테너에서 모두 상승했다. 1년 CRS 금리는 0.50bp 내린 3.3850%, 5년과 10년은 각각 3.00bp 오른 3.1500%와 2.8450%를 기록했다. 스와프 베이시스 역전 폭은 전 구간에서 확대되어 1년 역전 폭은 2.75bp 확대된 -25.50bp, 5년 역전 폭은 2.00bp 확대된 -46.50bp를 나타냈다.",
+        "sentences": [
+          "Interest rate swap (IRS) rates rose sharply across all tenors in the Seoul bond market on December 10, with medium-term tenors seeing the most pronounced increases.",
+          "At 4:29 p.m., the 1-year IRS rate rose 2.25 bps from the previous session to 3.6400%, while the 2-year rate jumped 5.50 bps.",
+          "The 3-year and 5-year IRS rates both climbed 5.00 bps, with the 5-year closing at 3.6150%.",
+          "The 10-year IRS rate increased by 3.75 bps to 3.6275%, indicating stronger upward pressure on shorter-term tenors compared to long-term debt.",
+          "A securities firm bond dealer stated that hedge-related pay demand outpaced foreign receive flows, which had previously absorbed the pressure, thinning out offer quotes and driving swap rates up faster than cash bonds.",
+          "Cross-currency swap (CRS) rates based on SOFR mostly rose except for the 1-year tenor, which fell 0.50 bp to 3.3850%.",
+          "The 5-year and 10-year CRS rates both increased by 3.00 bps, finishing at 3.1500% and 2.8450%, respectively.",
+          "Swap basis reversal gaps widened across all tenors, with the 1-year and 5-year gaps expanding by 2.75 bps to -25.50 bps and by 2.00 bps to -46.50 bps, respectively."
+        ],
+        "sentences_ko": [
+          "10일 서울 채권시장에서 이자율스왑(IRS) 금리가 전 구간에서 일제히 상승한 가운데 중단기 구간을 중심으로 오름폭이 두드러졌다.",
+          "오후 4시 29분 기준 1년 IRS 금리는 전 거래일 대비 2.25bp 오른 3.6400%, 2년물은 5.50bp 상승했다.",
+          "3년물과 5년물 IRS 금리는 각각 5.00bp씩 올랐으며, 5년물은 3.6150%를 기록했다.",
+          "10년 IRS 금리는 전일 대비 3.75bp 상승한 3.6275%를 나타내며 장기물보다 단기물의 상승 압력이 더 강했다.",
+          "증권사 채권딜러는 헤지성 페이 수요를 받아주던 외국인 리시브 물량이 줄어 오퍼 호가가 얇아졌고 스와프 금리가 현물 대비 상승폭을 키웠다고 전했다.",
+          "통화스왑(CRS, SOFR) 금리는 1년 구간을 제외한 나머지 테너에서 모두 상승했다.",
+          "1년 CRS 금리는 0.50bp 내린 3.3850%, 5년과 10년은 각각 3.00bp 오른 3.1500%와 2.8450%를 기록했다.",
+          "스와프 베이시스 역전 폭은 전 구간에서 확대되어 1년 역전 폭은 2.75bp 확대된 -25.50bp, 5년 역전 폭은 2.00bp 확대된 -46.50bp를 나타냈다."
+        ]
+      },
+      {
+        "id": "20261210085753057",
+        "published_at": "2026-12-10T08:57:52+09:00",
+        "source": "Infomax",
+        "title": "Korea Exchange to Base KOFR Futures Pricing on OIS Rates from January",
+        "title_ko": "거래소, 내년 1월부터 KOFR 선물 이론가를 OIS 금리 기반으로 산출",
+        "summary": "The Korea Exchange plans to replace the theoretical pricing formula for three-month KOFR futures with one based on KOFR overnight index swap rates from January 4, after soliciting market participants’ views through December 16. The revised formula will combine realized daily KOFR values with an OIS curve reflecting market expectations for future KOFR, removing forward CD rates, three-month Treasury strip rates and the spread between them. The exchange said the change aligns futures pricing with the floating-rate calculation for cleared over-the-counter KOFR OIS trades; it also said theoretical prices under the old and new formulas can differ significantly. Because KOFR futures often do not trade on a given day, their theoretical prices are used as settlement prices for investor valuations and profit-and-loss calculations on those days. The exchange also plans to revise the intraday theoretical settlement-price rule used to calculate additional margin, applying that day’s KOFR and OIS discount factors at the calculation time. The exchange is separately adjusting currency-derivatives reference prices for planned 24-hour foreign-exchange trading: dollar futures, dollar flex futures and currency options will use the volume-weighted average dollar spot rate from 3:35 p.m. to 3:45 p.m. The reference time for FX swap points, cross-currency swap rates and US SOFR OIS rates used in certain currency futures, options and theoretical prices will move from 3:30 p.m. to 3:45 p.m. The exchange said KOFR-based bond and OIS demand, and related futures hedging demand, remain limited; an exchange official described low initial liquidity as a chicken-and-egg problem and said the exchange is reviewing further activation measures in consultation with financial authorities.",
+        "summary_ko": "한국거래소는 시장 참가자 의견을 12월 16일까지 수렴한 뒤 내년 1월 4일부터 3개월 KOFR 선물 이론가격 산식을 KOFR 익일물지표금리스와프(OIS) 금리 기반으로 바꿀 예정이다. 새 산식은 확정된 일별 KOFR와 향후 KOFR에 대한 시장 전망을 반영하는 OIS 금리커브를 결합하며, 선도 CD금리와 3개월 국채 스트립 금리 및 두 금리 간 스프레드를 제외한다. 거래소는 이번 변경으로 선물 가격 산출이 장외 청산 KOFR OIS 거래의 변동금리 계산과 같아진다고 설명했으며, 기존 산식과 새 산식의 이론가격 차이가 유의미할 수 있다고 밝혔다. KOFR 선물은 거래가 없는 날이 더 많아, 그런 날에는 이론가격이 투자자 평가와 손익 계산을 위한 정산가격으로 사용된다. 거래소는 추가증거금 계산에 쓰이는 장중 이론정산가격 규정도 고쳐, 계산 시점의 당일 KOFR와 OIS 할인계수를 적용할 계획이다. 거래소는 계획된 24시간 외환거래 체계에 맞춰 통화파생상품 기준가격도 조정한다. 달러선물, 달러플렉스선물과 통화옵션에는 오후 3시 35분부터 3시 45분까지의 달러 현물환율 거래량가중평균가격을 적용할 예정이다. 일부 통화선물·옵션 기준가와 이론가격 계산에 쓰이는 외환스왑포인트, 이종통화스왑금리 및 미국 SOFR OIS 금리의 기준 시점은 오후 3시 30분에서 3시 45분으로 늦춰진다. 거래소는 KOFR 기반 채권과 OIS 수요 및 관련 선물 헤지 수요가 여전히 제한적이라고 밝혔다. 거래소 관계자는 초기 유동성이 낮아 시장 참여가 어려운 닭과 달걀의 문제라고 설명하고, 금융당국과 협의해 추가 활성화 방안을 검토 중이라고 덧붙였다.",
+        "sentences": [
+          "The Korea Exchange plans to replace the theoretical pricing formula for three-month KOFR futures with one based on KOFR overnight index swap rates from January 4, after soliciting market participants’ views through December 16.",
+          "The revised formula will combine realized daily KOFR values with an OIS curve reflecting market expectations for future KOFR, removing forward CD rates, three-month Treasury strip rates and the spread between them.",
+          "The exchange said the change aligns futures pricing with the floating-rate calculation for cleared over-the-counter KOFR OIS trades; it also said theoretical prices under the old and new formulas can differ significantly.",
+          "Because KOFR futures often do not trade on a given day, their theoretical prices are used as settlement prices for investor valuations and profit-and-loss calculations on those days.",
+          "The exchange also plans to revise the intraday theoretical settlement-price rule used to calculate additional margin, applying that day’s KOFR and OIS discount factors at the calculation time.",
+          "The exchange is separately adjusting currency-derivatives reference prices for planned 24-hour foreign-exchange trading: dollar futures, dollar flex futures and currency options will use the volume-weighted average dollar spot rate from 3:35 p.m. to 3:45 p.m.",
+          "The reference time for FX swap points, cross-currency swap rates and US SOFR OIS rates used in certain currency futures, options and theoretical prices will move from 3:30 p.m. to 3:45 p.m.",
+          "The exchange said KOFR-based bond and OIS demand, and related futures hedging demand, remain limited; an exchange official described low initial liquidity as a chicken-and-egg problem and said the exchange is reviewing further activation measures in consultation with financial authorities."
+        ],
+        "sentences_ko": [
+          "한국거래소는 시장 참가자 의견을 12월 16일까지 수렴한 뒤 내년 1월 4일부터 3개월 KOFR 선물 이론가격 산식을 KOFR 익일물지표금리스와프(OIS) 금리 기반으로 바꿀 예정이다.",
+          "새 산식은 확정된 일별 KOFR와 향후 KOFR에 대한 시장 전망을 반영하는 OIS 금리커브를 결합하며, 선도 CD금리와 3개월 국채 스트립 금리 및 두 금리 간 스프레드를 제외한다.",
+          "거래소는 이번 변경으로 선물 가격 산출이 장외 청산 KOFR OIS 거래의 변동금리 계산과 같아진다고 설명했으며, 기존 산식과 새 산식의 이론가격 차이가 유의미할 수 있다고 밝혔다.",
+          "KOFR 선물은 거래가 없는 날이 더 많아, 그런 날에는 이론가격이 투자자 평가와 손익 계산을 위한 정산가격으로 사용된다.",
+          "거래소는 추가증거금 계산에 쓰이는 장중 이론정산가격 규정도 고쳐, 계산 시점의 당일 KOFR와 OIS 할인계수를 적용할 계획이다.",
+          "거래소는 계획된 24시간 외환거래 체계에 맞춰 통화파생상품 기준가격도 조정한다. 달러선물, 달러플렉스선물과 통화옵션에는 오후 3시 35분부터 3시 45분까지의 달러 현물환율 거래량가중평균가격을 적용할 예정이다.",
+          "일부 통화선물·옵션 기준가와 이론가격 계산에 쓰이는 외환스왑포인트, 이종통화스왑금리 및 미국 SOFR OIS 금리의 기준 시점은 오후 3시 30분에서 3시 45분으로 늦춰진다.",
+          "거래소는 KOFR 기반 채권과 OIS 수요 및 관련 선물 헤지 수요가 여전히 제한적이라고 밝혔다. 거래소 관계자는 초기 유동성이 낮아 시장 참여가 어려운 닭과 달걀의 문제라고 설명하고, 금융당국과 협의해 추가 활성화 방안을 검토 중이라고 덧붙였다."
+        ]
+      },
+      {
+        "id": "20261210152017666",
+        "published_at": "2026-12-10T15:20:16+09:00",
+        "source": "Infomax",
+        "title": "AMRO raises Korea's 2026 growth forecast to 4.0% and deems recent monetary tightening appropriate",
+        "title_ko": "AMRO, 내년 한국 성장률 전망치 4.0%로 상향하고 통화 긴축을 적절하다고 평가",
+        "summary": "The ASEAN+3 Macroeconomic Research Office raised its economic growth forecasts for South Korea to 3.9% for this year and 4.0% for next year during its annual consultation results release. AMRO head Kian Heng Soon stated that the recent domestic stock market correction could be a healthy adjustment as excessively high valuations unwind, noting that downside risks have decreased compared to six months ago. The organization evaluated that the Bank of Korea's recent monetary tightening was appropriate given inflation rates exceeding target levels and rebounding household debt. AMRO estimated that South Korea's managed fiscal deficit ratio to gross domestic product will narrow to 1.3% this year, supported by increased fiscal revenues from the semiconductor boom. The delegation recommended that new fiscal measures be implemented selectively and temporarily while phasing out energy-related support as inflationary pressures moderate. For the newly established Future Response Fund, AMRO emphasized the need for clear investment and stabilization mandates, transparent project selection rules, and strict parliamentary oversight.",
+        "summary_ko": "아세안+3 거시경제조사기구(AMRO)는 연례협의 결과 발표에서 올해와 내년 한국의 경제성장률 전망치를 각각 3.9%와 4.0%로 상향 조정했다. 키안 헹 페 AMRO 단장은 최근 국내 증시의 조정이 과도하게 높아진 밸류에이션이 해소되는 건강한 조정일 수 있으며 6개월 전보다 하방 리스크가 줄어들었다고 밝혔다. AMRO는 목표치를 웃도는 물가상승률과 반등하는 가계부채를 고려할 때 최근 한국은행의 통화 긴축은 적절했다고 평가했다. AMRO는 반도체 업황 호조에 따른 재정수입 증가에 힘입어 올해 국내총생산(GDP) 대비 관리재정수지 적자 비율이 1.3%까지 축소될 것으로 추정했다. 대표단은 물가 상승 압력이 완화됨에 따라 에너지 관련 지원을 단계적으로 종료하고 신규 재정 조치는 선별적이고 한시적으로 시행해야 한다고 권고했다. 신설되는 미래대응기금과 관련해서는 명확한 투자 및 안정화 책무, 투명한 사업 선정 규칙, 엄격한 국회 감독의 필요성을 강조했다.",
+        "sentences": [
+          "The ASEAN+3 Macroeconomic Research Office raised its economic growth forecasts for South Korea to 3.9% for this year and 4.0% for next year during its annual consultation results release.",
+          "AMRO head Kian Heng Soon stated that the recent domestic stock market correction could be a healthy adjustment as excessively high valuations unwind, noting that downside risks have decreased compared to six months ago.",
+          "The organization evaluated that the Bank of Korea's recent monetary tightening was appropriate given inflation rates exceeding target levels and rebounding household debt.",
+          "AMRO estimated that South Korea's managed fiscal deficit ratio to gross domestic product will narrow to 1.3% this year, supported by increased fiscal revenues from the semiconductor boom.",
+          "The delegation recommended that new fiscal measures be implemented selectively and temporarily while phasing out energy-related support as inflationary pressures moderate.",
+          "For the newly established Future Response Fund, AMRO emphasized the need for clear investment and stabilization mandates, transparent project selection rules, and strict parliamentary oversight."
+        ],
+        "sentences_ko": [
+          "아세안+3 거시경제조사기구(AMRO)는 연례협의 결과 발표에서 올해와 내년 한국의 경제성장률 전망치를 각각 3.9%와 4.0%로 상향 조정했다.",
+          "키안 헹 페 AMRO 단장은 최근 국내 증시의 조정이 과도하게 높아진 밸류에이션이 해소되는 건강한 조정일 수 있으며 6개월 전보다 하방 리스크가 줄어들었다고 밝혔다.",
+          "AMRO는 목표치를 웃도는 물가상승률과 반등하는 가계부채를 고려할 때 최근 한국은행의 통화 긴축은 적절했다고 평가했다.",
+          "AMRO는 반도체 업황 호조에 따른 재정수입 증가에 힘입어 올해 국내총생산(GDP) 대비 관리재정수지 적자 비율이 1.3%까지 축소될 것으로 추정했다.",
+          "대표단은 물가 상승 압력이 완화됨에 따라 에너지 관련 지원을 단계적으로 종료하고 신규 재정 조치는 선별적이고 한시적으로 시행해야 한다고 권고했다.",
+          "신설되는 미래대응기금과 관련해서는 명확한 투자 및 안정화 책무, 투명한 사업 선정 규칙, 엄격한 국회 감독의 필요성을 강조했다."
+        ]
+      },
+      {
+        "id": "20261210090207097",
+        "published_at": "2026-12-10T09:02:06+09:00",
+        "source": "Infomax",
+        "title": "BOK's Kwon sees continued Fed tightening after FOMC hike, pledges market vigilance",
+        "title_ko": "권민수 한은 부총재 \"美 통화정책 긴축 이어질 것…시장 영향 면밀 점검\"",
+        "summary": "Bank of Korea Deputy Governor Kwon Min-soo said the Federal Reserve is expected to maintain a tight monetary policy stance for the time being, and pledged close monitoring of its impact on Korean financial markets. Kwon chaired a market situation check meeting at 8 a.m. on December 10 to review overnight Federal Open Market Committee (FOMC) results and their implications for international financial markets and Korea's financial and foreign exchange markets. The FOMC raised its policy rate by 25 basis points to a range of 4.00-4.25%. The Fed raised its growth and inflation forecasts in its economic projections and lifted its policy rate outlook. Of the 18 committee members who submitted the dot plot, nine projected a 50bp increase next year, while eight expected a 75bp increase. Kwon said that after raising rates twice this year, including in September, the Fed signalled about two more hikes next year, so US monetary policy was assessed as staying on a tightening footing aimed at price stability. He noted the Korean economy continues solid growth, but risks persist, including AI and semiconductor-related uncertainty, heightened cybersecurity risks and continued instability in the Middle East. Kwon said the Bank of Korea will examine the effects of the US tightening stance on domestic financial and foreign exchange markets with particular vigilance.",
+        "summary_ko": "권민수 한국은행 부총재는 미국 연방준비제도가 당분간 긴축적인 통화정책 기조를 이어갈 것으로 보이며 국내 금융시장에 미치는 영향을 면밀히 점검하겠다고 밝혔다. 권 부총재는 12월 10일 오전 8시 시장상황 점검회의를 주재해 간밤 연방공개시장위원회(FOMC) 결과에 따른 국제금융시장 상황과 국내 금융·외환시장 영향을 점검했다. 이번 FOMC에서 연준은 정책금리를 25bp 인상해 4.00~4.25%로 결정했다. 연준은 경제전망에서 성장률과 물가 전망치를 높이고 정책금리 전망을 상향 조정했다. 점도표를 제출한 18명 위원 가운데 내년 중 50bp 인상을 점친 위원은 9명, 75bp 인상을 예상한 위원은 8명이었다. 권 부총재는 연준이 지난 9월에 이어 올해 두 차례 금리를 인상한 가운데 내년에도 두 차례 정도의 추가 인상을 시사했다며, 미국 통화정책은 물가 안정을 위한 긴축 기조를 이어갈 것으로 평가했다. 그는 국내 경제가 견조한 성장세를 이어가고 있으나 AI·반도체 관련 불확실성, 사이버 보안 리스크 부각, 중동지역 불안 지속 등 대내외 리스크 요인이 상존한다고 지적했다. 권 부총재는 미국 통화정책 긴축 기조가 국내 금융·외환시장에 미치는 영향을 각별한 경계감을 가지고 면밀히 점검해 나가겠다고 말했다.",
+        "sentences": [
+          "Bank of Korea Deputy Governor Kwon Min-soo said the Federal Reserve is expected to maintain a tight monetary policy stance for the time being, and pledged close monitoring of its impact on Korean financial markets.",
+          "Kwon chaired a market situation check meeting at 8 a.m. on December 10 to review overnight Federal Open Market Committee (FOMC) results and their implications for international financial markets and Korea's financial and foreign exchange markets.",
+          "The FOMC raised its policy rate by 25 basis points to a range of 4.00-4.25%.",
+          "The Fed raised its growth and inflation forecasts in its economic projections and lifted its policy rate outlook.",
+          "Of the 18 committee members who submitted the dot plot, nine projected a 50bp increase next year, while eight expected a 75bp increase.",
+          "Kwon said that after raising rates twice this year, including in September, the Fed signalled about two more hikes next year, so US monetary policy was assessed as staying on a tightening footing aimed at price stability.",
+          "He noted the Korean economy continues solid growth, but risks persist, including AI and semiconductor-related uncertainty, heightened cybersecurity risks and continued instability in the Middle East.",
+          "Kwon said the Bank of Korea will examine the effects of the US tightening stance on domestic financial and foreign exchange markets with particular vigilance."
+        ],
+        "sentences_ko": [
+          "권민수 한국은행 부총재는 미국 연방준비제도가 당분간 긴축적인 통화정책 기조를 이어갈 것으로 보이며 국내 금융시장에 미치는 영향을 면밀히 점검하겠다고 밝혔다.",
+          "권 부총재는 12월 10일 오전 8시 시장상황 점검회의를 주재해 간밤 연방공개시장위원회(FOMC) 결과에 따른 국제금융시장 상황과 국내 금융·외환시장 영향을 점검했다.",
+          "이번 FOMC에서 연준은 정책금리를 25bp 인상해 4.00~4.25%로 결정했다.",
+          "연준은 경제전망에서 성장률과 물가 전망치를 높이고 정책금리 전망을 상향 조정했다.",
+          "점도표를 제출한 18명 위원 가운데 내년 중 50bp 인상을 점친 위원은 9명, 75bp 인상을 예상한 위원은 8명이었다.",
+          "권 부총재는 연준이 지난 9월에 이어 올해 두 차례 금리를 인상한 가운데 내년에도 두 차례 정도의 추가 인상을 시사했다며, 미국 통화정책은 물가 안정을 위한 긴축 기조를 이어갈 것으로 평가했다.",
+          "그는 국내 경제가 견조한 성장세를 이어가고 있으나 AI·반도체 관련 불확실성, 사이버 보안 리스크 부각, 중동지역 불안 지속 등 대내외 리스크 요인이 상존한다고 지적했다.",
+          "권 부총재는 미국 통화정책 긴축 기조가 국내 금융·외환시장에 미치는 영향을 각별한 경계감을 가지고 면밀히 점검해 나가겠다고 말했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-10",
     "source": "KOFIA",
