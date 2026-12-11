@@ -2256,6 +2256,114 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-12T04:33:44.393725+09:00",
+    "window_start": "2026-12-11T04:30:00+09:00",
+    "window_end": "2026-12-12T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261211165417585",
+        "published_at": "2026-12-11T16:54:16+09:00",
+        "source": "Infomax",
+        "title": "KTB Yields Plunge and Curve Flattens as Stock Market Correction Drives Safe-Haven Buying",
+        "title_ko": "주가 조정 속 안전자산 선호에 국고채 금리 급락 및 커브 플래트닝",
+        "summary": "South Korean Treasury bond yields fell sharply across the curve on December 11 as equity market weakness drove safe-haven demand, leading to yield curve flattening. The benchmark 3-year KTB yield dropped 7.3 basis points to finish at 3.555%, reaching its lowest level since late April. The 10-year KTB yield slid 8.8 basis points to 3.642%, while the 30-year KTB yield declined 9.0 basis points to close at 3.801%. In the futures market, 3-year KTB futures rose 21 ticks to 103.90, supported by net purchases of around 7,000 contracts by foreign investors. The 10-year KTB futures contract surged 85 ticks to 110.80, with foreign investors recording net purchases of approximately 1,700 contracts. Speaking at a seminar, BOK Governor Shin Hyun-song stated that South Korea would not necessarily need to raise interest rates at the same pace even if major economies continue rate hikes next year.",
+        "summary_ko": "12월 11일 주식시장 약세로 안전자산 선호 심리가 강해지면서 국고채 금리가 하락하고 수익률곡선이 평탄화되었다. 지표물인 국고채 3년물 금리는 7.3bp 하락한 3.555%로 마감하며 올해 4월 말 이후 최저치를 기록했다. 국고채 10년물 금리는 8.8bp 내린 3.642%를 나타냈고, 30년물 금리는 9.0bp 하락한 3.801%로 마감했다. 국채선물 시장에서 3년 국채선물은 외국인이 약 7천계약 순매수한 데 힘입어 21틱 오른 103.90을 기록했다. 10년 국채선물은 외국인이 약 1천700계약을 순매수한 가운데 85틱 급등한 110.80으로 마쳤다. 신현송 한국은행 총재는 세미나에서 내년 주요국이 금리를 계속 올리더라도 우리나라가 반드시 같은 속도로 금리를 올릴 필요는 없다고 밝혔다.",
+        "sentences": [
+          "South Korean Treasury bond yields fell sharply across the curve on December 11 as equity market weakness drove safe-haven demand, leading to yield curve flattening.",
+          "The benchmark 3-year KTB yield dropped 7.3 basis points to finish at 3.555%, reaching its lowest level since late April.",
+          "The 10-year KTB yield slid 8.8 basis points to 3.642%, while the 30-year KTB yield declined 9.0 basis points to close at 3.801%.",
+          "In the futures market, 3-year KTB futures rose 21 ticks to 103.90, supported by net purchases of around 7,000 contracts by foreign investors.",
+          "The 10-year KTB futures contract surged 85 ticks to 110.80, with foreign investors recording net purchases of approximately 1,700 contracts.",
+          "Speaking at a seminar, BOK Governor Shin Hyun-song stated that South Korea would not necessarily need to raise interest rates at the same pace even if major economies continue rate hikes next year."
+        ],
+        "sentences_ko": [
+          "12월 11일 주식시장 약세로 안전자산 선호 심리가 강해지면서 국고채 금리가 하락하고 수익률곡선이 평탄화되었다.",
+          "지표물인 국고채 3년물 금리는 7.3bp 하락한 3.555%로 마감하며 올해 4월 말 이후 최저치를 기록했다.",
+          "국고채 10년물 금리는 8.8bp 내린 3.642%를 나타냈고, 30년물 금리는 9.0bp 하락한 3.801%로 마감했다.",
+          "국채선물 시장에서 3년 국채선물은 외국인이 약 7천계약 순매수한 데 힘입어 21틱 오른 103.90을 기록했다.",
+          "10년 국채선물은 외국인이 약 1천700계약을 순매수한 가운데 85틱 급등한 110.80으로 마쳤다.",
+          "신현송 한국은행 총재는 세미나에서 내년 주요국이 금리를 계속 올리더라도 우리나라가 반드시 같은 속도로 금리를 올릴 필요는 없다고 밝혔다."
+        ]
+      },
+      {
+        "id": "20261211114441679",
+        "published_at": "2026-12-11T11:44:40+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury 50-Year Auction Yields 3.740% with 233.3% Bid-to-Cover",
+        "title_ko": "국고채 50년물 입찰 3.740% 금리에 낙찰, 응찰률 233.3% 기록",
+        "summary": "The auction for the 50-year Korea Treasury bond took place on December 11, 2026, between 10:40 and 11:00 with a September 10, 2026 issuance date. The offering size for the 50-year security, designated as KTB 04625-7609, was set at 150 billion won. Total bidding participation reached 350 billion won, generating a bid-to-cover ratio of 233.3%. Submitted bids spanned an interest rate range from 2.500% to 3.870%. The auction successfully allocated the full 150 billion won at a winning yield of 3.740%. The partial acceptance rate for the competitive bidding was recorded at 80.0%.",
+        "summary_ko": "50년물 국고채 입찰은 2026년 12월 11일 10시 40분부터 11시까지 발행일 2026년 9월 10일 조건으로 진행되었다. 국고 04625-7609 종목인 50년물 입찰 금액은 1,500억 원으로 설정되었다. 총 응찰 금액은 3,500억 원을 기록하여 233.3%의 응찰률을 나타냈다. 제출된 응찰 금리는 2.500%에서 3.870%의 분포를 보였다. 이번 입찰은 1,500억 원 전량이 낙찰되었으며 낙찰 금리는 3.740%로 결정되었다. 부분 낙찰률은 80.0%로 집계되었다.",
+        "sentences": [
+          "The auction for the 50-year Korea Treasury bond took place on December 11, 2026, between 10:40 and 11:00 with a September 10, 2026 issuance date.",
+          "The offering size for the 50-year security, designated as KTB 04625-7609, was set at 150 billion won.",
+          "Total bidding participation reached 350 billion won, generating a bid-to-cover ratio of 233.3%.",
+          "Submitted bids spanned an interest rate range from 2.500% to 3.870%.",
+          "The auction successfully allocated the full 150 billion won at a winning yield of 3.740%.",
+          "The partial acceptance rate for the competitive bidding was recorded at 80.0%."
+        ],
+        "sentences_ko": [
+          "50년물 국고채 입찰은 2026년 12월 11일 10시 40분부터 11시까지 발행일 2026년 9월 10일 조건으로 진행되었다.",
+          "국고 04625-7609 종목인 50년물 입찰 금액은 1,500억 원으로 설정되었다.",
+          "총 응찰 금액은 3,500억 원을 기록하여 233.3%의 응찰률을 나타냈다.",
+          "제출된 응찰 금리는 2.500%에서 3.870%의 분포를 보였다.",
+          "이번 입찰은 1,500억 원 전량이 낙찰되었으며 낙찰 금리는 3.740%로 결정되었다.",
+          "부분 낙찰률은 80.0%로 집계되었다."
+        ]
+      },
+      {
+        "id": "20261211160728242",
+        "published_at": "2026-12-11T16:07:27+09:00",
+        "source": "Infomax",
+        "title": "BOK Governor Shin Hyun-song Says South Korea Does Not Need to Match Major Economies' Pace of Rate Hikes",
+        "title_ko": "신현송 한은 총재, 주요국 금리 인상 속도 반드시 맞출 필요 없어",
+        "summary": "Bank of Korea Governor Shin Hyun-song stated on December 11 that South Korea does not necessarily need to follow the same pace if major economies continue raising interest rates next year. Speaking at a joint seminar hosted by the Bank of Korea and the Korea Chamber of Commerce and Industry, Shin emphasized that preemptive monetary policy actions this year have successfully secured policy discretion. He shared that an actual hoe is kept in his office to firmly maintain policy determination and readiness for preemptive responses. Shin noted that while Middle East supply shocks and the semiconductor boom have added upward pressure on inflation, monetary policy will continue responding until inflation stably converges to the target level. He projected that private consumption growth could reach the mid-2 percent range next year as semiconductor industry gains gradually spread throughout the national economy. He also stressed that fiscal and monetary governance and clear prioritization are crucial when utilizing abundant financial resources to address K-shaped growth disparities.",
+        "summary_ko": "신현송 한국은행 총재는 11일 내년에 주요국이 금리를 계속 인상하더라도 우리나라가 반드시 같은 속도로 금리를 올릴 필요는 없다고 밝혔다. 신 총재는 한국은행과 대한상공회의소가 공동으로 개최한 세미나에서 올해 선제적인 통화정책 대응을 통해 정책 재량을 확보했다고 강조했다. 그는 정책적 결기를 다지기 위해 집무실에 실제 호미 한 자루를 비치해 두었다고 소개했다. 신 총재는 중동 전쟁에 따른 공급 충격과 반도체 호황이 물가 상승 압력을 가중하고 있으며, 인플레이션이 목표 수준으로 안정될 때까지 통화정책으로 대응하겠다고 밝혔다. 또한 반도체 호황의 파급 효과로 내년 민간소비 증가율이 2%대 중반을 기록할 것으로 전망했다. 아울러 성장의 과실이 골고루 퍼지도록 재원 활용의 우선순위와 지속 가능성 및 거버넌스의 중요성을 강조했다.",
+        "sentences": [
+          "Bank of Korea Governor Shin Hyun-song stated on December 11 that South Korea does not necessarily need to follow the same pace if major economies continue raising interest rates next year.",
+          "Speaking at a joint seminar hosted by the Bank of Korea and the Korea Chamber of Commerce and Industry, Shin emphasized that preemptive monetary policy actions this year have successfully secured policy discretion.",
+          "He shared that an actual hoe is kept in his office to firmly maintain policy determination and readiness for preemptive responses.",
+          "Shin noted that while Middle East supply shocks and the semiconductor boom have added upward pressure on inflation, monetary policy will continue responding until inflation stably converges to the target level.",
+          "He projected that private consumption growth could reach the mid-2 percent range next year as semiconductor industry gains gradually spread throughout the national economy.",
+          "He also stressed that fiscal and monetary governance and clear prioritization are crucial when utilizing abundant financial resources to address K-shaped growth disparities."
+        ],
+        "sentences_ko": [
+          "신현송 한국은행 총재는 11일 내년에 주요국이 금리를 계속 인상하더라도 우리나라가 반드시 같은 속도로 금리를 올릴 필요는 없다고 밝혔다.",
+          "신 총재는 한국은행과 대한상공회의소가 공동으로 개최한 세미나에서 올해 선제적인 통화정책 대응을 통해 정책 재량을 확보했다고 강조했다.",
+          "그는 정책적 결기를 다지기 위해 집무실에 실제 호미 한 자루를 비치해 두었다고 소개했다.",
+          "신 총재는 중동 전쟁에 따른 공급 충격과 반도체 호황이 물가 상승 압력을 가중하고 있으며, 인플레이션이 목표 수준으로 안정될 때까지 통화정책으로 대응하겠다고 밝혔다.",
+          "또한 반도체 호황의 파급 효과로 내년 민간소비 증가율이 2%대 중반을 기록할 것으로 전망했다.",
+          "아울러 성장의 과실이 골고루 퍼지도록 재원 활용의 우선순위와 지속 가능성 및 거버넌스의 중요성을 강조했다."
+        ]
+      },
+      {
+        "id": "20261211165247813",
+        "published_at": "2026-12-11T16:52:47+09:00",
+        "source": "Infomax",
+        "title": "Interest Rate Swaps Plunge Sharply as Domestic Institutions Enter with Bullish Views",
+        "title_ko": "IRS 금리 급락…국내 기관 강세 뷰 유입 관측",
+        "summary": "Interest rate swaps fell across all tenors in the Seoul bond market on December 11, 2026, with longer-term rates declining more than short- and medium-term rates to flatten the yield curve. According to the bond market, the 1-year interest rate swap rate dropped 1.00 bp from the previous trading day as of 4:30 p.m. The 3-year and 5-year interest rate swap rates fell 8.00 bp and 8.25 bp, respectively, while the 10-year rate declined 9.75 bp. A market participant noted that foreign institutional receive flows were limited and that domestic institutions entered strongly into the long end with a bullish view. Cross-currency swap rates also decreased across all tenors, with the 1-year rate down 2.50 bp, the 3-year and 5-year rates down 5.00 bp and 8.00 bp, and the 10-year rate down 9.50 bp. Swap basis between cross-currency swaps referencing SOFR and interest rate swaps moved mixed by tenor, as the 1-year basis narrowed by 1.50 bp and the 5-year inversion gap reduced by 0.25 bp.",
+        "summary_ko": "2026년 12월 11일 서울 채권시장에서 금리스와프(IRS) 금리가 전 구간 하락했으며, 중단기보다 장기 금리가 더 내려 수익률 곡선이 평탄해졌다. 채권시장에 따르면 오후 4시 30분 기준 1년 IRS 금리는 전 거래일 대비 1.00bp 내렸다. 3년과 5년 IRS 금리는 각각 8.00bp, 8.25bp 하락했고, 10년 금리는 9.75bp 내렸다. 시장 참가자는 외국계 기관의 리시브(매수) 물량은 많지 않았고 국내 기관들이 강세 뷰를 갖고 장기 구간으로 강하게 유입되는 분위기였다고 관측했다. 통화스왑(CRS) 금리도 전 구간에서 하락하여 1년은 2.50bp 내렸고 3년과 5년은 각각 5.00bp, 8.00bp 하락했으며 10년은 9.50bp 내렸다. SOFR 기준 CRS와 IRS의 차이인 스와프 베이시스는 구간별로 엇갈려 1년은 1.50bp 축소되었고 5년은 역전 폭이 0.25bp 축소되었다.",
+        "sentences": [
+          "Interest rate swaps fell across all tenors in the Seoul bond market on December 11, 2026, with longer-term rates declining more than short- and medium-term rates to flatten the yield curve.",
+          "According to the bond market, the 1-year interest rate swap rate dropped 1.00 bp from the previous trading day as of 4:30 p.m.",
+          "The 3-year and 5-year interest rate swap rates fell 8.00 bp and 8.25 bp, respectively, while the 10-year rate declined 9.75 bp.",
+          "A market participant noted that foreign institutional receive flows were limited and that domestic institutions entered strongly into the long end with a bullish view.",
+          "Cross-currency swap rates also decreased across all tenors, with the 1-year rate down 2.50 bp, the 3-year and 5-year rates down 5.00 bp and 8.00 bp, and the 10-year rate down 9.50 bp.",
+          "Swap basis between cross-currency swaps referencing SOFR and interest rate swaps moved mixed by tenor, as the 1-year basis narrowed by 1.50 bp and the 5-year inversion gap reduced by 0.25 bp."
+        ],
+        "sentences_ko": [
+          "2026년 12월 11일 서울 채권시장에서 금리스와프(IRS) 금리가 전 구간 하락했으며, 중단기보다 장기 금리가 더 내려 수익률 곡선이 평탄해졌다.",
+          "채권시장에 따르면 오후 4시 30분 기준 1년 IRS 금리는 전 거래일 대비 1.00bp 내렸다.",
+          "3년과 5년 IRS 금리는 각각 8.00bp, 8.25bp 하락했고, 10년 금리는 9.75bp 내렸다.",
+          "시장 참가자는 외국계 기관의 리시브(매수) 물량은 많지 않았고 국내 기관들이 강세 뷰를 갖고 장기 구간으로 강하게 유입되는 분위기였다고 관측했다.",
+          "통화스왑(CRS) 금리도 전 구간에서 하락하여 1년은 2.50bp 내렸고 3년과 5년은 각각 5.00bp, 8.00bp 하락했으며 10년은 9.50bp 내렸다.",
+          "SOFR 기준 CRS와 IRS의 차이인 스와프 베이시스는 구간별로 엇갈려 1년은 1.50bp 축소되었고 5년은 역전 폭이 0.25bp 축소되었다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-11",
     "source": "KOFIA",
