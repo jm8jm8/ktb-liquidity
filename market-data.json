@@ -2256,6 +2256,62 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-16T04:37:56.980695+09:00",
+    "window_start": "2026-12-15T04:30:00+09:00",
+    "window_end": "2026-12-16T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261215165129324",
+        "published_at": "2026-12-15T16:51:28+09:00",
+        "source": "Infomax",
+        "title": "BOK Minutes Show Split Views on Rate Path",
+        "title_ko": "금통위 의사록, 기준금리 경로 놓고 엇갈린 견해",
+        "summary": "Minutes of the Bank of Korea’s November policy meeting showed two members dissented from the decision to raise the base rate to 3.25%, preferring to hold it at 3.00%. Both dissenters said financial conditions were already restrictive, citing the effects of two rate increases and an equity market correction. One dissenter said household loan rates had risen to around 5% amid tighter lending management, while housing price gains had slowed after government measures. Most members favored a rate increase, pointing to strong growth, an output gap that was widening, and inflation expected to remain above target for an extended period. One member said the pace of increases might need to accelerate if demand-side price pressures broadened or a new supply shock delayed inflation’s return to target. Other members called for decisions based on incoming data and continued monitoring of growth, inflation, financial stability, semiconductor activity, and risks around AI investment.",
+        "summary_ko": "한국은행의 11월 통화정책 회의 의사록에 따르면 두 위원은 기준금리를 3.25%로 인상한 결정에 반대하고 3.00% 동결을 주장했다. 두 소수의견 위원은 두 차례 금리 인상의 영향과 주식시장 조정을 들어 금융여건이 이미 제약적인 수준이라고 평가했다. 한 위원은 금융권의 대출 관리 강화로 가계대출 금리가 약 5%까지 상승했고, 정부 대책 이후 주택가격 상승 폭은 둔화했다고 말했다. 대다수 위원은 강한 성장세와 확대되는 GDP 갭, 상당 기간 목표를 웃돌 것으로 예상되는 물가를 근거로 금리 인상을 지지했다. 한 위원은 수요측 물가 압력이 광범위해지거나 새로운 공급 충격으로 물가의 목표 복귀가 늦어지면 인상 속도를 높일 수 있다고 말했다. 다른 위원들은 새로 입수되는 데이터를 바탕으로 결정하고 성장, 물가, 금융안정, 반도체 경기 및 AI 투자 관련 위험을 계속 점검해야 한다고 밝혔다.",
+        "sentences": [
+          "Minutes of the Bank of Korea’s November policy meeting showed two members dissented from the decision to raise the base rate to 3.25%, preferring to hold it at 3.00%.",
+          "Both dissenters said financial conditions were already restrictive, citing the effects of two rate increases and an equity market correction.",
+          "One dissenter said household loan rates had risen to around 5% amid tighter lending management, while housing price gains had slowed after government measures.",
+          "Most members favored a rate increase, pointing to strong growth, an output gap that was widening, and inflation expected to remain above target for an extended period.",
+          "One member said the pace of increases might need to accelerate if demand-side price pressures broadened or a new supply shock delayed inflation’s return to target.",
+          "Other members called for decisions based on incoming data and continued monitoring of growth, inflation, financial stability, semiconductor activity, and risks around AI investment."
+        ],
+        "sentences_ko": [
+          "한국은행의 11월 통화정책 회의 의사록에 따르면 두 위원은 기준금리를 3.25%로 인상한 결정에 반대하고 3.00% 동결을 주장했다.",
+          "두 소수의견 위원은 두 차례 금리 인상의 영향과 주식시장 조정을 들어 금융여건이 이미 제약적인 수준이라고 평가했다.",
+          "한 위원은 금융권의 대출 관리 강화로 가계대출 금리가 약 5%까지 상승했고, 정부 대책 이후 주택가격 상승 폭은 둔화했다고 말했다.",
+          "대다수 위원은 강한 성장세와 확대되는 GDP 갭, 상당 기간 목표를 웃돌 것으로 예상되는 물가를 근거로 금리 인상을 지지했다.",
+          "한 위원은 수요측 물가 압력이 광범위해지거나 새로운 공급 충격으로 물가의 목표 복귀가 늦어지면 인상 속도를 높일 수 있다고 말했다.",
+          "다른 위원들은 새로 입수되는 데이터를 바탕으로 결정하고 성장, 물가, 금융안정, 반도체 경기 및 AI 투자 관련 위험을 계속 점검해야 한다고 밝혔다."
+        ]
+      },
+      {
+        "id": "20261215111624002",
+        "published_at": "2026-12-15T11:16:23+09:00",
+        "source": "Infomax",
+        "title": "Bank of Korea Conducts Early Repurchase of Monetary Stabilization Bonds Totaling 90 Billion Won",
+        "title_ko": "한국은행, 900억 원 규모 통화안정증권 중도환매 실시",
+        "summary": "The Bank of Korea conducted an early repurchase of Monetary Stabilization Bonds with a planned purchase amount of 300 billion won. Total competitive bidding reached 160 billion won against the planned amount, and the successful auction amount was finalized at 90 billion won. For the 1-year Monetary Stabilization Bond maturing on July 1, 2027, the bidding and successful amounts were both 10 billion won with a successful yield of 3.690 percent. For the 3-year Monetary Stabilization Bond maturing on September 3, 2027, the bidding amount was 150 billion won and the successful amount was 80 billion won, with successful yields ranging from 3.670 percent to 3.725 percent. The securities delivery and settlement date for the early repurchase is scheduled for December 17, 2026.",
+        "summary_ko": "한국은행은 3,000억 원의 매입 예정 금액으로 통화안정증권 중도환매를 실시했다. 이번 중도환매에 대한 총 응찰액은 1,600억 원을 기록했으며, 낙찰액은 900억 원으로 확정되었다. 2027년 7월 1일 만기 도래하는 1년물 통화안정증권은 응찰액과 낙찰액 모두 100억 원을 기록했고 낙찰금리는 3.690%였다. 2027년 9월 3일 만기 도래하는 3년물 통화안정증권은 응찰액 1,500억 원, 낙찰액 800억 원을 기록했으며 낙찰금리는 3.670%에서 3.725% 사이였다. 해당 중도환매의 증권 인도 및 대금 결제일은 2026년 12월 17일 목요일로 예정되어 있다.",
+        "sentences": [
+          "The Bank of Korea conducted an early repurchase of Monetary Stabilization Bonds with a planned purchase amount of 300 billion won.",
+          "Total competitive bidding reached 160 billion won against the planned amount, and the successful auction amount was finalized at 90 billion won.",
+          "For the 1-year Monetary Stabilization Bond maturing on July 1, 2027, the bidding and successful amounts were both 10 billion won with a successful yield of 3.690 percent.",
+          "For the 3-year Monetary Stabilization Bond maturing on September 3, 2027, the bidding amount was 150 billion won and the successful amount was 80 billion won, with successful yields ranging from 3.670 percent to 3.725 percent.",
+          "The securities delivery and settlement date for the early repurchase is scheduled for December 17, 2026."
+        ],
+        "sentences_ko": [
+          "한국은행은 3,000억 원의 매입 예정 금액으로 통화안정증권 중도환매를 실시했다.",
+          "이번 중도환매에 대한 총 응찰액은 1,600억 원을 기록했으며, 낙찰액은 900억 원으로 확정되었다.",
+          "2027년 7월 1일 만기 도래하는 1년물 통화안정증권은 응찰액과 낙찰액 모두 100억 원을 기록했고 낙찰금리는 3.690%였다.",
+          "2027년 9월 3일 만기 도래하는 3년물 통화안정증권은 응찰액 1,500억 원, 낙찰액 800억 원을 기록했으며 낙찰금리는 3.670%에서 3.725% 사이였다.",
+          "해당 중도환매의 증권 인도 및 대금 결제일은 2026년 12월 17일 목요일로 예정되어 있다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-15",
     "source": "KOFIA",
