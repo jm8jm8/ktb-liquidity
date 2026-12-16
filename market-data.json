@@ -2256,6 +2256,87 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-17T04:34:40.087494+09:00",
+    "window_start": "2026-12-16T04:30:00+09:00",
+    "window_end": "2026-12-17T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261216165709401",
+        "published_at": "2026-12-16T16:57:08+09:00",
+        "source": "Infomax",
+        "title": "Korea 3-Year Treasury Yield Falls Below 3.50% Amid Growth Concerns",
+        "title_ko": "국고채 3년 금리, 경기 둔화 우려 속 8개월 만에 3.50% 하회",
+        "summary": "Korea Treasury bonds closed stronger on December 16, with the 3-year yield falling below 3.50% for the first time in eight months to 3.475%, down 5.6 bp from the previous session. The 10-year KTB yield fell 1.5 bp to 3.573%, while the 30-year yield rose 2.1 bp to 3.799%, resulting in a steeper yield curve. The 3-year KTB futures rose 15 ticks to 104.21, with foreign investors net buying 7,233 contracts, and the 10-year KTB futures climbed 22 ticks to 111.54 with foreign net purchases of 5,894 contracts. Early trading saw heavy risk aversion as the Kospi dipped below the 5,000 mark to 4,862.12 at 9:11 a.m. amid overnight US stock declines and artificial intelligence investment concerns, though equities later recovered. Market participants also noted support from the dovish interpretation of the Bank of Korea's November monetary policy meeting minutes, which showed two dissenting board members citing restrictive financial conditions from stock market declines.",
+        "summary_ko": "16일 국고채 금리는 전반적으로 하락 마감한 가운데, 3년물 최종호가 수익률은 전장 대비 5.6bp 내린 3.475%를 기록하며 지난 4월 27일 이후 처음으로 3.50%를 밑돌았다. 국고채 10년물은 1.5bp 하락한 3.573%, 30년물은 2.1bp 상승한 3.799%를 기록해 수익률곡선이 가팔라졌다. 3년 국채선물은 15틱 오른 104.21로 마감했고 외국인은 7,233계약 순매수했으며, 10년 국채선물은 22틱 오른 111.54로 외국인이 5,894계약 순매수했다. 간밤 미국 증시 하락과 인공지능 투자 우려 등으로 장 초반 코스피가 오전 9시 11분경 4,862.12까지 내려가는 등 위험회피 심리가 확산했으나 증시는 오후 들어 5,000대를 회복했다. 채권시장은 전일 공개된 11월 한국은행 금융통화위원회 의사록에서 증시 하락 등에 따른 제약적 금융여건을 언급한 소수의견이 비둘기파적으로 해석된 점도 강세 재료로 반영했다.",
+        "sentences": [
+          "Korea Treasury bonds closed stronger on December 16, with the 3-year yield falling below 3.50% for the first time in eight months to 3.475%, down 5.6 bp from the previous session.",
+          "The 10-year KTB yield fell 1.5 bp to 3.573%, while the 30-year yield rose 2.1 bp to 3.799%, resulting in a steeper yield curve.",
+          "The 3-year KTB futures rose 15 ticks to 104.21, with foreign investors net buying 7,233 contracts, and the 10-year KTB futures climbed 22 ticks to 111.54 with foreign net purchases of 5,894 contracts.",
+          "Early trading saw heavy risk aversion as the Kospi dipped below the 5,000 mark to 4,862.12 at 9:11 a.m. amid overnight US stock declines and artificial intelligence investment concerns, though equities later recovered.",
+          "Market participants also noted support from the dovish interpretation of the Bank of Korea's November monetary policy meeting minutes, which showed two dissenting board members citing restrictive financial conditions from stock market declines."
+        ],
+        "sentences_ko": [
+          "16일 국고채 금리는 전반적으로 하락 마감한 가운데, 3년물 최종호가 수익률은 전장 대비 5.6bp 내린 3.475%를 기록하며 지난 4월 27일 이후 처음으로 3.50%를 밑돌았다.",
+          "국고채 10년물은 1.5bp 하락한 3.573%, 30년물은 2.1bp 상승한 3.799%를 기록해 수익률곡선이 가팔라졌다.",
+          "3년 국채선물은 15틱 오른 104.21로 마감했고 외국인은 7,233계약 순매수했으며, 10년 국채선물은 22틱 오른 111.54로 외국인이 5,894계약 순매수했다.",
+          "간밤 미국 증시 하락과 인공지능 투자 우려 등으로 장 초반 코스피가 오전 9시 11분경 4,862.12까지 내려가는 등 위험회피 심리가 확산했으나 증시는 오후 들어 5,000대를 회복했다.",
+          "채권시장은 전일 공개된 11월 한국은행 금융통화위원회 의사록에서 증시 하락 등에 따른 제약적 금융여건을 언급한 소수의견이 비둘기파적으로 해석된 점도 강세 재료로 반영했다."
+        ]
+      },
+      {
+        "id": "20261216104230922",
+        "published_at": "2026-12-16T10:42:30+09:00",
+        "source": "Infomax",
+        "title": "Bank of Korea issues 0.70 trillion won of 3-year Monetary Stabilization Bonds at 3.610%",
+        "title_ko": "한국은행, 3년물 통안채 0.70조원 3.610%에 발행",
+        "summary": "The Bank of Korea offered 0.70 trillion won of 3-year Monetary Stabilization Bonds on December 16, 2026. Total bids reached 1.51 trillion won across 19 participating institutions, with submitted yields ranging from 3.000% to 3.670%. The entire planned issuance amount of 0.70 trillion won was successfully allocated to 17 institutions. The accepted auction yield for the 3-year maturity was fixed at 3.610%. Partial allocation rates for the successful bids ranged between 50% and 100%.",
+        "summary_ko": "한국은행은 2026년 12월 16일 3년 만기 통화안정증권 0.70조원어치를 발행했다. 총 응찰액은 19개사가 참여해 1.51조원을 기록했으며, 응찰금리는 3.000%에서 3.670% 사이로 집계됐다. 당초 발행 예정 금액이었던 0.70조원 전량이 17개사에 낙찰됐다. 3년물 입찰의 낙찰수익률은 3.610%로 결정됐다. 성공적인 입찰에 대한 부분낙찰률은 50%에서 100% 사이였다.",
+        "sentences": [
+          "The Bank of Korea offered 0.70 trillion won of 3-year Monetary Stabilization Bonds on December 16, 2026.",
+          "Total bids reached 1.51 trillion won across 19 participating institutions, with submitted yields ranging from 3.000% to 3.670%.",
+          "The entire planned issuance amount of 0.70 trillion won was successfully allocated to 17 institutions.",
+          "The accepted auction yield for the 3-year maturity was fixed at 3.610%.",
+          "Partial allocation rates for the successful bids ranged between 50% and 100%."
+        ],
+        "sentences_ko": [
+          "한국은행은 2026년 12월 16일 3년 만기 통화안정증권 0.70조원어치를 발행했다.",
+          "총 응찰액은 19개사가 참여해 1.51조원을 기록했으며, 응찰금리는 3.000%에서 3.670% 사이로 집계됐다.",
+          "당초 발행 예정 금액이었던 0.70조원 전량이 17개사에 낙찰됐다.",
+          "3년물 입찰의 낙찰수익률은 3.610%로 결정됐다.",
+          "성공적인 입찰에 대한 부분낙찰률은 50%에서 100% 사이였다."
+        ]
+      },
+      {
+        "id": "20261216170004828",
+        "published_at": "2026-12-16T17:00:04+09:00",
+        "source": "Infomax",
+        "title": "IRS rates fall across all tenors as foreign-led receive buying lifts intermediate maturities",
+        "title_ko": "외국인 리시브 주도에 IRS 금리 전 구간 하락…중단기 강세",
+        "summary": "IRS rates fell across all tenors in Seoul trading on 16 December 2026, with intermediate maturities leading the decline. As of 4:27 p.m., the 1-year IRS rate was down 3.25bp from the previous trading day at 3.5900%, while the 2-year and 3-year rates fell 5.00bp and 5.50bp respectively. The 5-year IRS rate dropped 4.00bp to 3.4350%, and the 10-year eased 3.00bp to 3.4500%. A dealer said receive volumes poured in from many institutions, centred on the 2-year and 3-year sectors, and that foreign investors led the receives overall. Cross-currency swap (CRS) rates on SOFR were flat in short tenors but lower in intermediate and long tenors, with the 1-year unchanged at 3.3600%. The 5-year CRS rate slipped 6.50bp to 2.9700% and the 10-year fell 0.50bp to 2.7250%. The inverted swap basis, the gap between CRS (SOFR) and IRS, moved in mixed directions by tenor, with the 1-year inversion narrowing 3.25bp to -23.00bp and the 5-year widening 2.50bp to -46.50bp.",
+        "summary_ko": "2026년 12월 16일 서울 채권시장에서 IRS 금리는 전 구간 하락했으며 중단기 물량이 하락을 주도했다. 오후 4시 27분 기준 1년 IRS 금리는 전 거래일 대비 3.25bp 하락한 3.5900%를 기록했고 2년은 5.00bp, 3년은 5.50bp 내렸다. 5년 IRS 금리는 4.00bp 하락한 3.4350%, 10년은 3.00bp 내린 3.4500%를 나타냈다. 딜러는 다수 기관을 중심으로 2년 및 3년 구간에 리시브 물량이 쏟아졌다며 전반적으로 외국인이 리시브를 견인했다고 말했다. CRS(SOFR) 금리는 단기 구간이 보합세였으나 중장기 구간은 하락했고 1년은 전일과 동일한 3.3600%를 기록했다. 5년은 6.50bp 내린 2.9700%, 10년은 0.50bp 내린 2.7250%를 나타냈다. CRS(SOFR)와 IRS 차이인 스왑 베이시스의 역전 폭은 구간별로 엇갈린 흐름을 보여 1년은 3.25bp 축소된 -23.00bp, 5년은 2.50bp 확대된 -46.50bp를 기록했다.",
+        "sentences": [
+          "IRS rates fell across all tenors in Seoul trading on 16 December 2026, with intermediate maturities leading the decline.",
+          "As of 4:27 p.m., the 1-year IRS rate was down 3.25bp from the previous trading day at 3.5900%, while the 2-year and 3-year rates fell 5.00bp and 5.50bp respectively.",
+          "The 5-year IRS rate dropped 4.00bp to 3.4350%, and the 10-year eased 3.00bp to 3.4500%.",
+          "A dealer said receive volumes poured in from many institutions, centred on the 2-year and 3-year sectors, and that foreign investors led the receives overall.",
+          "Cross-currency swap (CRS) rates on SOFR were flat in short tenors but lower in intermediate and long tenors, with the 1-year unchanged at 3.3600%.",
+          "The 5-year CRS rate slipped 6.50bp to 2.9700% and the 10-year fell 0.50bp to 2.7250%.",
+          "The inverted swap basis, the gap between CRS (SOFR) and IRS, moved in mixed directions by tenor, with the 1-year inversion narrowing 3.25bp to -23.00bp and the 5-year widening 2.50bp to -46.50bp."
+        ],
+        "sentences_ko": [
+          "2026년 12월 16일 서울 채권시장에서 IRS 금리는 전 구간 하락했으며 중단기 물량이 하락을 주도했다.",
+          "오후 4시 27분 기준 1년 IRS 금리는 전 거래일 대비 3.25bp 하락한 3.5900%를 기록했고 2년은 5.00bp, 3년은 5.50bp 내렸다.",
+          "5년 IRS 금리는 4.00bp 하락한 3.4350%, 10년은 3.00bp 내린 3.4500%를 나타냈다.",
+          "딜러는 다수 기관을 중심으로 2년 및 3년 구간에 리시브 물량이 쏟아졌다며 전반적으로 외국인이 리시브를 견인했다고 말했다.",
+          "CRS(SOFR) 금리는 단기 구간이 보합세였으나 중장기 구간은 하락했고 1년은 전일과 동일한 3.3600%를 기록했다.",
+          "5년은 6.50bp 내린 2.9700%, 10년은 0.50bp 내린 2.7250%를 나타냈다.",
+          "CRS(SOFR)와 IRS 차이인 스왑 베이시스의 역전 폭은 구간별로 엇갈린 흐름을 보여 1년은 3.25bp 축소된 -23.00bp, 5년은 2.50bp 확대된 -46.50bp를 기록했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-16",
     "source": "KOFIA",
