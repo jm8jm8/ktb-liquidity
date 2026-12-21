@@ -2256,6 +2256,143 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-22T04:33:42.282764+09:00",
+    "window_start": "2026-12-21T04:30:00+09:00",
+    "window_end": "2026-12-22T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261221165003871",
+        "published_at": "2026-12-21T16:50:03+09:00",
+        "source": "Infomax",
+        "title": "South Korea Treasury Bond Yields Fall on Short-to-Medium Tenors Amid Credit Buying",
+        "title_ko": "국고채 중단기 금리 하락…크레디트물 매수세 유입",
+        "summary": "Korea Treasury bonds yields fell slightly across short-to-medium tenors on December 21 as strong buying of credit products offset upward pressure from risk-on sentiment and rising semiconductor shares. The benchmark three-year KTB yield settled 1.5 bp lower at 3.528%, while the 10-year yield declined 0.6 bp to 3.671% by the close. Three-year KTB futures rose 7 ticks to 104.03, and 10-year KTB futures increased 8 ticks to 110.64. Customs data showed that exports from December 1 to 20 surged 83.5% year-on-year to 78.9 billion dollars, led by a 237.3% jump in semiconductor shipments. In the auction for the five-year KTB, 200 billion won was awarded at 3.600% with total bids reaching 736 billion won. Market participants noted that credit bonds strengthened significantly amid expectations of capital deployment by the pension investment pool operating the temporary future response fund.",
+        "summary_ko": "21일 국고채 금리는 반도체 주가 상승 등에 따른 위험선호 압력에도 불구하고 크레디트물 매수세가 이어지며 중단기물을 중심으로 소폭 하락했다. 국고채 3년물 최종호가 수익률은 전장 대비 1.5bp 하락한 3.528%, 10년물은 0.6bp 내린 3.671%로 마감했다. 3년 국채선물은 7틱 오른 104.03, 10년 국채선물은 8틱 상승한 110.64를 기록했다. 관세청에 따르면 이달 1일부터 20일까지 수출은 전년 동기 대비 83.5% 늘어난 789억 달러를 기록했으며 반도체 수출이 237.3% 급증했다. 이날 실시된 국고채 5년물 입찰에서는 3.600%에 2,000억원이 낙찰되었고 7,360억원이 응찰했다. 시장 참가자들은 미래대응기금을 한시적으로 운용하는 연기금 투자풀의 자금 집행 관측으로 크레디트물이 강세를 보이고 있다고 전했다.",
+        "sentences": [
+          "Korea Treasury bonds yields fell slightly across short-to-medium tenors on December 21 as strong buying of credit products offset upward pressure from risk-on sentiment and rising semiconductor shares.",
+          "The benchmark three-year KTB yield settled 1.5 bp lower at 3.528%, while the 10-year yield declined 0.6 bp to 3.671% by the close.",
+          "Three-year KTB futures rose 7 ticks to 104.03, and 10-year KTB futures increased 8 ticks to 110.64.",
+          "Customs data showed that exports from December 1 to 20 surged 83.5% year-on-year to 78.9 billion dollars, led by a 237.3% jump in semiconductor shipments.",
+          "In the auction for the five-year KTB, 200 billion won was awarded at 3.600% with total bids reaching 736 billion won.",
+          "Market participants noted that credit bonds strengthened significantly amid expectations of capital deployment by the pension investment pool operating the temporary future response fund."
+        ],
+        "sentences_ko": [
+          "21일 국고채 금리는 반도체 주가 상승 등에 따른 위험선호 압력에도 불구하고 크레디트물 매수세가 이어지며 중단기물을 중심으로 소폭 하락했다.",
+          "국고채 3년물 최종호가 수익률은 전장 대비 1.5bp 하락한 3.528%, 10년물은 0.6bp 내린 3.671%로 마감했다.",
+          "3년 국채선물은 7틱 오른 104.03, 10년 국채선물은 8틱 상승한 110.64를 기록했다.",
+          "관세청에 따르면 이달 1일부터 20일까지 수출은 전년 동기 대비 83.5% 늘어난 789억 달러를 기록했으며 반도체 수출이 237.3% 급증했다.",
+          "이날 실시된 국고채 5년물 입찰에서는 3.600%에 2,000억원이 낙찰되었고 7,360억원이 응찰했다.",
+          "시장 참가자들은 미래대응기금을 한시적으로 운용하는 연기금 투자풀의 자금 집행 관측으로 크레디트물이 강세를 보이고 있다고 전했다."
+        ]
+      },
+      {
+        "id": "20261221113320029",
+        "published_at": "2026-12-21T11:33:19+09:00",
+        "source": "Infomax",
+        "title": "South Korea Auctions 200 Billion Won of 5-Year KTBs at 3.600% Yield",
+        "title_ko": "한국, 국고채 5년물 2000억 원 3.600% 금리에 낙찰",
+        "summary": "South Korea conducted an auction for 200 billion won of 5-year Korea Treasury bonds (KTBs) on December 21, 2026, with an issue date of September 10, 2026. The auction took place between 10:40 and 11:00 AM on the auction day. Total bids reached 736 billion won, resulting in a bid-to-cover ratio of 368.0%. Bidding rates submitted by participants ranged from 3.575% to 3.630%. The entire 200 billion won offering was successfully allocated at a uniform yield of 3.600%. The weighted average accepted yield matched the lowest and highest accepted yields at 3.600%. The partial allotment rate for the auction was recorded at 15.4%.",
+        "summary_ko": "한국은 2026년 12월 21일 발행일 2026년 9월 10일인 국고채 5년물 2,000억 원 규모의 입찰을 실시했다. 이번 입찰은 해당 일 오전 10시 40분부터 11시까지 진행되었다. 응찰 금액은 총 7,360억 원을 기록하여 응찰률 368.0%를 나타냈다. 참가자들이 제시한 응찰 금리는 3.575%에서 3.630% 범위였다. 모집된 2,000억 원 전액이 최저 3.600%의 단일 낙찰 금리로 배정되었다. 가중 평균 낙찰 금리는 최고 및 최저 낙찰 금리와 동일한 3.600%를 기록했다. 이번 입찰의 부분 낙찰률은 15.4%로 집계되었다.",
+        "sentences": [
+          "South Korea conducted an auction for 200 billion won of 5-year Korea Treasury bonds (KTBs) on December 21, 2026, with an issue date of September 10, 2026.",
+          "The auction took place between 10:40 and 11:00 AM on the auction day.",
+          "Total bids reached 736 billion won, resulting in a bid-to-cover ratio of 368.0%.",
+          "Bidding rates submitted by participants ranged from 3.575% to 3.630%.",
+          "The entire 200 billion won offering was successfully allocated at a uniform yield of 3.600%.",
+          "The weighted average accepted yield matched the lowest and highest accepted yields at 3.600%.",
+          "The partial allotment rate for the auction was recorded at 15.4%."
+        ],
+        "sentences_ko": [
+          "한국은 2026년 12월 21일 발행일 2026년 9월 10일인 국고채 5년물 2,000억 원 규모의 입찰을 실시했다.",
+          "이번 입찰은 해당 일 오전 10시 40분부터 11시까지 진행되었다.",
+          "응찰 금액은 총 7,360억 원을 기록하여 응찰률 368.0%를 나타냈다.",
+          "참가자들이 제시한 응찰 금리는 3.575%에서 3.630% 범위였다.",
+          "모집된 2,000억 원 전액이 최저 3.600%의 단일 낙찰 금리로 배정되었다.",
+          "가중 평균 낙찰 금리는 최고 및 최저 낙찰 금리와 동일한 3.600%를 기록했다.",
+          "이번 입찰의 부분 낙찰률은 15.4%로 집계되었다."
+        ]
+      },
+      {
+        "id": "20261221104404364",
+        "published_at": "2026-12-21T10:44:03+09:00",
+        "source": "Infomax",
+        "title": "BOK 91-day Monetary Stabilization Bonds auctioned at 3.270% with 0.60 trillion won issued",
+        "title_ko": "한국은행 91일물 통안채 3.270%에 0.60조원 낙찰",
+        "summary": "The Bank of Korea auctioned 91-day Monetary Stabilization Bonds with a planned issuance amount of 0.60 trillion won. Total bids reached 0.89 trillion won submitted across 14 participating institutions. Bidding rates ranged widely between 2.750 percent and 3.420 percent. The final accepted amount matched the planned issuance at 0.60 trillion won across 13 institutions. The successful discount rate was fixed at 3.270 percent with no partial allocations applied.",
+        "summary_ko": "한국은행은 발행 예정액 0.60조원 규모의 91일물 통화안정증권 입찰을 실시했다. 총 응찰액은 14개 기관이 참여한 가운데 0.89조원을 기록했다. 응찰 금리는 2.750퍼센트에서 3.420퍼센트 사이를 기록했다. 최종 낙찰 금액은 13개 기관을 통해 발행 예정액과 같은 0.60조원으로 결정됐다. 낙찰 할인율은 3.270퍼센트로 결정되었으며 부분 낙찰은 없었다.",
+        "sentences": [
+          "The Bank of Korea auctioned 91-day Monetary Stabilization Bonds with a planned issuance amount of 0.60 trillion won.",
+          "Total bids reached 0.89 trillion won submitted across 14 participating institutions.",
+          "Bidding rates ranged widely between 2.750 percent and 3.420 percent.",
+          "The final accepted amount matched the planned issuance at 0.60 trillion won across 13 institutions.",
+          "The successful discount rate was fixed at 3.270 percent with no partial allocations applied."
+        ],
+        "sentences_ko": [
+          "한국은행은 발행 예정액 0.60조원 규모의 91일물 통화안정증권 입찰을 실시했다.",
+          "총 응찰액은 14개 기관이 참여한 가운데 0.89조원을 기록했다.",
+          "응찰 금리는 2.750퍼센트에서 3.420퍼센트 사이를 기록했다.",
+          "최종 낙찰 금액은 13개 기관을 통해 발행 예정액과 같은 0.60조원으로 결정됐다.",
+          "낙찰 할인율은 3.270퍼센트로 결정되었으며 부분 낙찰은 없었다."
+        ]
+      },
+      {
+        "id": "20261221165029397",
+        "published_at": "2026-12-21T16:50:28+09:00",
+        "source": "Infomax",
+        "title": "Korea IRS Rates Inch Lower Amid Quiet Year-End Trading Conditions",
+        "title_ko": "한국 IRS 금리 소폭 하락…연말 한산한 거래 분위기",
+        "summary": "Interest rate swap (IRS) rates edged down in thin year-end trading on December 21, according to the bond market. As of 4:30 p.m., the 1-year IRS rate fell by 0.25 bp from the previous session. The 3-year and 5-year IRS rates declined by 1.25 bp and 0.75 bp, respectively. A bond dealer at a securities firm noted that the market was quiet due to the year-end and that IRS rates passively tracked KTB futures movements. Cross-currency swap (CRS) rates showed mixed movements across tenors, with 1-year and 2-year rates each falling by 0.50 bp. The 3-year CRS rate finished flat, while the 5-year rate increased by 0.5 bp. Swap basis, calculated as the difference between CRS and IRS, widened by 0.25 bp at the 1-year tenor and remained flat at the 2-year tenor. Meanwhile, swap basis narrowed by 1.25 bp and 1.00 bp for the 3-year and 4-year sections, respectively.",
+        "summary_ko": "채권시장에 따르면 21일 금리스와프(IRS) 금리는 연말 한산한 분위기 속에서 소폭 내렸다. 오후 4시 30분 기준으로 1년물 IRS 금리는 전 거래일 대비 0.25bp 하락했다. 3년물과 5년물 IRS 금리는 각각 1.25bp와 0.75bp 하락했다. 증권사의 한 채권 딜러는 연말이라 한산한 분위기였으며 IRS는 국채선물을 따라 소극적으로 움직이는 흐름이었다고 전했다. 통화스왑(CRS) 금리는 단기와 장기 구간에서 엇갈린 흐름을 보였고, 1년물과 2년물은 각각 0.50bp 하락했다. 3년물 CRS 금리는 보합세를 나타냈고, 5년물은 0.5bp 상승했다. CRS와 IRS의 차이인 스와프 베이시스는 1년 구간에서 0.25bp 확대되었고 2년 구간에서는 보합을 기록했다. 반면 스와프 베이시스는 3년물과 4년물에서 각각 1.25bp와 1.00bp 축소되었다.",
+        "sentences": [
+          "Interest rate swap (IRS) rates edged down in thin year-end trading on December 21, according to the bond market.",
+          "As of 4:30 p.m., the 1-year IRS rate fell by 0.25 bp from the previous session.",
+          "The 3-year and 5-year IRS rates declined by 1.25 bp and 0.75 bp, respectively.",
+          "A bond dealer at a securities firm noted that the market was quiet due to the year-end and that IRS rates passively tracked KTB futures movements.",
+          "Cross-currency swap (CRS) rates showed mixed movements across tenors, with 1-year and 2-year rates each falling by 0.50 bp.",
+          "The 3-year CRS rate finished flat, while the 5-year rate increased by 0.5 bp.",
+          "Swap basis, calculated as the difference between CRS and IRS, widened by 0.25 bp at the 1-year tenor and remained flat at the 2-year tenor.",
+          "Meanwhile, swap basis narrowed by 1.25 bp and 1.00 bp for the 3-year and 4-year sections, respectively."
+        ],
+        "sentences_ko": [
+          "채권시장에 따르면 21일 금리스와프(IRS) 금리는 연말 한산한 분위기 속에서 소폭 내렸다.",
+          "오후 4시 30분 기준으로 1년물 IRS 금리는 전 거래일 대비 0.25bp 하락했다.",
+          "3년물과 5년물 IRS 금리는 각각 1.25bp와 0.75bp 하락했다.",
+          "증권사의 한 채권 딜러는 연말이라 한산한 분위기였으며 IRS는 국채선물을 따라 소극적으로 움직이는 흐름이었다고 전했다.",
+          "통화스왑(CRS) 금리는 단기와 장기 구간에서 엇갈린 흐름을 보였고, 1년물과 2년물은 각각 0.50bp 하락했다.",
+          "3년물 CRS 금리는 보합세를 나타냈고, 5년물은 0.5bp 상승했다.",
+          "CRS와 IRS의 차이인 스와프 베이시스는 1년 구간에서 0.25bp 확대되었고 2년 구간에서는 보합을 기록했다.",
+          "반면 스와프 베이시스는 3년물과 4년물에서 각각 1.25bp와 1.00bp 축소되었다."
+        ]
+      },
+      {
+        "id": "20261221091334593",
+        "published_at": "2026-12-21T09:13:33+09:00",
+        "source": "Infomax",
+        "title": "South Korea's December 1-20 exports surge 83.5% y-y to a record high driven by semiconductors",
+        "title_ko": "12월 1~20일 수출 전년비 83.5% 급증해 역대 최대 기록, 반도체가 견인",
+        "summary": "South Korea's exports for the first 20 days of December rose 83.5% year-on-year to reach a record 78.9 billion US dollars, according to the Korea Customs Service on December 21. The working days during this period totaled 15.5 days, which is 1.0 day fewer than the 16.5 days recorded in the same period of the previous year. Reflecting the working day difference, the daily average export value climbed 95.4% year-on-year to 5.09 billion US dollars. Semiconductor exports jumped 237.3% and accounted for 49.8% of total exports, marking a 22.7 percentage point increase in share. Imports for the December 1-20 period increased 27.8% year-on-year to 50.1 billion US dollars, with energy imports rising 70.7%. The resulting trade balance for the first 20 days of the month recorded a surplus of 28.8 billion US dollars as exports exceeded imports.",
+        "summary_ko": "관세청이 21일 발표한 자료에 따르면 12월 1일부터 20일까지의 수출은 전년 동기 대비 83.5% 증가한 789억 달러를 기록해 동기간 기준 역대 최대치를 나타냈다. 이번 달 20일까지의 조업일수는 15.5일로 전년 동기의 16.5일보다 1.0일 적었다. 조업일수 감소를 고려한 일평균 수출액은 5.09억 달러로 전년 동기 대비 95.4% 늘어났다. 반도체 수출은 237.3% 급증하며 전체 수출에서 차지하는 비중이 49.8%로 22.7%포인트 상승했다. 12월 1~20일 수입은 전년 동기 대비 27.8% 증가한 501억 달러를 기록했으며 에너지 수입액은 70.7% 늘었다. 수출이 수입을 상회하면서 동기간 무역수지는 288억 달러 흑자로 집계됐다.",
+        "sentences": [
+          "South Korea's exports for the first 20 days of December rose 83.5% year-on-year to reach a record 78.9 billion US dollars, according to the Korea Customs Service on December 21.",
+          "The working days during this period totaled 15.5 days, which is 1.0 day fewer than the 16.5 days recorded in the same period of the previous year.",
+          "Reflecting the working day difference, the daily average export value climbed 95.4% year-on-year to 5.09 billion US dollars.",
+          "Semiconductor exports jumped 237.3% and accounted for 49.8% of total exports, marking a 22.7 percentage point increase in share.",
+          "Imports for the December 1-20 period increased 27.8% year-on-year to 50.1 billion US dollars, with energy imports rising 70.7%.",
+          "The resulting trade balance for the first 20 days of the month recorded a surplus of 28.8 billion US dollars as exports exceeded imports."
+        ],
+        "sentences_ko": [
+          "관세청이 21일 발표한 자료에 따르면 12월 1일부터 20일까지의 수출은 전년 동기 대비 83.5% 증가한 789억 달러를 기록해 동기간 기준 역대 최대치를 나타냈다.",
+          "이번 달 20일까지의 조업일수는 15.5일로 전년 동기의 16.5일보다 1.0일 적었다.",
+          "조업일수 감소를 고려한 일평균 수출액은 5.09억 달러로 전년 동기 대비 95.4% 늘어났다.",
+          "반도체 수출은 237.3% 급증하며 전체 수출에서 차지하는 비중이 49.8%로 22.7%포인트 상승했다.",
+          "12월 1~20일 수입은 전년 동기 대비 27.8% 증가한 501억 달러를 기록했으며 에너지 수입액은 70.7% 늘었다.",
+          "수출이 수입을 상회하면서 동기간 무역수지는 288억 달러 흑자로 집계됐다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-21",
     "source": "KOFIA",
