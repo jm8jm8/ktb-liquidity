@@ -2256,6 +2256,124 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-24T04:35:45.355024+09:00",
+    "window_start": "2026-12-23T04:30:00+09:00",
+    "window_end": "2026-12-24T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261223164839664",
+        "published_at": "2026-12-23T16:48:38+09:00",
+        "source": "Infomax",
+        "title": "South Korea's 3-year Treasury bond yield hit an 8-month low amid late-session strength on Dec 23",
+        "title_ko": "23일 국고채 3년물 금리 8개월래 최저…장 막판 강세 전환",
+        "summary": "South Korean Treasury bond yields showed mixed movements on December 23, with mid-to-short term yields turning strong late in the session while long-term yields rose to steepen the yield curve. The 3-year Treasury bond final quotation yield fell 1.2 bp from the previous session to 3.463%, marking its lowest level since April. The 10-year Treasury yield rose 0.9 bp to 3.660%, and the 30-year yield increased 3.7 bp to 3.862%. Foreign investors net sold 12,056 contracts of 3-year KTB futures and 6,147 contracts of 10-year KTB futures. Seoul bond markets opened weak following overnight U.S. Treasury movements and domestic stock gains, alongside persistent foreign futures selling. Market sentiment was supported by favorable credit conditions linked to expectations surrounding the Future Response Fund. In the late session, strong KTB futures buying by securities firms drove mid-to-short term yields to turn lower. The Bank of Korea published its Financial Stability Report, and officials discussed policy and relocation plans.",
+        "summary_ko": "23일 국고채 금리가 혼조세를 보인 가운데, 장 막판 중단기 금리가 강세로 돌아서고 장기 금리가 상승하면서 수익률곡선이 가팔라졌다. 국고채 3년물 최종호가 수익률은 전장 대비 1.2bp 내린 3.463%를 기록하며 지난 4월 이후 가장 낮은 수준을 나타냈다. 10년물 금리는 0.9bp 오른 3.660%, 30년물 금리는 3.7bp 상승한 3.862%를 기록했다. 외국인 투자자는 3년 국채선물을 1만2천56계약, 10년 국채선물을 6천147계약 각각 순매도했다. 서울 채권시장은 간밤 미국 국채 금리 움직임과 국내 증시 상승세, 외국인의 국채선물 매도세 속에서 약세로 출발했다. 미래대응기금 관련 수급 호재가 크레디트 시장의 강한 분위기를 형성하며 채권시장 심리를 지지했다. 장 막판 증권사의 국채선물 매수세가 유입되면서 중단기 금리가 강세로 전환했다. 한국은행은 금융안정보고서를 발표했으며, 관계자들이 통화정책과 본점 이전 계획 등에 대해 언급했다.",
+        "sentences": [
+          "South Korean Treasury bond yields showed mixed movements on December 23, with mid-to-short term yields turning strong late in the session while long-term yields rose to steepen the yield curve.",
+          "The 3-year Treasury bond final quotation yield fell 1.2 bp from the previous session to 3.463%, marking its lowest level since April.",
+          "The 10-year Treasury yield rose 0.9 bp to 3.660%, and the 30-year yield increased 3.7 bp to 3.862%.",
+          "Foreign investors net sold 12,056 contracts of 3-year KTB futures and 6,147 contracts of 10-year KTB futures.",
+          "Seoul bond markets opened weak following overnight U.S. Treasury movements and domestic stock gains, alongside persistent foreign futures selling.",
+          "Market sentiment was supported by favorable credit conditions linked to expectations surrounding the Future Response Fund.",
+          "In the late session, strong KTB futures buying by securities firms drove mid-to-short term yields to turn lower.",
+          "The Bank of Korea published its Financial Stability Report, and officials discussed policy and relocation plans."
+        ],
+        "sentences_ko": [
+          "23일 국고채 금리가 혼조세를 보인 가운데, 장 막판 중단기 금리가 강세로 돌아서고 장기 금리가 상승하면서 수익률곡선이 가팔라졌다.",
+          "국고채 3년물 최종호가 수익률은 전장 대비 1.2bp 내린 3.463%를 기록하며 지난 4월 이후 가장 낮은 수준을 나타냈다.",
+          "10년물 금리는 0.9bp 오른 3.660%, 30년물 금리는 3.7bp 상승한 3.862%를 기록했다.",
+          "외국인 투자자는 3년 국채선물을 1만2천56계약, 10년 국채선물을 6천147계약 각각 순매도했다.",
+          "서울 채권시장은 간밤 미국 국채 금리 움직임과 국내 증시 상승세, 외국인의 국채선물 매도세 속에서 약세로 출발했다.",
+          "미래대응기금 관련 수급 호재가 크레디트 시장의 강한 분위기를 형성하며 채권시장 심리를 지지했다.",
+          "장 막판 증권사의 국채선물 매수세가 유입되면서 중단기 금리가 강세로 전환했다.",
+          "한국은행은 금융안정보고서를 발표했으며, 관계자들이 통화정책과 본점 이전 계획 등에 대해 언급했다."
+        ]
+      },
+      {
+        "id": "20261223164906446",
+        "published_at": "2026-12-23T16:49:05+09:00",
+        "source": "Infomax",
+        "title": "Seoul Bond Market Closes With Mixed IRS and CRS Movements on December 23",
+        "title_ko": "23일 서울 채권시장 IRS 및 CRS 금리 혼조 마감",
+        "summary": "Seoul bond market interest rate swaps closed with mixed movements across tenors on December 23. The one-year interest rate swap rate edged down 0.75 bp to 3.5975% by 4:34 p.m. by the close. Meanwhile, intermediate and long-term tenors rose, with two-year and three-year rates each increasing by 1.00 bp. The five-year and ten-year interest rate swap rates both rose 0.75 bp to 3.4925% and 3.5175%, respectively. A securities dealer noted that offers were more commonly observed in the one-year and shorter tenors amid limited year-end supply and demand participants. Cross-currency swap rates showed declines in short-term tenors but sharp increases in intermediate to long terms. The one-year cross-currency swap rate fell 1.00 bp to 3.4300%, while the five-year and ten-year rates rose 2.00 bp and 3.50 bp. Swap basis reversal gaps varied by tenor, with the one-year gap widening by 0.25 bp to -16.75 bp and the five-year gap narrowing by 1.25 bp to -38.25 bp.",
+        "summary_ko": "23일 서울 채권시장의 금리스와프(IRS) 금리는 만기별로 엇갈린 움직임을 보이며 마감했다. 오후 4시 34분 마감 기준 1년 IRS 금리는 전 거래일보다 0.75bp 하락한 3.5975%를 기록했다. 반면 중장기 구간은 상승해 2년물과 3년물 금리가 각각 1.00bp씩 올랐다. 5년물과 10년물 IRS 금리는 나란히 0.75bp씩 상승하여 각각 3.4925%와 3.5175%를 나타냈다. 한 증권사 딜러는 연말 수급 주체가 제한된 가운데 1년 이하 구간에서 오퍼가 더 많이 관찰되었다고 밝혔다. 통화스왑(CRS) 금리는 단기 구간이 하락한 반면 중장기 구간은 큰 폭으로 상승했다. 1년물 CRS 금리는 1.00bp 내린 3.4300%를 기록했고 5년물과 10년물은 각각 2.00bp와 3.50bp 올랐다. 구간별 스왑 베이시스 역전 폭은 1년물이 0.25bp 확대된 -16.75bp, 5년물이 1.25bp 축소된 -38.25bp를 기록했다.",
+        "sentences": [
+          "Seoul bond market interest rate swaps closed with mixed movements across tenors on December 23.",
+          "The one-year interest rate swap rate edged down 0.75 bp to 3.5975% by 4:34 p.m. by the close.",
+          "Meanwhile, intermediate and long-term tenors rose, with two-year and three-year rates each increasing by 1.00 bp.",
+          "The five-year and ten-year interest rate swap rates both rose 0.75 bp to 3.4925% and 3.5175%, respectively.",
+          "A securities dealer noted that offers were more commonly observed in the one-year and shorter tenors amid limited year-end supply and demand participants.",
+          "Cross-currency swap rates showed declines in short-term tenors but sharp increases in intermediate to long terms.",
+          "The one-year cross-currency swap rate fell 1.00 bp to 3.4300%, while the five-year and ten-year rates rose 2.00 bp and 3.50 bp.",
+          "Swap basis reversal gaps varied by tenor, with the one-year gap widening by 0.25 bp to -16.75 bp and the five-year gap narrowing by 1.25 bp to -38.25 bp."
+        ],
+        "sentences_ko": [
+          "23일 서울 채권시장의 금리스와프(IRS) 금리는 만기별로 엇갈린 움직임을 보이며 마감했다.",
+          "오후 4시 34분 마감 기준 1년 IRS 금리는 전 거래일보다 0.75bp 하락한 3.5975%를 기록했다.",
+          "반면 중장기 구간은 상승해 2년물과 3년물 금리가 각각 1.00bp씩 올랐다.",
+          "5년물과 10년물 IRS 금리는 나란히 0.75bp씩 상승하여 각각 3.4925%와 3.5175%를 나타냈다.",
+          "한 증권사 딜러는 연말 수급 주체가 제한된 가운데 1년 이하 구간에서 오퍼가 더 많이 관찰되었다고 밝혔다.",
+          "통화스왑(CRS) 금리는 단기 구간이 하락한 반면 중장기 구간은 큰 폭으로 상승했다.",
+          "1년물 CRS 금리는 1.00bp 내린 3.4300%를 기록했고 5년물과 10년물은 각각 2.00bp와 3.50bp 올랐다.",
+          "구간별 스왑 베이시스 역전 폭은 1년물이 0.25bp 확대된 -16.75bp, 5년물이 1.25bp 축소된 -38.25bp를 기록했다."
+        ]
+      },
+      {
+        "id": "20261223085002640",
+        "published_at": "2026-12-23T08:50:01+09:00",
+        "source": "Infomax",
+        "title": "Foreign investor demand for Korea Treasury bonds faces a test in 2027 following the conclusion of the WGBI inclusion process.",
+        "title_ko": "세계국채지수 편입 절차가 마무리됨에 따라 2027년 외국인의 국고채 수급이 시험대에 오를 전망이다.",
+        "summary": "Foreign net purchases of Korea Treasury bonds reached approximately 65 trillion won from the beginning of the year through December 22, declining by over 30 percent compared to last year's annual total of 93 trillion won according to Infomax data cited on December 23. Market participants noted that diminished arbitrage incentives, rising bond yields, and a sharp drop in the USD-KRW exchange rate constrained short-term foreign inflows this year. Citi projected on December 8 that foreign holdings of Korea Treasury bonds will increase by 32 trillion won next year, slowing from this year's expected 48 trillion won expansion as the World Government Bond Index effect concludes. Rohit Garg, head of Asia emerging market strategy at Citi, cited Korea's higher post-pandemic bond yields, strong sovereign credit rating, and relatively low government debt-to-GDP ratio as key investment attractions. Data from Korea Institute of Finance researcher Nam-jong Kim showed that registered foreign government bond accounts rose from 591 at the end of March to 838 at the end of October, with medium- to long-term investors increasing their share from 45 percent to 53 percent. Japan-registered account holdings expanded from 900 billion won at the end of September 2024 to 23.9 trillion won at the end of October this year.",
+        "summary_ko": "연합인포맥스가 23일 보도한 바에 따르면, 연초부터 22일까지 외국인의 국고채 순매수 규모는 약 65조원으로 지난해 연간 93조원에 비해 30% 이상 감소했다. 시장 참가자들은 재정거래 유인 약화, 국고채 금리 상승, 달러-원 환율 급락 등이 올해 단기 외국인 자금 유입을 제약했다고 평가했다. 씨티는 지난 8일 보고서에서 세계국채지수 편입 효과가 마무리됨에 따라 내년 외국인의 국고채 보유액이 올해 예상 증가액인 48조원보다 줄어든 32조원 늘어날 것으로 전망했다. 로힛 가르그 씨티 아시아 신흥시장 전략 총괄은 코로나19 이전보다 높아진 국고채 금리, 우수한 국가신용등급, 상대적으로 낮은 GDP 대비 정부부채비율을 한국 국채의 투자 매력으로 꼽았다. 김남종 한국금융연구원 연구위원의 분석에 따르면 외국인 국채 보유 계좌는 3말 591개에서 10말 838개로 늘었고, 중장기 투자자 비중은 45%에서 53%로 높아졌다. 일본 등록 계좌의 국고채 보유액은 2024년 9월말 9천억원에서 올해 10월말 23조9천억원으로 불어났다.",
+        "sentences": [
+          "Foreign net purchases of Korea Treasury bonds reached approximately 65 trillion won from the beginning of the year through December 22, declining by over 30 percent compared to last year's annual total of 93 trillion won according to Infomax data cited on December 23.",
+          "Market participants noted that diminished arbitrage incentives, rising bond yields, and a sharp drop in the USD-KRW exchange rate constrained short-term foreign inflows this year.",
+          "Citi projected on December 8 that foreign holdings of Korea Treasury bonds will increase by 32 trillion won next year, slowing from this year's expected 48 trillion won expansion as the World Government Bond Index effect concludes.",
+          "Rohit Garg, head of Asia emerging market strategy at Citi, cited Korea's higher post-pandemic bond yields, strong sovereign credit rating, and relatively low government debt-to-GDP ratio as key investment attractions.",
+          "Data from Korea Institute of Finance researcher Nam-jong Kim showed that registered foreign government bond accounts rose from 591 at the end of March to 838 at the end of October, with medium- to long-term investors increasing their share from 45 percent to 53 percent.",
+          "Japan-registered account holdings expanded from 900 billion won at the end of September 2024 to 23.9 trillion won at the end of October this year."
+        ],
+        "sentences_ko": [
+          "연합인포맥스가 23일 보도한 바에 따르면, 연초부터 22일까지 외국인의 국고채 순매수 규모는 약 65조원으로 지난해 연간 93조원에 비해 30% 이상 감소했다.",
+          "시장 참가자들은 재정거래 유인 약화, 국고채 금리 상승, 달러-원 환율 급락 등이 올해 단기 외국인 자금 유입을 제약했다고 평가했다.",
+          "씨티는 지난 8일 보고서에서 세계국채지수 편입 효과가 마무리됨에 따라 내년 외국인의 국고채 보유액이 올해 예상 증가액인 48조원보다 줄어든 32조원 늘어날 것으로 전망했다.",
+          "로힛 가르그 씨티 아시아 신흥시장 전략 총괄은 코로나19 이전보다 높아진 국고채 금리, 우수한 국가신용등급, 상대적으로 낮은 GDP 대비 정부부채비율을 한국 국채의 투자 매력으로 꼽았다.",
+          "김남종 한국금융연구원 연구위원의 분석에 따르면 외국인 국채 보유 계좌는 3말 591개에서 10말 838개로 늘었고, 중장기 투자자 비중은 45%에서 53%로 높아졌다.",
+          "일본 등록 계좌의 국고채 보유액은 2024년 9월말 9천억원에서 올해 10월말 23조9천억원으로 불어났다."
+        ]
+      },
+      {
+        "id": "20261223110808199",
+        "published_at": "2026-12-23T11:08:07+09:00",
+        "source": "Infomax",
+        "title": "Intraday KTB Yields Rise as Foreigners Sell Futures and Fund Demand Is Expected",
+        "title_ko": "오전 중 국고채 금리 상승…3년물 1.6bp↑, 외국인 선물 순매도",
+        "summary": "Korea Treasury bond yields rose on Dec. 23; as of 11:01 a.m. Seoul time, the three-year on-the-run yield was up 1.6 basis points at 3.484% from the previous day’s evaluated yield. At the same time, the 10-year on-the-run yield had risen 2.7 basis points to 3.678%, and the 30-year benchmark yield had risen 0.7 basis point to 3.837%. Foreign investors were net sellers of 12,471 three-year KTB futures contracts and 7,024 10-year contracts; the contracts fell 9 ticks to 104.06 and 27 ticks to 110.63, respectively. Market participants expected a fund to be set up that day through pension fund-appointed managers to manage surplus money from the Future Response Fund, and the prevailing market view was that buying apparently linked to the fund was entering the off-the-run three-year KTB 2026-5. One bond dealer said they thought substantial fund deployment might take place through the latter part of the week and that fund demand appeared to be helping the market withstand foreign futures selling. Another dealer said the market’s supply-and-demand picture seemed to be shaping up as Future Response Fund demand versus foreign investors, and that strong demand appeared to be entering 2026-5 and other issues that morning. Bank of Korea Monetary Policy Board member Kim Jin-il said rising interest rates could have disproportionately large effects on vulnerable sectors and called for targeted fiscal support for vulnerable borrowers.",
+        "summary_ko": "12월 23일 오전 중 국고채 금리가 상승했으며, 오전 11시 1분 현재 3년 지표물 금리는 전일 민평 대비 1.6bp 오른 3.484%였다. 같은 시각 10년 지표물 금리는 2.7bp 오른 3.678%였고, 30년 지표물 금리는 0.7bp 오른 3.837%였다. 외국인은 3년 국채선물 1만2,471계약과 10년 국채선물 7,024계약을 순매도했으며, 선물은 각각 9틱 하락한 104.06과 27틱 하락한 110.63을 나타냈다. 시장에서는 연기금 위탁운용사를 통해 미래대응기금 여유자금을 운용할 펀드가 이날 설정될 것으로 예상했으며, 3년 국고채 비지표물 26-5호에는 기금 수요와 관련된 것으로 보이는 매수세가 유입되고 있다는 시각이 우세했다. 한 채권 딜러는 주 후반까지 기금 자금 집행이 상당히 이뤄질 것으로 생각한다며, 기금 수요가 외국인의 선물 매도에도 시장을 지탱하는 데 도움을 주는 것으로 본다고 말했다. 다른 딜러는 수급 구도가 미래대응기금 수요 대 외국인으로 잡히는 듯하며, 오전 중 26-5호 등으로 강한 수요가 유입되는 듯하다고 말했다. 김진일 한국은행 금융통화위원은 금리 상승이 취약 부문에 비대칭적으로 큰 영향을 미칠 수 있다며 재정을 통해 취약 차주를 선별 지원해야 한다고 밝혔다.",
+        "sentences": [
+          "Korea Treasury bond yields rose on Dec. 23; as of 11:01 a.m. Seoul time, the three-year on-the-run yield was up 1.6 basis points at 3.484% from the previous day’s evaluated yield.",
+          "At the same time, the 10-year on-the-run yield had risen 2.7 basis points to 3.678%, and the 30-year benchmark yield had risen 0.7 basis point to 3.837%.",
+          "Foreign investors were net sellers of 12,471 three-year KTB futures contracts and 7,024 10-year contracts; the contracts fell 9 ticks to 104.06 and 27 ticks to 110.63, respectively.",
+          "Market participants expected a fund to be set up that day through pension fund-appointed managers to manage surplus money from the Future Response Fund, and the prevailing market view was that buying apparently linked to the fund was entering the off-the-run three-year KTB 2026-5.",
+          "One bond dealer said they thought substantial fund deployment might take place through the latter part of the week and that fund demand appeared to be helping the market withstand foreign futures selling.",
+          "Another dealer said the market’s supply-and-demand picture seemed to be shaping up as Future Response Fund demand versus foreign investors, and that strong demand appeared to be entering 2026-5 and other issues that morning.",
+          "Bank of Korea Monetary Policy Board member Kim Jin-il said rising interest rates could have disproportionately large effects on vulnerable sectors and called for targeted fiscal support for vulnerable borrowers."
+        ],
+        "sentences_ko": [
+          "12월 23일 오전 중 국고채 금리가 상승했으며, 오전 11시 1분 현재 3년 지표물 금리는 전일 민평 대비 1.6bp 오른 3.484%였다.",
+          "같은 시각 10년 지표물 금리는 2.7bp 오른 3.678%였고, 30년 지표물 금리는 0.7bp 오른 3.837%였다.",
+          "외국인은 3년 국채선물 1만2,471계약과 10년 국채선물 7,024계약을 순매도했으며, 선물은 각각 9틱 하락한 104.06과 27틱 하락한 110.63을 나타냈다.",
+          "시장에서는 연기금 위탁운용사를 통해 미래대응기금 여유자금을 운용할 펀드가 이날 설정될 것으로 예상했으며, 3년 국고채 비지표물 26-5호에는 기금 수요와 관련된 것으로 보이는 매수세가 유입되고 있다는 시각이 우세했다.",
+          "한 채권 딜러는 주 후반까지 기금 자금 집행이 상당히 이뤄질 것으로 생각한다며, 기금 수요가 외국인의 선물 매도에도 시장을 지탱하는 데 도움을 주는 것으로 본다고 말했다.",
+          "다른 딜러는 수급 구도가 미래대응기금 수요 대 외국인으로 잡히는 듯하며, 오전 중 26-5호 등으로 강한 수요가 유입되는 듯하다고 말했다.",
+          "김진일 한국은행 금융통화위원은 금리 상승이 취약 부문에 비대칭적으로 큰 영향을 미칠 수 있다며 재정을 통해 취약 차주를 선별 지원해야 한다고 밝혔다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-23",
     "source": "KOFIA",
