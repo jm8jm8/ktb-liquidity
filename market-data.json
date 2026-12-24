@@ -2261,6 +2261,91 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-25T04:36:08.206741+09:00",
+    "window_start": "2026-12-24T04:30:00+09:00",
+    "window_end": "2026-12-25T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261224163734749",
+        "published_at": "2026-12-24T16:37:34+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury Bonds Close Lower Amid Quiet Holiday Trading and Future Response Fund Inflows",
+        "title_ko": "연휴 앞둔 한산한 장세 속 미래대응기금 및 수급 영향으로 국고채 금리 하락 마감",
+        "summary": "Korea Treasury bond yields closed lower on December 24 amid thin trading ahead of the Christmas holiday and year-end. The 3-year KTB yield fell 0.7 bp to finish at 3.456%, staying below the 3.5% threshold for three consecutive sessions. The 10-year KTB yield dropped 1.8 bp to 3.642%. Market sentiment found support from expectations surrounding the Future Response Fund supply and demand, while trading fluctuated based on foreign net transactions in KTB futures. Foreign investors net-sold 1,050 contracts of 3-year KTB futures and net-bought 853 contracts of 10-year KTB futures. The Bank of Korea announced that the December Consumer Sentiment Index fell 1.1 points from the previous month to 102.0, marking a third consecutive monthly decline since October.",
+        "summary_ko": "12월 24일 국고채 금리는 성탄절 연휴와 연말을 앞둔 한산한 장세 속에서 하락 마감했다. 국고채 3년물 최종호가 수익률은 전장 대비 0.7bp 내린 3.456%를 기록하며 3거래일 연속 3.5%선을 하회했다. 10년물 금리는 1.8bp 하락한 3.642%를 나타냈다. 미래대응기금 수급 기대감이 시장을 지지하는 가운데, 외국인의 국채선물 매매 동향에 따라 등락을 거듭했다. 외국인은 3년 국채선물을 1,050계약 순매도했고, 10년 국채선물은 853계약 순매수했다. 한국은행이 발표한 12월 소비자심리지수(CCSI)는 전월 대비 1.1포인트 내린 102.0을 기록하여 10월 이후 석 달째 하락세를 이어갔다.",
+        "sentences": [
+          "Korea Treasury bond yields closed lower on December 24 amid thin trading ahead of the Christmas holiday and year-end.",
+          "The 3-year KTB yield fell 0.7 bp to finish at 3.456%, staying below the 3.5% threshold for three consecutive sessions.",
+          "The 10-year KTB yield dropped 1.8 bp to 3.642%.",
+          "Market sentiment found support from expectations surrounding the Future Response Fund supply and demand, while trading fluctuated based on foreign net transactions in KTB futures.",
+          "Foreign investors net-sold 1,050 contracts of 3-year KTB futures and net-bought 853 contracts of 10-year KTB futures.",
+          "The Bank of Korea announced that the December Consumer Sentiment Index fell 1.1 points from the previous month to 102.0, marking a third consecutive monthly decline since October."
+        ],
+        "sentences_ko": [
+          "12월 24일 국고채 금리는 성탄절 연휴와 연말을 앞둔 한산한 장세 속에서 하락 마감했다.",
+          "국고채 3년물 최종호가 수익률은 전장 대비 0.7bp 내린 3.456%를 기록하며 3거래일 연속 3.5%선을 하회했다.",
+          "10년물 금리는 1.8bp 하락한 3.642%를 나타냈다.",
+          "미래대응기금 수급 기대감이 시장을 지지하는 가운데, 외국인의 국채선물 매매 동향에 따라 등락을 거듭했다.",
+          "외국인은 3년 국채선물을 1,050계약 순매도했고, 10년 국채선물은 853계약 순매수했다.",
+          "한국은행이 발표한 12월 소비자심리지수(CCSI)는 전월 대비 1.1포인트 내린 102.0을 기록하여 10월 이후 석 달째 하락세를 이어갔다."
+        ]
+      },
+      {
+        "id": "20261224170555471",
+        "published_at": "2026-12-24T17:05:54+09:00",
+        "source": "Infomax",
+        "title": "Ministry of Finance and Economy announces 15.5 trillion won KTB competitive bidding plan for January",
+        "title_ko": "재정경제부, 내년 1월 15.5조원 규모 국고채 경쟁입찰 발행 계획 발표",
+        "summary": "The Ministry of Finance and Economy announced on December 24 that it will issue 15.5 trillion won in Korea Treasury bonds through competitive bidding in January next year. By maturity, the issuance comprises 2.5 trillion won of two-year bonds, 3 trillion won of three-year bonds, and 2.5 trillion won of five-year bonds. It also includes 3.2 trillion won of ten-year bonds, 600 billion won of twenty-year bonds, 3.1 trillion won of thirty-year bonds, and 600 billion won of fifty-year bonds. Bond exchanges will include 700 billion won between twenty- and thirty-year seasoned issues and the thirty-year on-the-run issue, alongside 100 billion won between inflation-linked seasoned issues and the ten-year nominal on-the-run issue. Denominated foreign exchange stabilization bonds in won will be issued at 1.3 trillion won with a one-year maturity, while no Treasury bills will be issued. As of December 23, there is no outstanding balance for Treasury bills or temporary borrowings from the Bank of Korea, whereas the annual average balances for this year stand at 8.1 trillion won and 2.3 trillion won, respectively.",
+        "summary_ko": "재정경제부는 24일 내년에 15조5천억원 규모의 국고채를 경쟁입찰 방식으로 발행한다고 밝혔다. 만기별 발행 규모는 2년물 2조5천억원, 3년물 3조원, 5년물 2조5천억원이다. 또한 10년물 3조2천억원, 20년물 6천억원, 30년물 3조1천억원, 50년물 6천억원이 포함된다. 교환 발행은 20년 및 30년물 경과종목과 30년물 지표종목 간 7천억원, 물가채 경과종목과 10년물 명목채 지표종목 간 1천억원 규모로 실시될 예정이다. 원화 표시 외국환평형기금채권은 1년물로 1조3천억원 발행되며 재정증권은 발행되지 않는다. 23일 기준으로 재정증권 발행 잔액과 한국은행 일시차입은 없으며 올 한해 평잔 기준으로는 각각 8조1천억원과 2.3조원이다.",
+        "sentences": [
+          "The Ministry of Finance and Economy announced on December 24 that it will issue 15.5 trillion won in Korea Treasury bonds through competitive bidding in January next year.",
+          "By maturity, the issuance comprises 2.5 trillion won of two-year bonds, 3 trillion won of three-year bonds, and 2.5 trillion won of five-year bonds.",
+          "It also includes 3.2 trillion won of ten-year bonds, 600 billion won of twenty-year bonds, 3.1 trillion won of thirty-year bonds, and 600 billion won of fifty-year bonds.",
+          "Bond exchanges will include 700 billion won between twenty- and thirty-year seasoned issues and the thirty-year on-the-run issue, alongside 100 billion won between inflation-linked seasoned issues and the ten-year nominal on-the-run issue.",
+          "Denominated foreign exchange stabilization bonds in won will be issued at 1.3 trillion won with a one-year maturity, while no Treasury bills will be issued.",
+          "As of December 23, there is no outstanding balance for Treasury bills or temporary borrowings from the Bank of Korea, whereas the annual average balances for this year stand at 8.1 trillion won and 2.3 trillion won, respectively."
+        ],
+        "sentences_ko": [
+          "재정경제부는 24일 내년에 15조5천억원 규모의 국고채를 경쟁입찰 방식으로 발행한다고 밝혔다.",
+          "만기별 발행 규모는 2년물 2조5천억원, 3년물 3조원, 5년물 2조5천억원이다.",
+          "또한 10년물 3조2천억원, 20년물 6천억원, 30년물 3조1천억원, 50년물 6천억원이 포함된다.",
+          "교환 발행은 20년 및 30년물 경과종목과 30년물 지표종목 간 7천억원, 물가채 경과종목과 10년물 명목채 지표종목 간 1천억원 규모로 실시될 예정이다.",
+          "원화 표시 외국환평형기금채권은 1년물로 1조3천억원 발행되며 재정증권은 발행되지 않는다.",
+          "23일 기준으로 재정증권 발행 잔액과 한국은행 일시차입은 없으며 올 한해 평잔 기준으로는 각각 8조1천억원과 2.3조원이다."
+        ]
+      },
+      {
+        "id": "20261224163506951",
+        "published_at": "2026-12-24T16:35:06+09:00",
+        "source": "Infomax",
+        "title": "Korean IRS rates fall across the curve in thin year-end trade",
+        "title_ko": "연말 한산한 거래 속 IRS 금리 전 구간 하락",
+        "summary": "Interest rate swap (IRS) rates fell across all maturities in the Seoul bond market on 24 December 2026, with trading thin at year-end. The one-year IRS rate stood at 3.5900% as of 4:27 p.m., down 0.75 basis points from the previous trading day. The two-year and three-year IRS rates each declined 0.25 basis points, and the five-year fell 2.00 basis points to 3.4725%. The 10-year IRS rate closed 2.75 basis points lower at 3.4900%. A dealer at a securities firm said the swap market was moving similarly to futures, reflecting the thin year-end mood, and that flows were also being seen adjusting positions. Cross-currency swap (CRS) rates on SOFR fell mainly at the short end, with the one-year down 3.00 basis points to 3.4000%, while the five-year was unchanged at 3.1100% and the 10-year rose 0.50 basis points to 2.8550%. The inversion in the swap basis, the gap between CRS (SOFR) and IRS rates, widened at the short end, with the one-year inversion 2.25 basis points wider at -19.00bp and the five-year inversion 2.00 basis points narrower at -36.25bp.",
+        "summary_ko": "24일 서울 채권시장에서 금리스와프(IRS) 금리가 전 구간 하락했고 거래는 연말의 한산한 분위기였다. 1년 IRS 금리는 오후 4시 27분 기준 전 거래일 대비 0.75bp 하락한 3.5900%를 기록했다. 2년과 3년 IRS 금리는 각각 0.25bp 내렸고 5년은 2.00bp 하락한 3.4725%를 나타냈다. 10년 IRS 금리는 2.75bp 하락한 3.4900%로 마감했다. 한 증권사의 딜러는 스와프 시장이 선물과 유사하게 움직이며 연말의 한산한 분위기가 나타나고 있다고 말하고, 포지션을 정리하는 흐름도 보인다고 덧붙였다. CRS(SOFR) 금리는 단기 구간 위주로 하락해 1년이 3.00bp 내린 3.4000%를 기록했고 5년은 전일과 동일한 3.1100%, 10년은 0.50bp 오른 2.8550%를 나타냈다. CRS(SOFR)와 IRS 금리의 차이인 스와프 베이시스의 역전 폭은 단기 구간에서 확대돼 1년은 2.25bp 확대된 -19.00bp, 5년은 2.00bp 축소된 -36.25bp를 기록했다.",
+        "sentences": [
+          "Interest rate swap (IRS) rates fell across all maturities in the Seoul bond market on 24 December 2026, with trading thin at year-end.",
+          "The one-year IRS rate stood at 3.5900% as of 4:27 p.m., down 0.75 basis points from the previous trading day.",
+          "The two-year and three-year IRS rates each declined 0.25 basis points, and the five-year fell 2.00 basis points to 3.4725%.",
+          "The 10-year IRS rate closed 2.75 basis points lower at 3.4900%.",
+          "A dealer at a securities firm said the swap market was moving similarly to futures, reflecting the thin year-end mood, and that flows were also being seen adjusting positions.",
+          "Cross-currency swap (CRS) rates on SOFR fell mainly at the short end, with the one-year down 3.00 basis points to 3.4000%, while the five-year was unchanged at 3.1100% and the 10-year rose 0.50 basis points to 2.8550%.",
+          "The inversion in the swap basis, the gap between CRS (SOFR) and IRS rates, widened at the short end, with the one-year inversion 2.25 basis points wider at -19.00bp and the five-year inversion 2.00 basis points narrower at -36.25bp."
+        ],
+        "sentences_ko": [
+          "24일 서울 채권시장에서 금리스와프(IRS) 금리가 전 구간 하락했고 거래는 연말의 한산한 분위기였다.",
+          "1년 IRS 금리는 오후 4시 27분 기준 전 거래일 대비 0.75bp 하락한 3.5900%를 기록했다.",
+          "2년과 3년 IRS 금리는 각각 0.25bp 내렸고 5년은 2.00bp 하락한 3.4725%를 나타냈다.",
+          "10년 IRS 금리는 2.75bp 하락한 3.4900%로 마감했다.",
+          "한 증권사의 딜러는 스와프 시장이 선물과 유사하게 움직이며 연말의 한산한 분위기가 나타나고 있다고 말하고, 포지션을 정리하는 흐름도 보인다고 덧붙였다.",
+          "CRS(SOFR) 금리는 단기 구간 위주로 하락해 1년이 3.00bp 내린 3.4000%를 기록했고 5년은 전일과 동일한 3.1100%, 10년은 0.50bp 오른 2.8550%를 나타냈다.",
+          "CRS(SOFR)와 IRS 금리의 차이인 스와프 베이시스의 역전 폭은 단기 구간에서 확대돼 1년은 2.25bp 확대된 -19.00bp, 5년은 2.00bp 축소된 -36.25bp를 기록했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-24",
     "source": "KOFIA",
