@@ -2261,6 +2261,116 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-30T04:36:18.821488+09:00",
+    "window_start": "2026-12-29T04:30:00+09:00",
+    "window_end": "2026-12-30T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261229164100087",
+        "published_at": "2026-12-29T16:40:59+09:00",
+        "source": "Infomax",
+        "title": "South Korean Treasury Bonds Close Weaker on Rising Overseas Yields and Strong Equities, Yield Curve Steepens",
+        "title_ko": "국고채 금리, 대외 금리 상승 및 증시 호조 속 약세 마감…수익률곡선 가팔라져",
+        "summary": "South Korean Treasury bond yields rose on December 29 amid thin year-end trading, tracking higher overseas yields and strong domestic equity markets. The 3-year KTB yield climbed 4.1 bp to close at 3.511%, while the 10-year yield increased by 6.1 bp to 3.688%. The 30-year KTB yield registered the largest increase, jumping 9.9 bp to 3.964% and steepening the yield curve. The 3-year KTB futures contract fell 13 ticks to 104.09, whereas the 10-year KTB futures contract gained 67 ticks to 110.50. Domestic market participants noted that the weakness reflected catch-up selling due to prior foreign short positions and rising global rates. Market preparation for upcoming supply also weighed on sentiment, with a 3.1 trillion won 30-year KTB auction scheduled for January 5.",
+        "summary_ko": "29일 연말 한산한 장세 속 대외 금리 상승과 국내 증시 호조를 반영해 국고채 금리가 상승 마감했다. 국고채 3-년물 금리는 전장 대비 4.1bp 오른 3.511%, 10년물 금리는 6.1bp 상승한 3.688%를 기록했다. 국고채 30년물 금리는 9.9bp 급등한 3.964%를 나타내며 가장 큰 폭으로 올랐고 수익률곡선은 가팔라졌다. 3년 국채선물은 13틱 내린 104.09를 기록한 반면, 10년 국채선물은 67틱 상승한 110.50을 나타냈다. 시장 참가자들은 외국인의 국채선물 매도 포지션과 글로벌 금리 상승분이 한꺼번에 반영되면서 약세 압력이 커졌다고 진단했다. 내달 5일 예정된 3조1천억 원 규모의 30년물 국고채 입찰을 앞둔 준비 움직임도 채권시장의 약세 심리에 영향을 미쳤다.",
+        "sentences": [
+          "South Korean Treasury bond yields rose on December 29 amid thin year-end trading, tracking higher overseas yields and strong domestic equity markets.",
+          "The 3-year KTB yield climbed 4.1 bp to close at 3.511%, while the 10-year yield increased by 6.1 bp to 3.688%.",
+          "The 30-year KTB yield registered the largest increase, jumping 9.9 bp to 3.964% and steepening the yield curve.",
+          "The 3-year KTB futures contract fell 13 ticks to 104.09, whereas the 10-year KTB futures contract gained 67 ticks to 110.50.",
+          "Domestic market participants noted that the weakness reflected catch-up selling due to prior foreign short positions and rising global rates.",
+          "Market preparation for upcoming supply also weighed on sentiment, with a 3.1 trillion won 30-year KTB auction scheduled for January 5."
+        ],
+        "sentences_ko": [
+          "29일 연말 한산한 장세 속 대외 금리 상승과 국내 증시 호조를 반영해 국고채 금리가 상승 마감했다.",
+          "국고채 3-년물 금리는 전장 대비 4.1bp 오른 3.511%, 10년물 금리는 6.1bp 상승한 3.688%를 기록했다.",
+          "국고채 30년물 금리는 9.9bp 급등한 3.964%를 나타내며 가장 큰 폭으로 올랐고 수익률곡선은 가팔라졌다.",
+          "3년 국채선물은 13틱 내린 104.09를 기록한 반면, 10년 국채선물은 67틱 상승한 110.50을 나타냈다.",
+          "시장 참가자들은 외국인의 국채선물 매도 포지션과 글로벌 금리 상승분이 한꺼번에 반영되면서 약세 압력이 커졌다고 진단했다.",
+          "내달 5일 예정된 3조1천억 원 규모의 30년물 국고채 입찰을 앞둔 준비 움직임도 채권시장의 약세 심리에 영향을 미쳤다."
+        ]
+      },
+      {
+        "id": "20261229170001919",
+        "published_at": "2026-12-29T17:00:00+09:00",
+        "source": "Infomax",
+        "title": "MOFE Announces 2027 Korea Treasury Bonds Issuance Plan of 219.8 Trillion Won",
+        "title_ko": "재정경제부, 219조8천억원 규모 2027년 국고채 발행계획 발표",
+        "summary": "The Ministry of Finance and Economy announced that total Korea Treasury bonds issuance for next year is planned at 219.8 trillion won. Net issuance is set at 91.3 trillion won, while total buyback and redemption-related issuance is planned at 128.6 trillion won. Authorities plan to issue 55% to 60% of the total amount in the first half of the year, maintaining uniform monthly issuance except for December. The median share of short-term and medium-term KTBs is set at 35% each, while long-term bonds are targeted at 30%. Individual-focused Korea Treasury bonds will be issued at a scale of 3 trillion won plus alpha next year, following an increased issuance balance this year. Foreign investor funds amounting to 44.7 trillion won flowed into WGBI-included issues from April through November following index inclusion.",
+        "summary_ko": "재정경제부는 내년 총 국고채 발행 규모를 219조8천억원으로 계획하고 있다고 밝혔다. 순발행은 91조3천억원으로 설정되었으며, 차환 발행은 128.6조원 규모로 계획됐다. 당국은 만기상환 일정과 재정집행 소요를 감안해 상반기에 55~60%를 발행하고 12월을 제외한 월별 균등 발행을 유지할 방침이다. 단기물과 중기물 국고채 발행 비중의 중간값은 각각 35%로 설정되었으며, 장기물 비중은 30%로 책정됐다. 개인투자용 국채는 올해 발행 잔액 증가에 이어 내년에도 3조원 플러스 알파 규모로 발행될 예정이다. 세계국채지수 편입이 개시된 지난 4월부터 11월까지 편입 대상 종목으로 유입된 외국인 투자자금은 44조7천억원으로 집계됐다.",
+        "sentences": [
+          "The Ministry of Finance and Economy announced that total Korea Treasury bonds issuance for next year is planned at 219.8 trillion won.",
+          "Net issuance is set at 91.3 trillion won, while total buyback and redemption-related issuance is planned at 128.6 trillion won.",
+          "Authorities plan to issue 55% to 60% of the total amount in the first half of the year, maintaining uniform monthly issuance except for December.",
+          "The median share of short-term and medium-term KTBs is set at 35% each, while long-term bonds are targeted at 30%.",
+          "Individual-focused Korea Treasury bonds will be issued at a scale of 3 trillion won plus alpha next year, following an increased issuance balance this year.",
+          "Foreign investor funds amounting to 44.7 trillion won flowed into WGBI-included issues from April through November following index inclusion."
+        ],
+        "sentences_ko": [
+          "재정경제부는 내년 총 국고채 발행 규모를 219조8천억원으로 계획하고 있다고 밝혔다.",
+          "순발행은 91조3천억원으로 설정되었으며, 차환 발행은 128.6조원 규모로 계획됐다.",
+          "당국은 만기상환 일정과 재정집행 소요를 감안해 상반기에 55~60%를 발행하고 12월을 제외한 월별 균등 발행을 유지할 방침이다.",
+          "단기물과 중기물 국고채 발행 비중의 중간값은 각각 35%로 설정되었으며, 장기물 비중은 30%로 책정됐다.",
+          "개인투자용 국채는 올해 발행 잔액 증가에 이어 내년에도 3조원 플러스 알파 규모로 발행될 예정이다.",
+          "세계국채지수 편입이 개시된 지난 4월부터 11월까지 편입 대상 종목으로 유입된 외국인 투자자금은 44조7천억원으로 집계됐다."
+        ]
+      },
+      {
+        "id": "20261229170003351",
+        "published_at": "2026-12-29T17:00:02+09:00",
+        "source": "Infomax",
+        "title": "Ministry of Finance and Economy to Overhaul Primary Dealer System for Korea Treasury Bonds in 2027",
+        "title_ko": "재정경제부, 2027년 국고채 전문딜러 제도 개편…실인수 중심 재설계",
+        "summary": "The Ministry of Finance and Economy (MOFE) announced plans to lower the full-score threshold for primary dealer (PD) underwriting obligations from 8% to 7% starting next year's second quarter. The overhaul aims to encourage competitive bidding based on actual absorption capacity rather than mandatory compliance. MOFE will increase the actual-takeup bonus from 9 to 12 points while eliminating the buyback item and slightly adjusting maturity weights. Starting in the third quarter of next year, the Korea Treasury bond bidding system will require PDs to separate proprietary accounts from client-agency accounts. For market-making activities, the mandatory quote maintenance time for on-the-run issues will be extended from 1 to 3 seconds in the second quarter. Off-the-run quoting requirements will see narrowed bid-ask spreads and increased minimum quantities in the third quarter to boost exchange-traded liquidity. Monthly performance evaluation brackets for non-competitive purchase rights will also be subdivided into three tiers starting in the second quarter.",
+        "summary_ko": "재정경제부(MOFE)는 내년 2분기부터 국고채 전문딜러(PD)의 인수의무 평가 만점 기준을 기존 8%에서 7%로 하향 조정할 계획이라고 밝혔다. 이번 제도 개편은 의무성 응찰 유인을 줄이고 실제 인수 수요에 기반한 자율적이고 경쟁적인 입찰을 유도하기 위한 것이다. 재경부는 바이백 항목을 폐지하고 만기별 배점을 일부 조정하는 한편, 실인수 가점을 기존 9점에서 12점으로 확대하기로 했다. 내년 3분기부터는 국고채 입찰 시스템을 개편하여 PD사들이 자기계정과 고객 대행분을 구분하여 입찰하도록 의무화한다. 시장 조성 실효성을 높이기 위해 지표종목의 유효도 평가를 위한 최소 호가 유지 시간이 2분기부터 기존 1초에서 3초로 강화된다. 장내 실거래를 활성화하기 위해 3분기에는 경과종목의 호가 조성 간격을 축소하고 최소 호가 수량을 확대할 예정이다. 또한 내년 2분기부터는 월별 평가 우수 PD에 대한 비경쟁인수권 가산 구간을 기존 2개에서 3개 구간으로 세분화한다.",
+        "sentences": [
+          "The Ministry of Finance and Economy (MOFE) announced plans to lower the full-score threshold for primary dealer (PD) underwriting obligations from 8% to 7% starting next year's second quarter.",
+          "The overhaul aims to encourage competitive bidding based on actual absorption capacity rather than mandatory compliance.",
+          "MOFE will increase the actual-takeup bonus from 9 to 12 points while eliminating the buyback item and slightly adjusting maturity weights.",
+          "Starting in the third quarter of next year, the Korea Treasury bond bidding system will require PDs to separate proprietary accounts from client-agency accounts.",
+          "For market-making activities, the mandatory quote maintenance time for on-the-run issues will be extended from 1 to 3 seconds in the second quarter.",
+          "Off-the-run quoting requirements will see narrowed bid-ask spreads and increased minimum quantities in the third quarter to boost exchange-traded liquidity.",
+          "Monthly performance evaluation brackets for non-competitive purchase rights will also be subdivided into three tiers starting in the second quarter."
+        ],
+        "sentences_ko": [
+          "재정경제부(MOFE)는 내년 2분기부터 국고채 전문딜러(PD)의 인수의무 평가 만점 기준을 기존 8%에서 7%로 하향 조정할 계획이라고 밝혔다.",
+          "이번 제도 개편은 의무성 응찰 유인을 줄이고 실제 인수 수요에 기반한 자율적이고 경쟁적인 입찰을 유도하기 위한 것이다.",
+          "재경부는 바이백 항목을 폐지하고 만기별 배점을 일부 조정하는 한편, 실인수 가점을 기존 9점에서 12점으로 확대하기로 했다.",
+          "내년 3분기부터는 국고채 입찰 시스템을 개편하여 PD사들이 자기계정과 고객 대행분을 구분하여 입찰하도록 의무화한다.",
+          "시장 조성 실효성을 높이기 위해 지표종목의 유효도 평가를 위한 최소 호가 유지 시간이 2분기부터 기존 1초에서 3초로 강화된다.",
+          "장내 실거래를 활성화하기 위해 3분기에는 경과종목의 호가 조성 간격을 축소하고 최소 호가 수량을 확대할 예정이다.",
+          "또한 내년 2분기부터는 월별 평가 우수 PD에 대한 비경쟁인수권 가산 구간을 기존 2개에서 3개 구간으로 세분화한다."
+        ]
+      },
+      {
+        "id": "20261229170002317",
+        "published_at": "2026-12-29T17:00:01+09:00",
+        "source": "Infomax",
+        "title": "MOFE Announces 2027 KTB Issuance Plan and Retail Bond Reforms",
+        "title_ko": "재정경제부, 2027년 국고채 발행계획 및 개인투자용 국채 제도 개편 방안 발표",
+        "summary": "The Ministry of Finance and Economy announced its 2027 Korea Treasury bonds issuance plan and bond market policy directions on December 29 to broaden retail investment channels. Retail investment in Korea Treasury bonds will be permitted through the upcoming productive finance individual comprehensive asset management accounts starting in the fourth quarter of next year. Account opening for retail Korea Treasury bonds will expand to multiple financial institutions through a selection process next year, allowing such services by 2028. Non-face-to-face subscription for retail Korea Treasury bonds will become available 24 hours a day during subscription periods, excluding specific morning opening and afternoon closing hours. The minimum subscription amount for retail Korea Treasury bonds will be lowered from 100,000 won to 10,000 won in the second quarter of next year to support small-scale and diversified investments. The five-year maturity will be added to eligible retail Korea Treasury bonds in retirement pension accounts such as individual retirement pensions and defined contribution plans starting in the second quarter of next year.",
+        "summary_ko": "재정경제부는 29일 전 국민 국채투자 시대를 열기 위해 2027년 국고채 발행계획 및 국채시장 정책방향을 발표했다. 내년 4분기부터는 생산적 금융 개인종합자산관리계좌를 통한 개인투자용 국채 투자가 허용될 예정이다. 내년 중 판매기관 선정 절차를 거쳐 2028부터는 복수의 금융기관에서 개인투자용 국채 전용계좌를 개설할 수 있게 된다. 청약 기간 중에는 청약 개시일 오전 9시부터 마감일 오후 4시까지를 제외하고 24시간 비대면 청약 접수가 허용된다. 내년 2분기부터는 개인투자용 국채 청약 최소 금액 단위가 기존 10만 원에서 1만 원으로 하향 조정된다. 내년 2분기부터 IRP 및 DC형 등 퇴직연금 계좌 내에서 투자할 수 있는 개인투자용 국채 종목에 5년물이 추가된다.",
+        "sentences": [
+          "The Ministry of Finance and Economy announced its 2027 Korea Treasury bonds issuance plan and bond market policy directions on December 29 to broaden retail investment channels.",
+          "Retail investment in Korea Treasury bonds will be permitted through the upcoming productive finance individual comprehensive asset management accounts starting in the fourth quarter of next year.",
+          "Account opening for retail Korea Treasury bonds will expand to multiple financial institutions through a selection process next year, allowing such services by 2028.",
+          "Non-face-to-face subscription for retail Korea Treasury bonds will become available 24 hours a day during subscription periods, excluding specific morning opening and afternoon closing hours.",
+          "The minimum subscription amount for retail Korea Treasury bonds will be lowered from 100,000 won to 10,000 won in the second quarter of next year to support small-scale and diversified investments.",
+          "The five-year maturity will be added to eligible retail Korea Treasury bonds in retirement pension accounts such as individual retirement pensions and defined contribution plans starting in the second quarter of next year."
+        ],
+        "sentences_ko": [
+          "재정경제부는 29일 전 국민 국채투자 시대를 열기 위해 2027년 국고채 발행계획 및 국채시장 정책방향을 발표했다.",
+          "내년 4분기부터는 생산적 금융 개인종합자산관리계좌를 통한 개인투자용 국채 투자가 허용될 예정이다.",
+          "내년 중 판매기관 선정 절차를 거쳐 2028부터는 복수의 금융기관에서 개인투자용 국채 전용계좌를 개설할 수 있게 된다.",
+          "청약 기간 중에는 청약 개시일 오전 9시부터 마감일 오후 4시까지를 제외하고 24시간 비대면 청약 접수가 허용된다.",
+          "내년 2분기부터는 개인투자용 국채 청약 최소 금액 단위가 기존 10만 원에서 1만 원으로 하향 조정된다.",
+          "내년 2분기부터 IRP 및 DC형 등 퇴직연금 계좌 내에서 투자할 수 있는 개인투자용 국채 종목에 5년물이 추가된다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-29",
     "source": "KOFIA",
