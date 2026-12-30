@@ -2261,6 +2261,124 @@
     "sessions": 5,
     "ON_TN_change": "n.m."
   },
+  "news": {
+    "generated_at": "2026-12-31T04:36:32.572980+09:00",
+    "window_start": "2026-12-30T04:30:00+09:00",
+    "window_end": "2026-12-31T04:30:00+09:00",
+    "headline_coverage": "complete",
+    "items": [
+      {
+        "id": "20261230164440156",
+        "published_at": "2026-12-30T16:44:39+09:00",
+        "source": "Infomax",
+        "title": "Korea Treasury Bonds Close Mostly Lower in Quiet Year-End Trading Amid Foreign Futures Buying",
+        "title_ko": "국고채 금리, 연말 한산한 장세 속 외인 순매수 등에 힘입어 대체로 하락 마감",
+        "summary": "Korea Treasury bond yields mostly declined on December 30 amid thin year-end trading volumes and a pullback from the previous session's weakness. The 3-year KTB yield finished unchanged at 3.511%, while the 10-year yield fell 0.7 bp to 3.681% and the 30-year yield dropped 2.9 bp to 3.935%. Foreign investors net-purchased KTB futures, with 2,938 contracts in 3-year futures and 1,587 contracts in 10-year futures. The KOSPI fell 1.16% on the final trading day of the year to close at 5,177.80, providing a supportive environment for the domestic bond market. The 10-year benchmark recorded its first trade around 10:00 a.m. as most institutional participants wrapped up their books for the year. The 30-year KTB experienced a larger retracement following significant weakness the previous day ahead of its upcoming auction on January 5.",
+        "summary_ko": "30일 국고채 금리는 연말을 앞둔 제한된 거래량 속에서 전일 약세에 대한 되돌림이 이어지며 대체로 하락했다. 국고채 3년물 최종호가 수익률은 3.511%로 전 거래일과 동일했고, 10년물은 0.7bp 하락한 3.681%, 30년물은 2.9bp 내린 3.935%를 기록했다. 외국인은 국채선물 시장에서 3년 국채선물 2,938계약, 10년 국채선물 1,587계약을 각각 순매수했다. 올해 마지막 거래일 코스피는 1.16% 하락한 5,177.80에 마감하며 채권시장에 우호적으로 작용했다. 10년 지표물은 오전 10시께 첫 거래가 체결되었으며 대부분의 기관이 연말 북클로징에 나서 거래가 한산했다. 국고채 30년물은 내달 5일 입찰을 앞두고 전날 상당한 약세를 보인 영향으로 되돌림 폭이 상대적으로 컸다.",
+        "sentences": [
+          "Korea Treasury bond yields mostly declined on December 30 amid thin year-end trading volumes and a pullback from the previous session's weakness.",
+          "The 3-year KTB yield finished unchanged at 3.511%, while the 10-year yield fell 0.7 bp to 3.681% and the 30-year yield dropped 2.9 bp to 3.935%.",
+          "Foreign investors net-purchased KTB futures, with 2,938 contracts in 3-year futures and 1,587 contracts in 10-year futures.",
+          "The KOSPI fell 1.16% on the final trading day of the year to close at 5,177.80, providing a supportive environment for the domestic bond market.",
+          "The 10-year benchmark recorded its first trade around 10:00 a.m. as most institutional participants wrapped up their books for the year.",
+          "The 30-year KTB experienced a larger retracement following significant weakness the previous day ahead of its upcoming auction on January 5."
+        ],
+        "sentences_ko": [
+          "30일 국고채 금리는 연말을 앞둔 제한된 거래량 속에서 전일 약세에 대한 되돌림이 이어지며 대체로 하락했다.",
+          "국고채 3년물 최종호가 수익률은 3.511%로 전 거래일과 동일했고, 10년물은 0.7bp 하락한 3.681%, 30년물은 2.9bp 내린 3.935%를 기록했다.",
+          "외국인은 국채선물 시장에서 3년 국채선물 2,938계약, 10년 국채선물 1,587계약을 각각 순매수했다.",
+          "올해 마지막 거래일 코스피는 1.16% 하락한 5,177.80에 마감하며 채권시장에 우호적으로 작용했다.",
+          "10년 지표물은 오전 10시께 첫 거래가 체결되었으며 대부분의 기관이 연말 북클로징에 나서 거래가 한산했다.",
+          "국고채 30년물은 내달 5일 입찰을 앞두고 전날 상당한 약세를 보인 영향으로 되돌림 폭이 상대적으로 컸다."
+        ]
+      },
+      {
+        "id": "20261230094154643",
+        "published_at": "2026-12-30T09:41:53+09:00",
+        "source": "Infomax",
+        "title": "KTB dealers welcome scoring changes but flag auction risks",
+        "title_ko": "국고채 PD 평가 개편에 긍정적 반응…입찰 주문 입력 오류 우려",
+        "summary": "The Ministry of Finance and Economy (MOFE) announced changes to the primary dealer evaluation system on December 29 as part of its 2027 issuance plan for Korea Treasury bonds (KTBs). MOFE will lower the threshold for full marks on underwriting obligations for each maturity from 8% to 7% and raise bonus points for actual auction awards from 9 to 12. Dealers said the changes would reduce pressure to bid at the yield limit that qualifies for evaluation credit while giving actual awards more weight in dealer rankings. MOFE will also narrow the gap between top-ranked and mid-ranked dealers in the additional noncompetitive purchase rights they receive. Dealers will have to submit separate bids for their own accounts and clients and identify the end-investor type for client orders. Some dealers warned that entering last-minute client orders could lead to errors or leave too little time to submit their own bids. One dealer questioned whether the incentives would be enough to encourage more active bidding after the Fair Trade Commission imposed penalties for bid rigging at KTB auctions.",
+        "summary_ko": "재정경제부는 12월 29일 2027년 국고채 발행계획의 일환으로 국고채전문딜러(PD) 평가제도 개편안을 발표했다. 재경부는 연물별 인수의무 평가 만점 기준을 8%에서 7%로 낮추고 실인수 가점을 9점에서 12점으로 확대한다. PD들은 이번 개편으로 평가 실적을 인정받기 위해 이른바 골대금리에 응찰해야 하는 부담이 줄고 우수 PD 선정에서 실인수 실적의 비중이 커질 것으로 봤다. 재경부는 상위권과 중위권 PD 간 비경쟁인수권 가산폭 격차도 줄인다. PD들은 자기계정과 고객 대행분을 구분해 응찰하고 고객 주문에 대해서는 최종 투자자 유형을 밝혀야 한다. 일부 PD들은 마감 직전에 들어오는 고객 주문을 입력하다가 실수를 하거나 자체 응찰 시간이 부족해질 수 있다고 우려했다. 한 PD 관계자는 공정거래위원회의 국고채 입찰 담합 제재 이후 PD들의 적극적인 응찰을 유도하기에 이번 유인책이 충분할지 의문을 제기했다.",
+        "sentences": [
+          "The Ministry of Finance and Economy (MOFE) announced changes to the primary dealer evaluation system on December 29 as part of its 2027 issuance plan for Korea Treasury bonds (KTBs).",
+          "MOFE will lower the threshold for full marks on underwriting obligations for each maturity from 8% to 7% and raise bonus points for actual auction awards from 9 to 12.",
+          "Dealers said the changes would reduce pressure to bid at the yield limit that qualifies for evaluation credit while giving actual awards more weight in dealer rankings.",
+          "MOFE will also narrow the gap between top-ranked and mid-ranked dealers in the additional noncompetitive purchase rights they receive.",
+          "Dealers will have to submit separate bids for their own accounts and clients and identify the end-investor type for client orders.",
+          "Some dealers warned that entering last-minute client orders could lead to errors or leave too little time to submit their own bids.",
+          "One dealer questioned whether the incentives would be enough to encourage more active bidding after the Fair Trade Commission imposed penalties for bid rigging at KTB auctions."
+        ],
+        "sentences_ko": [
+          "재정경제부는 12월 29일 2027년 국고채 발행계획의 일환으로 국고채전문딜러(PD) 평가제도 개편안을 발표했다.",
+          "재경부는 연물별 인수의무 평가 만점 기준을 8%에서 7%로 낮추고 실인수 가점을 9점에서 12점으로 확대한다.",
+          "PD들은 이번 개편으로 평가 실적을 인정받기 위해 이른바 골대금리에 응찰해야 하는 부담이 줄고 우수 PD 선정에서 실인수 실적의 비중이 커질 것으로 봤다.",
+          "재경부는 상위권과 중위권 PD 간 비경쟁인수권 가산폭 격차도 줄인다.",
+          "PD들은 자기계정과 고객 대행분을 구분해 응찰하고 고객 주문에 대해서는 최종 투자자 유형을 밝혀야 한다.",
+          "일부 PD들은 마감 직전에 들어오는 고객 주문을 입력하다가 실수를 하거나 자체 응찰 시간이 부족해질 수 있다고 우려했다.",
+          "한 PD 관계자는 공정거래위원회의 국고채 입찰 담합 제재 이후 PD들의 적극적인 응찰을 유도하기에 이번 유인책이 충분할지 의문을 제기했다."
+        ]
+      },
+      {
+        "id": "20261230160129711",
+        "published_at": "2026-12-30T16:01:28+09:00",
+        "source": "Infomax",
+        "title": "Nomura sees BOK rate hikes ending at 3.25% as private consumption may contract for a second quarter",
+        "title_ko": "노무라, 민간소비 2분기 연속 위축 가능성에 한은 금리 인상 3.25%서 종료 전망",
+        "summary": "Nomura reaffirmed its view that the Bank of Korea (BOK) has ended its rate-hiking cycle at 3.25% as the likelihood of a second consecutive quarterly contraction in private consumption has increased. Park Jung-woo highlighted the widening gap between the semiconductor sector and domestic demand on December 30. November semiconductor output rose 21.5% y-y, while retail sales fell 3.3% and accommodation and food service output declined 5.5%. Retail sales fell 4.0% m-m in October and 1.8% in November, leaving the two-month average 3.3% below the third-quarter average. Nomura estimated that retail sales would need to rebound 11.2% m-m in December for the fourth-quarter average to match the third-quarter level. Private consumption fell 0.2% q-q in the third quarter, and Park said another contraction would strengthen the case that tight financial conditions limit the semiconductor boom’s benefits for household spending. Park maintained his GDP growth forecasts of 0.0% q-q for the fourth quarter and 3.6% for the full year. He expected weaker demand-driven inflationary pressures than GDP growth suggests and a prolonged BOK base rate hold at 3.25%, acknowledging that his view that rate hikes have ended differs from market consensus.",
+        "summary_ko": "노무라는 민간소비가 2분기 연속 위축됐을 가능성이 커졌다며 한국은행의 금리 인상 사이클이 3.25%에서 끝났다는 전망을 재확인했다. 박정우는 30일 반도체 부문과 내수 간 격차가 확대되고 있다고 지적했다. 11월 반도체 생산은 전년 동월 대비 21.5% 증가한 반면 소매판매는 3.3%, 숙박·음식점업 생산은 5.5% 감소했다. 소매판매는 10월과 11월에 전월 대비 각각 4.0%, 1.8% 감소해 두 달 평균이 3분기 평균을 3.3% 밑돌았다. 노무라는 4분기 평균 소매판매가 3분기 수준에 도달하려면 12월에 전월 대비 11.2% 반등해야 한다고 추산했다. 3분기 민간소비는 전 분기 대비 0.2% 감소했으며, 박정우는 소비가 다시 위축되면 긴축적인 금융 여건이 반도체 호황의 가계 지출 확대 효과를 제한한다는 견해에 힘이 실릴 것으로 봤다. 박정우는 4분기 국내총생산(GDP) 성장률 전망치를 전 분기 대비 0.0%, 연간 성장률 전망치를 3.6%로 유지했다. 그는 수요 측 물가 압력이 GDP 성장률이 시사하는 수준보다 약해 한국은행이 기준금리를 3.25%로 장기간 동결할 것으로 전망하면서 금리 인상이 끝났다는 자신의 견해가 시장 컨센서스와 다르다고 밝혔다.",
+        "sentences": [
+          "Nomura reaffirmed its view that the Bank of Korea (BOK) has ended its rate-hiking cycle at 3.25% as the likelihood of a second consecutive quarterly contraction in private consumption has increased.",
+          "Park Jung-woo highlighted the widening gap between the semiconductor sector and domestic demand on December 30.",
+          "November semiconductor output rose 21.5% y-y, while retail sales fell 3.3% and accommodation and food service output declined 5.5%.",
+          "Retail sales fell 4.0% m-m in October and 1.8% in November, leaving the two-month average 3.3% below the third-quarter average.",
+          "Nomura estimated that retail sales would need to rebound 11.2% m-m in December for the fourth-quarter average to match the third-quarter level.",
+          "Private consumption fell 0.2% q-q in the third quarter, and Park said another contraction would strengthen the case that tight financial conditions limit the semiconductor boom’s benefits for household spending.",
+          "Park maintained his GDP growth forecasts of 0.0% q-q for the fourth quarter and 3.6% for the full year.",
+          "He expected weaker demand-driven inflationary pressures than GDP growth suggests and a prolonged BOK base rate hold at 3.25%, acknowledging that his view that rate hikes have ended differs from market consensus."
+        ],
+        "sentences_ko": [
+          "노무라는 민간소비가 2분기 연속 위축됐을 가능성이 커졌다며 한국은행의 금리 인상 사이클이 3.25%에서 끝났다는 전망을 재확인했다.",
+          "박정우는 30일 반도체 부문과 내수 간 격차가 확대되고 있다고 지적했다.",
+          "11월 반도체 생산은 전년 동월 대비 21.5% 증가한 반면 소매판매는 3.3%, 숙박·음식점업 생산은 5.5% 감소했다.",
+          "소매판매는 10월과 11월에 전월 대비 각각 4.0%, 1.8% 감소해 두 달 평균이 3분기 평균을 3.3% 밑돌았다.",
+          "노무라는 4분기 평균 소매판매가 3분기 수준에 도달하려면 12월에 전월 대비 11.2% 반등해야 한다고 추산했다.",
+          "3분기 민간소비는 전 분기 대비 0.2% 감소했으며, 박정우는 소비가 다시 위축되면 긴축적인 금융 여건이 반도체 호황의 가계 지출 확대 효과를 제한한다는 견해에 힘이 실릴 것으로 봤다.",
+          "박정우는 4분기 국내총생산(GDP) 성장률 전망치를 전 분기 대비 0.0%, 연간 성장률 전망치를 3.6%로 유지했다.",
+          "그는 수요 측 물가 압력이 GDP 성장률이 시사하는 수준보다 약해 한국은행이 기준금리를 3.25%로 장기간 동결할 것으로 전망하면서 금리 인상이 끝났다는 자신의 견해가 시장 컨센서스와 다르다고 밝혔다."
+        ]
+      },
+      {
+        "id": "20261230163908527",
+        "published_at": "2026-12-30T16:39:07+09:00",
+        "source": "Infomax",
+        "title": "IRS Rates Fall Across All Tenors in Quiet Year-End Trading as Short-End Sees Receive Pressure",
+        "title_ko": "한산한 연말 장세 속 IRS 금리 전 구간 하락…단기 구간 오퍼 우위",
+        "summary": "Korea interest rate swap (IRS) rates fell across all tenors during year-end trading on December 30, 2026. At 4:31 p.m., the 1-year IRS rate declined 2.00 bps from the previous business day to 3.5600%. The 2-year IRS rate fell 2.50 bps and the 3-year rate dropped 2.75 bps, while the 5-year rate decreased 1.25 bps to 3.5150%. The 10-year IRS rate closed 1.50 bps lower at 3.5425% in a quiet market environment. A securities dealer noted that swap trading was very quiet with negligible volume beyond the 5-year tenor, while the short-end experienced heavier receive pressure. In contrast, cross-currency swap (CRS) rates referencing SOFR rose across all tenors, with the 1-year up 2.00 bps to 3.4600%. The 5-year CRS rate gained 3.00 bps to 3.2000% and the 10-year rose 4.50 bps to 2.9600%. Consequently, swap basis inversion generally narrowed, with the 1-year spread tightening by 4.00 bps to -10.00 bps and the 5-year spread shrinking by 4.25 bps to -31.50 bps.",
+        "summary_ko": "2026년 12월 30일 서울 채권시장에서 금리스와프(IRS) 금리는 한산한 연말 장세 속에서 전 구간 하락했다. 오후 4시 31분 기준 1년 IRS 금리는 전 거래일 대비 2.00bp 하락한 3.5600%를 기록했다. 2년물은 2.50bp, 3년물은 2.75bp 하락했으며, 5년물은 1.25bp 내린 3.5150%를 나타냈다. 10년물 IRS 금리는 1.50bp 하락한 3.5425%로 마감했다. 한 증권사 딜러는 스와프 시장이 매우 한산했으며 5년 이상 구간은 거래가 거의 없고 단기 구간에 오퍼가 다소 더 많았다고 전했다. 반면 SOFR 기준 통화스왑(CRS) 금리는 전 구간에서 상승하여 1년 구간이 2.00bp 오른 3.4600%를 기록했다. 5년 CRS 금리는 3.00bp 상승한 3.2000%, 10년물은 4.50bp 오른 2.9600%를 각각 나타냈다. 이에 따라 CRS와 IRS의 차이인 스와프 베이시스 역전 폭은 전반적으로 축소되어 1년 구간은 4.00bp 축소된 -10.00bp, 5년 구간은 4.25bp 축소된 -31.50bp를 기록했다.",
+        "sentences": [
+          "Korea interest rate swap (IRS) rates fell across all tenors during year-end trading on December 30, 2026.",
+          "At 4:31 p.m., the 1-year IRS rate declined 2.00 bps from the previous business day to 3.5600%.",
+          "The 2-year IRS rate fell 2.50 bps and the 3-year rate dropped 2.75 bps, while the 5-year rate decreased 1.25 bps to 3.5150%.",
+          "The 10-year IRS rate closed 1.50 bps lower at 3.5425% in a quiet market environment.",
+          "A securities dealer noted that swap trading was very quiet with negligible volume beyond the 5-year tenor, while the short-end experienced heavier receive pressure.",
+          "In contrast, cross-currency swap (CRS) rates referencing SOFR rose across all tenors, with the 1-year up 2.00 bps to 3.4600%.",
+          "The 5-year CRS rate gained 3.00 bps to 3.2000% and the 10-year rose 4.50 bps to 2.9600%.",
+          "Consequently, swap basis inversion generally narrowed, with the 1-year spread tightening by 4.00 bps to -10.00 bps and the 5-year spread shrinking by 4.25 bps to -31.50 bps."
+        ],
+        "sentences_ko": [
+          "2026년 12월 30일 서울 채권시장에서 금리스와프(IRS) 금리는 한산한 연말 장세 속에서 전 구간 하락했다.",
+          "오후 4시 31분 기준 1년 IRS 금리는 전 거래일 대비 2.00bp 하락한 3.5600%를 기록했다.",
+          "2년물은 2.50bp, 3년물은 2.75bp 하락했으며, 5년물은 1.25bp 내린 3.5150%를 나타냈다.",
+          "10년물 IRS 금리는 1.50bp 하락한 3.5425%로 마감했다.",
+          "한 증권사 딜러는 스와프 시장이 매우 한산했으며 5년 이상 구간은 거래가 거의 없고 단기 구간에 오퍼가 다소 더 많았다고 전했다.",
+          "반면 SOFR 기준 통화스왑(CRS) 금리는 전 구간에서 상승하여 1년 구간이 2.00bp 오른 3.4600%를 기록했다.",
+          "5년 CRS 금리는 3.00bp 상승한 3.2000%, 10년물은 4.50bp 오른 2.9600%를 각각 나타냈다.",
+          "이에 따라 CRS와 IRS의 차이인 스와프 베이시스 역전 폭은 전반적으로 축소되어 1년 구간은 4.00bp 축소된 -10.00bp, 5년 구간은 4.25bp 축소된 -31.50bp를 기록했다."
+        ]
+      }
+    ]
+  },
   "kofia": {
     "date": "2026-12-30",
     "source": "KOFIA",
